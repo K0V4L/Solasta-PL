@@ -1,6 +1,6 @@
 # Solasta PL
 
-Nieoficjalne polskie spolszczenie gry **Solasta: Crown of the Magister**. Praca w toku: teksty jeszcze nieprzetłumaczone pojawiają się po angielsku.
+Nieoficjalne polskie spolszczenie gry **Solasta: Crown of the Magister**. Obejmuje całą grę i dodatki: menu, zasady, przedmioty, zadania i dialogi. Po angielsku pozostają tylko teksty prawne (licencja OGL i noty prawne).
 
 ## Instalacja (macOS, Steam)
 
