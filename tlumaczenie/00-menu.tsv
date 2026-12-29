@@ -1,0 +1,103 @@
+Setting/&TextLanguagept-BRTitle	Polski
+Setting/&TextLanguagept-BRDescription	Polski (nieoficjalne spolszczenie)
+Setting/&TextLanguageTitle	Język tekstów
+Setting/&TextLanguageDescription	Język używany w tekstach gry.
+Attribute/&CharacterLevelTitle	Poziom postaci
+Attribute/&CharismaTitle	CHA
+Attribute/&CharismaTitleLong	Charyzma
+Attribute/&ConstitutionTitle	KON
+Attribute/&ConstitutionTitleLong	Kondycja
+Attribute/&DexterityTitle	ZRĘ
+Attribute/&DexterityTitleLong	Zręczność
+Attribute/&IntelligenceTitle	INT
+Attribute/&IntelligenceTitleLong	Inteligencja
+Attribute/&StrengthTitle	SIŁ
+Attribute/&StrengthTitleLong	Siła
+Attribute/&WisdomTitle	MDR
+Attribute/&WisdomTitleLong	Mądrość
+Class/&CharacterClassSubTitle	Klasa postaci
+Class/&CharacterRaceSubTitle	Pochodzenie postaci
+Class/&ClericTitle	Kapłan
+Class/&FighterTitle	Wojownik
+Class/&PaladinTitle	Paladyn
+Class/&RangerTitle	Łowca
+Class/&RogueTitle	Łotr
+Class/&WizardTitle	Czarodziej
+Class/&SorcererTitle	Zaklinacz
+Class/&BarbarianTitle	Barbarzyńca
+Class/&DruidTitle	Druid
+Race/&DwarfTitle	Krasnolud
+Race/&DwarfHillTitle	Krasnolud wzgórzowy
+Race/&DwarfSnowTitle	Krasnolud śnieżny
+Race/&DwarfSurNameTitle	Klan
+Race/&ElfTitle	Elf
+Race/&ElfHighTitle	Elf wysoki
+Race/&ElfSylvanTitle	Elf leśny
+Race/&ElfSurNameTitle	Ród
+Race/&HalfElfTitle	Półelf
+Race/&HalfElfSurNameTitle	Ród
+Race/&HalflingTitle	Niziołek
+Race/&HalflingIslandTitle	Niziołek wyspiarski
+Race/&HalflingMarshTitle	Niziołek bagienny
+Race/&HalflingSurNameTitle	Ród
+Race/&HumanTitle	Człowiek
+Race/&HumanSurNameTitle	Ród
+Race/&HalfOrcTitle	Półork
+MainMenu/&ChangeCampaignTitle	Zmień kampanię
+MainMenu/&ChangeCampaignDescription	Zobacz dostępne przygody.
+MainMenu/&ChangeCharacterSlotTitle	Zmień
+MainMenu/&ChangeCharacterSlotDescription	Wybierz inną postać.
+MainMenu/&ContinueTitle	Kontynuuj
+MainMenu/&EmptySlotTitle	Puste
+MainMenu/&ExportPdfTitle	Eksportuj PDF
+MainMenu/&ExportPdfDescription	Eksportuje wybraną postać do pliku PDF gotowego do druku.
+MainMenu/&InspectCharacterTitle	Obejrzyj
+MainMenu/&InspectCharacterDescription	Otwórz ekwipunek i kartę postaci.
+MainMenu/&LevelUpCharacterTitle	Awansuj
+MainMenu/&LevelUpCharacterDescription	Rozpoczyna awans postaci na kolejny poziom. Niektóre kampanie wymagają postaci powyżej 1. poziomu albo na nie nie pozwalają.
+MainMenu/&LicenseTitle	Licencja
+MainMenu/&LicenseDescription	Wyświetl informacje o licencji gry.
+MainMenu/&LoadGameTitle	Wczytaj grę
+MainMenu/&LoadGameDescription	Wczytaj zapisaną wcześniej grę.
+MainMenu/&LoadAdventureTitle	Kontynuuj przygodę
+MainMenu/&ManageCharactersTitle	Postacie
+MainMenu/&ManageCharactersDescription	Twórz, przeglądaj i edytuj swoje postacie.
+MainMenu/&NewAdventureTitle	Nowa przygoda
+MainMenu/&NewAdventureDescription	Rozpocznij nową grę z drużyną poszukiwaczy przygód.
+MainMenu/&NewCharacterTitle	Nowa postać
+MainMenu/&NewCharacterDescription	Stwórz nową postać: wybierz jej pochodzenie, klasę, przeszłość i inne cechy.
+MainMenu/&PredefinedPartyTitle	Gotowa drużyna
+MainMenu/&PrivacyTitle	Prywatność
+MainMenu/&PrivacyDescription	Zarządzaj ustawieniami prywatności.
+MainMenu/&QuitTitle	Wyjdź
+MainMenu/&QuitDescription	Zamknij grę i wróć do pulpitu.
+MainMenu/&SaveDateHeader	Data zapisu
+MainMenu/&SelectCharacterSlotTitle	Wybierz
+MainMenu/&SelectCharacterSlotDescription	Wybierz postać z listy.
+MainMenu/&SettingsTitle	Ustawienia
+MainMenu/&SettingsDescription	Zmień ustawienia gry.
+MainMenu/&StartGameTitle	Rozpocznij grę
+MainMenu/&StartGameDescription	Rozpocznij kampanię z wybranymi postaciami.
+MainMenu/&StartingLevelTitle	Poziom początkowy:
+MainMenu/&CharacterSourceTogglePregenTitle	Gotowe
+MainMenu/&CharacterSourceTogglePregenDescription	Pokaż tylko postacie przygotowane przez twórców gry.
+MainMenu/&CharacterSourceTogglePersonalTitle	Własne
+MainMenu/&CharacterSourceTogglePersonalDescription	Pokaż tylko postacie stworzone przez ciebie.
+MainMenu/&CharacterSourceToggleAllTitle	Wszystkie
+MainMenu/&CharacterSourceToggleAllDescription	Pokaż wszystkie postacie.
+MainMenu/&CharacterSortAlphaneticalTitle	Imię
+MainMenu/&CharacterSortCharacterLevelTitle	Poziom
+MainMenu/&CharacterSortCharacterClassTitle	Klasa
+MainMenu/&CharacterSortCharacterAncestryTitle	Pochodzenie
+MainMenu/&DifficultySettingCustomizationLabel	Szczegółowe opcje można zmienić w ustawieniach gry.
+MainMenu/&CreditsTitle	Twórcy gry
+MainMenu/&CreditsDescription	Wyświetl listę twórców gry Solasta: Crown of the Magister.
+MainMenu/&MultiplayerTitle	Gra wieloosobowa
+MainMenu/&MultiplayerDescription	Pozwala utworzyć grę wieloosobową lub do niej dołączyć.
+MainMenu/&UserLocationsTitle	Kreator lochów
+MainMenu/&UserLocationsDescription	Wybierz lochy i lokacje stworzone przez społeczność, aby w nie zagrać lub je edytować, albo stwórz własne.
+MainMenu/&DeleteCharacterDescription	Usuń tę postać z listy.
+MainMenu/&RefreshDLCTitle	Odśwież DLC
+MainMenu/&RefreshDLCDescription	Sprawdza w sklepie internetowym, które dodatki posiadasz.
+MainMenu/&CreateGameToggleTitle	Utwórz grę
+MainMenu/&JoinGameToggleTitle	Dołącz do gry

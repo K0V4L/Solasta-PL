@@ -1,0 +1,79 @@
+Stage/&AbilityScoresAssignmentDragTitle	Przeciągnij wyrzucone wartości na pola cech\n albo dopasuj je automatycznie do klasy postaci.
+Stage/&AbilityScoresAssignmentEditTitle	Rozdziel punkty między cechy.
+Stage/&AbilityScoresAssignmentEditUnlimitedTitle	Ustaw cechy według uznania.
+Stage/&AbilityScoresAvailableValuesTitle	Dostępne wartości.
+Stage/&AbilityScoresBonusFromRaceTitle	Z pochodzenia
+Stage/&AbilityScoresCurrentTitle	Obecne wartości cech
+Stage/&AbilityScoresDecreaseCannotDescription	Nie można bardziej obniżyć tej wartości.
+Stage/&AbilityScoresDecreaseDescription	Obniż wartość tej cechy.
+Stage/&AbilityScoresFreeEditionTitle	Swobodna edycja
+Stage/&AbilityScoresFreeEditionDescription	Wiernie odtwórz istniejącą postać.
+Stage/&AbilityScoresIncreaseCannotDescription	Nie można bardziej zwiększyć tej wartości.
+Stage/&AbilityScoresIncreaseCapitalDescription	Zwiększ wartość tej cechy. Koszt w punktach: {0}.
+Stage/&AbilityScoresIncreaseFreeDescription	Zwiększ wartość tej cechy (za darmo).
+Stage/&AbilityScoresMethodPointsTitle	Zakup za punkty
+Stage/&AbilityScoresMethodRollTitle	Rzuty kośćmi
+Stage/&AbilityScoresMethodTitle	Wybierz sposób ustalania cech i określ statystyki postaci.
+Stage/&AbilityScoresOptimizeTitle	Optymalizuj
+Stage/&AbilityScoresOptimizeDescription	Dopasuj przydział cech do wybranej klasy postaci.
+Stage/&AbilityScoresPointsCapitalTitle	Pula punktów
+Stage/&AbilityScoresPointsCapitalInfiniteTitle	Punkty bez limitu
+Stage/&AbilityScoresPredeterminedTitle	Standardowy zestaw
+Stage/&AbilityScoresPredeterminedDescription	Użyj gotowego zestawu 6 wartości: 15, 14, 13, 12, 10 i 8.
+Stage/&AbilityScoresRemainingPointsTitle	Pozostało
+Stage/&AbilityScoresRemainingPointsDescription	Tyle punktów możesz jeszcze wydać.
+Stage/&AbilityScoresRerollTitle	Rzuć ponownie
+Stage/&AbilityScoresRerollDescription	Wylosuj ponownie 6 cech, rzucając 4k6 i zachowując trzy najlepsze wyniki.
+Stage/&AbilityScoresResetTitle	Resetuj
+Stage/&AbilityScoresResetDescription	Cofnij przydział wszystkich cech.
+Stage/&AbilityScoresStageTitle	Cechy
+Stage/&AbilityScoresStageDescription	Ustal sześć głównych cech postaci.
+Stage/&AbilityScoresStageFailNotAllAssignedDescription	Musisz przydzielić wszystkie 6 wartości po lewej stronie ekranu.
+Stage/&AbilityScoresStageFailRemainingPointsDescription	Aby przejść dalej, musisz wydać wszystkie punkty.
+Stage/&AbilityTipTitle	Wskazówka
+Stage/&AbilityTipDescription	Najważniejsze cechy klasy {0} to: {1}, {2} i {3}.
+Stage/&BackgroundAlignmentTitle	Wybierz charakter:
+Stage/&BackgroundChose2FlagsTitle	Cechy osobowości (wybierz 2)
+Stage/&BackgroundPersonalityFlagsTitle	Cechy osobowości z przeszłości (wybierz dwie)
+Stage/&BackgroundEquipmentTitle	Ekwipunek z przeszłości
+Stage/&BackgroundFeaturesTitle	Zdolności z przeszłości
+Stage/&BackgroundSelectionStageTitle	Przeszłość
+Stage/&BackgroundSelectionStageDescription	Na tym etapie wybierasz przeszłość postaci.
+Stage/&BackgroundSelectionStageMissingAlignmentDescription	Musisz wybrać charakter.
+Stage/&BackgroundSelectionStageNoneSelectedDescription	Musisz wybrać przeszłość.
+Stage/&ClassEquipmentTitle	Ekwipunek klasowy
+Stage/&ClassFeaturesTitle	Zdolności klasowe
+Stage/&ClassSelectionStageTitle	Klasa
+Stage/&ClassSelectionStageDescription	Na tym etapie wybierasz klasę postaci i jej zdolności.
+Stage/&ClassSelectionStageNoneSelectedDescription	Musisz wybrać klasę.
+Stage/&IdentityDefinitionTitle	Tożsamość
+Stage/&IdentityDefinitionDescription	Na tym etapie określasz tożsamość postaci.
+Stage/&IdentityDefinitionStageFailEmptyName	Musisz podać imię.
+Stage/&IdentityDefinitionStageFailDuplicateName	Inna postać nosi już to imię.
+Stage/&IdentityFirstNameTitle	Imię
+Stage/&IdentityLastNameTitle	Nazwisko
+Stage/&IdentityPronounTitle	Zaimek
+Stage/&IdentityVoiceTitle	Głos
+Stage/&IdentityRandomRollTitle	Losowo
+Stage/&IdentityRandomRollDescription	Losuje imię pasujące do pochodzenia postaci.
+Stage/&IdentityMorphotypeAgeHeader	Wiek
+Stage/&IdentityMorphotypeBeardShapeHeader	Broda
+Stage/&IdentityMorphotypeBodyDecorationHeader	Ozdoby ciała
+Stage/&IdentityMorphotypeEyeColorHeader	Kolor oczu
+Stage/&IdentityMorphotypeFaceAndSkinHeader	Twarz i skóra
+Stage/&IdentityMorphotypeFaceShapeHeader	Twarz
+Stage/&IdentityMorphotypeHairColorHeader	Kolor włosów
+Stage/&IdentityMorphotypeHairShapeHeader	Fryzura
+Stage/&IdentityMorphotypeMusculatureHeader	Budowa ciała
+Stage/&IdentityMorphotypeOriginHeader	Rodowód
+Stage/&IdentityMorphotypeSkinHeader	Odcień skóry
+Stage/&IdentityScarsHeader	Blizny
+Stage/&IdentityAdditionalBackstoryHeader	Dodatkowa historia
+Stage/&IdentityAdditionalBackstoryTemporaryInput	< Wpisz tutaj swoją historię >
+Stage/&ProficiencySelectionStageTitle	Biegłości
+Stage/&ProficiencySelectionStageDescription	Na tym etapie wybierasz biegłości postaci: umiejętności, ekspertyzy, języki i inne.
+Stage/&ProficiencyAutoSelectButtonTitle	Auto
+Stage/&ProficiencyAutoSelectButtonDescription	Pozwól grze dokonać wyboru za ciebie.
+Stage/&RaceSelectionStageTitle	Pochodzenie
+Stage/&RaceSelectionStageDescription	Na tym etapie wybierasz pochodzenie postaci i wynikające z niego cechy.
+Stage/&RaceSelectionStageNoneSelectedDescription	Musisz wybrać pochodzenie.
