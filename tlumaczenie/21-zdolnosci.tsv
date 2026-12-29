@@ -1,0 +1,1421 @@
+Feature/&AbilityCheckAdvantageFormat	Ułatwienie w testach cechy {0}.
+Feature/&AbilityCheckAutomaticallyFailedFormat	Automatyczna porażka w testach cechy {0}
+Feature/&AbilityCheckBonusFormat	{0} do testów cechy {1}.
+Feature/&AbilityCheckBonusWithDiceFormat	{0}{1} do testów cechy {2}.
+Feature/&AbilityCheckDisadvantageFormat	Utrudnienie w testach cechy {0}.
+Feature/&AbilityScoreChoiceDescription	Wybierz zwiększenie cech lub dodatkowy atut.
+Feature/&AbilityScoreChoiceTitle	Wybór: cechy lub atut
+Feature/&AbilityScoreImprovementDescription	Zwiększ dwie wybrane cechy o 1 punkt albo jedną o 2 punkty.
+Feature/&AbilityScoreImprovementTitle	Cecha
+Feature/&AbilityScoreIncreaseAdvancedTitle	Cecha + umiejętność + atut
+Feature/&AbilityScoreIncreaseTitle	Zwiększenie cech
+Feature/&AcademicFeatureDescription	Nadal masz kontakty z Antykwariuszami i już teraz cieszysz się u nich dobrą opinią.
+Feature/&AcademicFeatureTitle	Zbiegły Antykwariusz
+Feature/&AcademicSkillsDescription	Biegłość w umiejętnościach Wiedza tajemna, Przyroda i Intuicja.
+Feature/&AcademicSkillsTitle	Mól książkowy
+Feature/&AcademicToolsDescription	Biegłość w używaniu różańca Manacalonu, który podobno przydaje się do zaklinania przedmiotów.
+Feature/&AcademicToolsTitle	Zaklinacz przedmiotów
+Feature/&AcolyteFeatureDescription	Zaczynasz z dobrą opinią u kapłanów swojej wiary i masz zniżki w głównej świątyni w stolicy Księstwa.
+Feature/&AcolyteFeatureTitle	Schronienie wiernych
+Feature/&AcolyteSkillsDescription	Biegłość w umiejętnościach Religia, Przyroda i Intuicja.
+Feature/&AcolyteSkillsTitle	Wykształcenie religijne
+Feature/&AcolyteSkillsToolsDescription	Biegłość w używaniu zestawu zielarskiego.
+Feature/&AcolyteSkillsToolsTitle	Tworzenie mikstur
+Feature/&ActionAffinityHunterGiantKillerDescription	Gdy duże lub większe stworzenie w promieniu jednego pola trafi cię lub chybi atakiem, możesz użyć reakcji, aby zaatakować je zaraz po jego ataku, o ile je widzisz.
+Feature/&ActionAffinityHunterGiantKillerTitle	Pogromca olbrzymów
+Feature/&ActionAffinityMarksmanReactionShotDescription	Gdy widoczny przeciwnik oddalony o co najmniej 2 pola atakuje cię bronią dystansową lub czarem, możesz użyć reakcji, aby oddać strzał po tym ataku.
+Feature/&ActionAffinityMarksmanReactionShotTitle	Strzał w odpowiedzi
+Feature/&AdditionalActionHunterHordeBreakerDescription	Raz na turę, gdy powalisz przeciwnika, możesz wykonać kolejny atak tą samą bronią przeciw innemu stworzeniu.
+Feature/&AdditionalActionHunterHordeBreakerTitle	Pogromca hord
+Feature/&AdditionalDamageDomainOblivionStrikeOblivionDescription	+1K6 obrażeń nekrotycznych przy pierwszym ataku w twojej turze.
+Feature/&AdditionalDamageDomainOblivionStrikeOblivionTitle	Cios zapomnienia
+Feature/&AdditionalDamageHunterColossusSlayerDescription	Twoja nieustępliwość potrafi zmęczyć najpotężniejszych wrogów. Gdy trafiasz stworzenie atakiem bronią, a nie ma ono pełnych punktów wytrzymałości, otrzymuje dodatkowe 1K8 obrażeń. Działa tylko raz na turę.
+Feature/&AdditionalDamageHunterColossusSlayerTitle	Zabójca kolosów
+Feature/&AdditionalFallThreshold	Bezpieczny upadek z wysokości {0} pól.
+Feature/&AffectedSpellsFormat	Działa na czary: {0}.
+Feature/&AndLine	ORAZ
+Feature/&AristocratFeatureDescription	Szlachta uważa cię za kogoś ze swojego grona, co w niektórych sytuacjach może pomóc.
+Feature/&AristocratFeatureTitle	Błękitna krew
+Feature/&AristocratSkillsDescription	Biegłość w umiejętnościach Historia, Perswazja i Zastraszanie.
+Feature/&AristocratSkillsTitle	Staranne wykształcenie
+Feature/&ArmorTrainingDescription	Biegłość: {0}
+Feature/&AttackModifierAdditionalTagFormat	Atak ma cechę: {0}
+Feature/&AttackModifierAttackRollFormat	{0} do rzutów na atak
+Feature/&AttackModifierDamageRollFormat	{0} do rzutów na obrażenia
+Feature/&AttributeIncreaseAllDescription	+{0} do wszystkich cech
+Feature/&AttributeIncreaseAny1Description	Zwiększ jedną cechę
+Feature/&AttributeIncreaseAnyNDescription	Zwiększ cechy (liczba: {0})
+Feature/&AttributeModifierSetDescription	{0} przyjmuje wartość {1}
+Feature/&AttributeSetDescription	{0} przyjmuje wartość {1}
+Feature/&AuraOfCourageTitle	Aura odwagi
+Feature/&AuraOfProtectionDescription	Daje otaczającym cię sojusznikom premię do rzutów obronnych równą twojemu modyfikatorowi z CHA (min. 1).
+Feature/&AuraOfProtectionTitle	Aura ochrony
+Feature/&AutoPreparedSpellsFormat	Poziom {0}: {1}
+Feature/&AutoPreparedSpellsOathOfDevotionTitle	Czary Przysięgi Oddania
+Feature/&AutoPreparedSpellsOathOfMotherlandTitle	Czary Przysięgi Ojczyzny
+Feature/&AutoPreparedSpellsOathOfTirmarTitle	Czary Przysięgi Tirmaru
+Feature/&Background01LanguagesTitle	Wybierz jeden dodatkowy język.
+Feature/&Background02LanguagesTitle	Wybierz dwa dodatkowe języki.
+Feature/&BackgroundLanguages	Dodatkowe języki
+Feature/&BonusFeatDescription	Wybierz dodatkowy atut dla swojej postaci.
+Feature/&BonusFeatTitle	Dodatkowy atut
+Feature/&FeatGainSingleTitle	Dodatkowy atut
+Feature/&CampAffinityElfTranceDescription	4 godziny medytacji wystarczają za odpoczynek.
+Feature/&CampAffinityElfTranceTitle	Trans
+Feature/&CantTakeActionFormat	Niedostępna akcja: {0}
+Feature/&ClericArmorProficiencyTitle	Biegłości Kapłana: zbroje
+Feature/&ClericChannelDivinityAddDescription	+1 użycie Przywołania Boskości między odpoczynkami.
+Feature/&ClericChannelDivinityAddTitle	Przywołanie Boskości (zwiększone)
+Feature/&ClericChannelDivinityDescription	Raz między odpoczynkami możesz użyć akcji Przywołania Boskości.
+Feature/&ClericChannelDivinityTitle	Przywołanie Boskości
+Feature/&PowerChannelDivinitySubtitle	Przywołanie Boskości
+Feature/&ClericDivineDomainsDescription	Wybierz jedną z domen boskich, które daje twoje bóstwo.
+Feature/&ClericDivineDomainsTitle	Domeny boskie
+Feature/&ClericSkillPointsTitle	Umiejętności Kapłana
+Feature/&ClericSpellcastingTitle	Czary Kapłana
+Feature/&ClericToolsDescription	Umiesz zapisywać magiczne zwoje.
+Feature/&ClericToolsTitle	Zapisywanie zwojów
+Feature/&ClericTurnUndeadShortTitle	Odpędzanie nieumarłych
+Feature/&ClericTurnUndeadTitle	Przywołanie Boskości: Odpędzanie nieumarłych
+Feature/&ClericTurnUndeadDescription	Użyj Przywołania Boskości, aby zmusić do ucieczki nieumarłych w promieniu 6 pól, którzy cię widzą i nie zdadzą rzutu obronnego na Mądrość.
+Feature/&ClericWeaponProficiencyTitle	Biegłości Kapłana: broń
+Feature/&ConditionAttackOfOpportunityImmunityTitle	Niewrażliwość na ataki okazyjne
+Feature/&ConditionAttackOnMeAdvantageTitle	Rzuty na atak przeciw temu stworzeniu mają ułatwienie
+Feature/&ConditionAttackOnMeDisadvantageTitle	Rzuty na atak przeciw temu stworzeniu mają utrudnienie
+Feature/&ConditionExpertClimberFormat	Trudne powierzchnie do wspinaczki są dla ciebie zwyczajne
+Feature/&ConditionFastClimberFormat	Wspinaczka nie kosztuje cię dodatkowego ruchu
+Feature/&ConditionImmunityFormat	Niewrażliwość na stan: „{0}”
+Feature/&ConditionMovementAddBaseFormat	Podwojona szybkość podstawowa
+Feature/&ConditionMovementAddBaseFormatSingle	Podwojona szybkość podstawowa ({0})
+Feature/&ConditionMovementAdditiveModifierFormat	{0} do szybkości
+Feature/&ConditionMovementAdditiveModifierFormatSingle	{0} do szybkości ({1})
+Feature/&ConditionMovementCanMoveOnWallsFormat	Może poruszać się po ścianach
+Feature/&ConditionMovementEnhancedJumpFormat	Może bez ryzyka skakać na największą odległość.
+Feature/&ConditionMyAttackAddDiceFormat	+{0}{1} do rzutów na atak
+Feature/&ConditionMyAttackAddFormat	+{0} do rzutów na atak
+Feature/&ConditionMyAttackAdvantageTitle	Rzuty na atak tego stworzenia mają ułatwienie
+Feature/&ConditionMyAttackDisadvantageTitle	Rzuty na atak tego stworzenia mają utrudnienie
+Feature/&ConditionMyAttackSubstractDiceFormat	-{0}{1} do rzutów na atak
+Feature/&ConditionMyAttackSubstractFormat	-{0} do rzutów na atak
+Feature/&ConditionSavingThrowAdvantageFormat	Ułatwienie w rzutach obronnych przeciw stanowi: {0}
+Feature/&ConditionSavingThrowDisadvantageFormat	Utrudnienie w rzutach obronnych przeciw stanowi: {0}
+Feature/&DamageImmunityFormat	Niewrażliwość na {0}: wszystkie obrażenia są anulowane
+Feature/&DamageResistanceFormat	Odporność na {0}: obrażenia są zmniejszone o połowę
+Feature/&DamageSavingThrowAdvantageFormat	Ułatwienie w rzutach obronnych przeciw: {0}
+Feature/&DamageSavingThrowDisadvantageFormat	Utrudnienie w rzutach obronnych przeciw: {0}
+Feature/&DamageTagsIgnoringFormat	z wyjątkiem ataków: {0}
+Feature/&DamageVulnerabilityFormat	Podatność na {0}: obrażenia są podwojone
+Feature/&DiceGamerDescription	Biegłość w używaniu zestawu do gier.
+Feature/&DiceGamerTitle	Kościarz
+Feature/&DomainBattleBonusProficiencyDescription	Broń żołnierska
+Feature/&DomainBattleBonusProficiencyTitle	Dodatkowa biegłość
+Feature/&DomainLifeBonusProficiencyTitle	Dodatkowa biegłość
+Feature/&RoguishDarkweaverBonusProficiencyTitle	Dodatkowa biegłość
+Feature/&DomainBattleDecisiveStrikeDescription	Po udanym ataku użyj Przywołania Boskości, aby dodać 1K6 do obrażeń i ogłuszyć cel (udany rzut obronny zapobiega). Obrażenia rosną o 1K6 co 3 poziomy powyżej 2.
+Feature/&DomainBattleDecisiveStrikeShortTitle	Decydujący cios
+Feature/&DomainBattleDecisiveStrikeTitle	Decydujący cios
+Feature/&DomainBattleDivineWrathDescription	Użyj akcji, aby zyskać 3 tymczasowe PW na poziom kapłana. Odnawia się po długim odpoczynku.
+Feature/&DomainBattleDivineWrathTitle	Boska wytrwałość
+Feature/&DomainBattleDomainSpellsTitle	Czary domeny Bitwy
+Feature/&DomainBattleHeraldOfBattleDescription	Sojusznicy na sąsiednich polach zyskują +1 do rzutów na atak, obrażeń, KP i rzutów obronnych.
+Feature/&DomainBattleHeraldOfBattleTitle	Herold bitwy
+Feature/&DomainElementalColdBonusCantripTitle	Dodatkowa sztuczka (zimno)
+Feature/&DomainElementalColdPrimalHarmonyTitle	Pierwotna harmonia (zimno)
+Feature/&DomainElementalDiscipleOfTheElementsDescription	Użyj reakcji, aby zyskać niewrażliwość na żywioł swojej domeny, który zamiast ranić będzie cię leczyć.
+Feature/&DomainElementalDiscipleOfTheElementsTitle	Uczony żywiołów
+Feature/&DomainElementalDomainSpellsTitle	Czary domeny Żywiołów
+Feature/&DomainElementalFireBonusCantripTitle	Dodatkowa sztuczka (ogień)
+Feature/&DomainElementalFireBurstDescription	Użyj Przywołania Boskości, aby zadać celowi w promieniu 12 pól 3K8 obrażeń od ognia. Udany rzut obronny na Zręczność zmniejsza je o połowę.
+Feature/&DomainElementalFireBurstShortTitle	Wybuch ognia
+Feature/&DomainElementalFireBurstTitle	Przywołanie Boskości: Wybuch ognia
+Feature/&DomainElementalFirePrimalHarmonyTitle	Pierwotna harmonia (ogień)
+Feature/&DomainElementalIceLanceDescription	Użyj Przywołania Boskości na celu w promieniu 12 pól. Cel musi zdać rzut obronny na Zręczność, inaczej zostanie odepchnięty o 2 pola i otrzyma 2K8 obrażeń od zimna.
+Feature/&DomainElementalIceLanceShortTitle	Lodowa lanca
+Feature/&DomainElementalIceLanceTitle	Przywołanie Boskości: Lodowa lanca
+Feature/&DomainElementalLightningBladeDescription	Użyj Przywołania Boskości, aby zadać celowi w promieniu 12 pól 1K8 obrażeń od elektryczności. Po nieudanym rzucie obronnym na Zręczność cel jest też ogłuszony do końca swojej następnej tury.
+Feature/&DomainElementalLightningBladeShortTitle	Ostrze błyskawicy
+Feature/&DomainElementalLightningBladeTitle	Przywołanie Boskości: Ostrze błyskawicy
+Feature/&DomainElementalLightningBonusCantripTitle	Dodatkowa sztuczka (elektryczność)
+Feature/&DomainElementalLightningPrimalHarmonyTitle	Pierwotna harmonia (elektryczność)
+Feature/&DomainInsightDivineEyeDescription	Ułatwienie przy wykrywaniu pułapek, ukrytych drzwi i przedmiotów
+Feature/&DomainInsightDivineEyeTitle	Boskie oko
+Feature/&DomainInsightDivineIntuitionDescription	Ułatwienie w testach umiejętności Wiedza tajemna, Historia i Przyroda
+Feature/&DomainInsightDivineIntuitionTitle	Boska intuicja
+Feature/&DomainInsightForeknowledgeDescription	Użyj Przywołania Boskości, aby zobaczyć najbliższą przyszłość i lepiej unikać ataków. Przez 1 minutę pierwszy atak na ciebie (oprócz pchnięcia) po twojej turze ma utrudnienie.
+Feature/&DomainInsightForeknowledgeShortTitle	Przewidywanie
+Feature/&DomainInsightForeknowledgeTitle	Przywołanie Boskości: Przewidywanie
+Feature/&DomainInsightInspiredDiplomatDescription	Zawsze znasz szanse powodzenia opcji dialogowych, które wymagają testu cechy (Perswazja, Oszustwo lub Zastraszanie).
+Feature/&DomainInsightInspiredDiplomatTitle	Natchniony dyplomata
+Feature/&DomainLawCommandingPresenceDescription	Biegłość w Zastraszaniu.\n Ułatwienie w testach Zastraszania
+Feature/&DomainLawCommandingPresenceTitle	Władcza postawa
+Feature/&DomainLawDomainSpellsTitle	Czary domeny Prawa
+Feature/&DomainLawForceOfLawDescription	Użyj Przywołania Boskości przy rzucaniu ofensywnego czaru, aby nałożyć na cel utrudnienie w rzucie obronnym.
+Feature/&DomainLawForceOfLawShortTitle	Siła prawa
+Feature/&DomainLawForceOfLawTitle	Przywołanie Boskości: Siła prawa
+Feature/&DomainLawHolyRetributionDescription	Gdy zrani cię atak wręcz, możesz w reakcji użyć Przywołania Boskości i oddać cios bronią białą, dodając (2K6 + poziom kapłana) obrażeń psychicznych.
+Feature/&DomainLawHolyRetributionShortTitle	Święta odpłata
+Feature/&DomainLawHolyRetributionTitle	Przywołanie Boskości: Święta odpłata
+Feature/&DomainLawUnyieldingEnforcerDescription	Ułatwienie w rzutach przeciw pchnięciu lub przesunięciu magią
+Feature/&DomainLawUnyieldingEnforcerTitle	Nieugięty egzekutor
+Feature/&DomainLawWordOfLawDescription	Przerwij wrogowi koncentrację na czarze
+Feature/&DomainLawWordOfLawTitle	Słowo prawa
+Feature/&DomainLifeBlessedHealerDescription	Gdy rzucasz czar 1. lub wyższego poziomu, który przywraca punkty wytrzymałości innemu stworzeniu, odzyskujesz (2 + poziom czaru) punktów wytrzymałości.
+Feature/&DomainLifeBlessedHealerTitle	Błogosławiony uzdrowiciel
+Feature/&DomainLifeBonusProficiencyDescription	Biegłość w ciężkich zbrojach.
+Feature/&DomainLifeDiscipleOfLifeDescription	Gdy rzucasz czar leczący, cel odzyskuje dodatkowe PW równe (2 x poziom czaru).
+Feature/&DomainLifeDiscipleOfLifeTitle	Uczeń życia
+Feature/&DomainLifeDomainSpellsTitle	Czary domeny Życia
+Feature/&DomainLifePreserveLifeDescription	Przywróć (5 x poziom kapłana) punktów wytrzymałości co najmniej jednemu sojusznikowi w promieniu 6 pól, do połowy jego maksimum.
+Feature/&DomainLifePreserveLifeShortTitle	Ochrona życia
+Feature/&DomainLifePreserveLifeTitle	Przywołanie Boskości: Ochrona życia
+Feature/&DomainOblivionBonusCantripTitle	Dodatkowa sztuczka
+Feature/&DomainSunBonusCantripTitle	Dodatkowa sztuczka
+Feature/&PointPoolCircleLandBonusCantripTitle	Dodatkowa sztuczka
+Feature/&DomainOblivionDomainSpellsTitle	Czary domeny Zapomnienia
+Feature/&DomainOblivionGateKeeperDescription	Dopóki zachowujesz przytomność, ty i członkowie drużyny w promieniu 6 pól macie ułatwienie w rzutach obronnych przeciw śmierci.
+Feature/&DomainOblivionGateKeeperTitle	Strażnik bramy
+Feature/&DomainOblivionHeraldOfPainDescription	Użyj Przywołania Boskości, aby zadać ból wrogom w promieniu 6 pól. Wrogowie, którzy nie zdadzą rzutu obronnego na Mądrość, otrzymują 1K8 obrażeń nekrotycznych i są zatruci.
+Feature/&DomainOblivionHeraldOfPainShortTitle	Herold bólu
+Feature/&DomainOblivionHeraldOfPainTitle	Przywołanie Boskości: Herold bólu
+Feature/&DomainOblivionPeacefulRestDescription	Podczas obozowania zmniejsza szansę ataku i chroni przed zaskoczeniem.
+Feature/&DomainOblivionPeacefulRestTitle	Spokojny odpoczynek
+Feature/&DomainSpellsDescription	Na twojej liście i zawsze przygotowane: \n {0}
+Feature/&DomainSunBonusCantripDescription	Światło
+Feature/&DomainSunDomainSpellsTitle	Czary domeny Słońca
+Feature/&DomainSunHeraldOfTheSunDescription	Użyj Przywołania Boskości, aby otoczyć jaśniejącym światłem widocznego wroga w promieniu 6 pól. Zadaje 1K8 obrażeń świetlistych +2 na poziom kapłana (połowa po udanym rzucie obronnym na Kondycję) i oślepia na 1 minutę (udany rzut zapobiega).
+Feature/&DomainSunHeraldOfTheSunShortTitle	Herold słońca
+Feature/&DomainSunHeraldOfTheSunTitle	Przywołanie Boskości: Herold słońca
+Feature/&DomainSunHolyRadianceDescription	Gdy rzucasz Święty płomień, cel ma utrudnienie w rzucie obronnym.
+Feature/&DomainSunHolyRadianceTitle	Święty blask
+Feature/&DomainSunIndomitableLightDescription	Użyj Przywołania Boskości, aby stworzyć kulę słonecznego światła, która działa na stworzenia wrażliwe na światło i rozprasza ciemność.
+Feature/&DomainSunIndomitableLightShortTitle	Nieugięte światło
+Feature/&DomainSunIndomitableLightTitle	Przywołanie Boskości: Nieugięte światło
+Feature/&DomainSunSoothingHandDescription	Ulecz sojusznika i usuń jeden szkodliwy stan.
+Feature/&DomainSunSoothingHandTitle	Kojąca dłoń
+Feature/&DwarfHillToughnessDescription	+1 punkt wytrzymałości na poziom
+Feature/&DwarfHillToughnessTitle	Krasnoludzka krzepa
+Feature/&DwarfLanguagesDescription	Wspólny, krasnoludzki
+Feature/&DwarfLanguagesTitle	Języki
+Feature/&ElfSylvanLanguagesTitle	Języki
+Feature/&HalfElfLanguagesTitle	Języki
+Feature/&HalflingIslandLanguagesTitle	Języki
+Feature/&HalflingMarshLanguagesTitle	Języki
+Feature/&HighElfLanguagesTitle	Języki
+Feature/&HumanLanguagesTitle	Języki
+Feature/&DragonbornLanguagesTitle	Języki
+Feature/&DwarfResilienceDescription	Ułatwienie w rzutach obronnych przeciw truciźnie\n Odporność na obrażenia od trucizny
+Feature/&DwarfResilienceTitle	Krasnoludzka odporność
+Feature/&DwarfSnowEnduranceDescription	+2 do rzutów obronnych na Kondycję.
+Feature/&DwarfSnowEnduranceTitle	Wytrzymałość śnieżnych krasnoludów
+Feature/&DwarfSnowWeaponTrainingDescription	Masz biegłość we wszystkich rodzajach kusz.
+Feature/&DwarfSnowWeaponTrainingTitle	Biegłość w kuszach
+Feature/&DwarfWeaponTrainingTitle	Krasnoludzkie szkolenie bojowe
+Feature/&ElfFeyAncestryDescription	Ułatwienie w rzutach obronnych przeciw zauroczeniu\n Niewrażliwość na magiczny sen
+Feature/&ElfFeyAncestryTitle	Baśniowe pochodzenie
+Feature/&ElfHighCastSpellDescription	Wybierz jedną sztuczkę Czarodzieja, opartą na Inteligencji.
+Feature/&ElfHighCastSpellTitle	Sztuczka elfa wysokiego
+Feature/&ElfKeenSensesDescription	Biegłość w Percepcji.
+Feature/&ElfKeenSensesTitle	Wyostrzone zmysły
+Feature/&ElfSylvanLanguagesDescription	Wspólny, elficki, krasnoludzki i niziołkowy
+Feature/&ElfSylvanSurvivalDescription	Biegłość w Przetrwaniu i Atletyce.\n Ułatwienie w Przetrwaniu podczas polowania
+Feature/&ElfSylvanSurvivalTitle	Leśna zaradność
+Feature/&ElfWeaponTrainingTitle	Elfickie szkolenie bojowe
+Feature/&EquipmentAffinityDoubleCarryingCapacity	Udźwig jest podwojony.
+Feature/&FeatGainSingleDescription	Jeden wybrany atut
+Feature/&FeatureSetHunterHuntersPreyDescription	Wybierz jedną ze specjalizacji łowieckich:
+Feature/&FeatureSetHunterHuntersPreyTitle	Zdobycz myśliwego
+Feature/&FighterActionSurgeDescription	Natychmiast odzyskujesz akcję główną. Zdolność odnawia się po krótkim lub długim odpoczynku.
+Feature/&FighterActionSurgeTitle	Zryw
+Feature/&FighterArmorProficiencyTitle	Biegłości Wojownika: zbroje
+Feature/&FighterExtraAttackDescription	Gdy używasz akcji Atak lub Pchnięcie, możesz zaatakować o jeden raz więcej na turę walki.
+Feature/&FighterExtraAttackTitle	Dodatkowy atak
+Feature/&FighterFightingStyleDescription	Wybierz styl walki jako specjalizację.
+Feature/&FighterFightingStyleTitle	Styl walki
+Feature/&FighterMartialArchetypesDescription	Wybierz archetyp bitewny.
+Feature/&FighterMartialArchetypesTitle	Archetypy bitewne
+Feature/&FighterSecondWindDescription	Odzyskaj (1K10 + poziom) PW akcją dodatkową.
+Feature/&FighterSecondWindTitle	Drugi oddech
+Feature/&FighterSkillPointsTitle	Umiejętności Wojownika
+Feature/&FighterWeaponProficiencyTitle	Biegłości Wojownika: broń
+Feature/&FightingStyleGreatWeaponRerollDescription	{0} przerzuca kość obrażeń {1} z {2} na {3} dzięki stylowi Walka wielką bronią.
+Feature/&GenericCastSpellDescription	Może rzucać czary z listy: {0}
+Feature/&GenericCastSpellTitle	Rzucanie czarów
+Feature/&MartialSpellbladeSpellcastingTitle	Rzucanie czarów
+Feature/&RoguishShadowcasterSpellcastingTitle	Rzucanie czarów
+Feature/&HalfElfAbilityScoreIncreaseDescription	Charyzma +2, zwiększ 2 inne cechy o 1 punkt.
+Feature/&HalfElfLanguagesDescription	Wspólny, elficki i jeden wybrany język
+Feature/&HighElfLanguagesDescription	Wspólny, elficki i jeden wybrany język
+Feature/&HalflingBraveTitle	Odwaga
+Feature/&HalflingIslandLanguagesDescription	Wspólny, niziołkowy i jeden wybrany język
+Feature/&HalflingLuckyDescription	Gdy w rzucie na atak, teście cechy lub rzucie obronnym wypadnie 1, rzuć ponownie i użyj nowego wyniku.
+Feature/&HalflingLuckyRerollDescription	{0} ma niziołcze szczęście i przerzuca fatalny rzut ({1}) z {2} na {3}.
+Feature/&HalflingLuckyTitle	Szczęściarz
+Feature/&HalflingMarshHidingTitle	Ukrywanie się bagiennych niziołków
+Feature/&HalflingMarshLanguagesDescription	Wspólny, niziołkowy
+Feature/&HalflingMarshTerrainDescription	Potrafisz sprawnie wędrować po bagnach.
+Feature/&HalflingMarshTerrainTitle	Mieszkaniec bagien
+Feature/&HalflingNimblenessDescription	Możesz przechodzić przez pole zajęte przez stworzenie większe od ciebie.
+Feature/&HalflingNimblenessTitle	Niziołcza zwinność
+Feature/&HalflingRopedancingDescription	Ułatwienie w testach Zręczności (Akrobatyka)
+Feature/&HalflingRopedancingTitle	Chodzenie po linie
+Feature/&HealBackFormat	Obrażenia typu „{0}” w rzeczywistości leczą to stworzenie.
+Feature/&HealBackUpToFormat	Obrażenia typu „{0}” w rzeczywistości leczą to stworzenie, do {1} punktów wytrzymałości.
+Feature/&HealingModifierNotHitPointGainDescription	Nie może odzyskiwać punktów wytrzymałości
+Feature/&HumanAbilityScoreChoiceDescription	Zwiększ wszystkie cechy o 1 punkt albo zwiększ 2 cechy o 1 punkt i zyskaj dodatkową umiejętność oraz atut.
+Feature/&HumanAbilityScoreChoiceTitle	Wybór zwiększenia cech
+Feature/&HumanLanguagesDescription	Wspólny i jeden wybrany język.
+Feature/&ImmuneSpellsPluralFormat	Niewrażliwość na czary: {0}
+Feature/&ImmuneSpellsSingleFormat	Niewrażliwość na czar {0}
+Feature/&LawkeeperFeatureDescription	Masz łatwiejszy dostęp do informacji i osób na oficjalnych stanowiskach.
+Feature/&LawkeeperFeatureTitle	Tarcza Księstwa
+Feature/&LawkeeperSkillsDescription	Biegłość w Percepcji i Zastraszaniu
+Feature/&LawkeeperSkillsMartialDescription	Biegłość w broni żołnierskiej.
+Feature/&LawkeeperSkillsMartialTitle	Egzekutor
+Feature/&LawkeeperSkillsTitle	Detektyw
+Feature/&ListSeparatorFinalOrTitle	lub
+Feature/&ListSeparatorFinalTitle	i
+Feature/&LowlifeFeatureDescription	Możesz usłyszeć o zadaniach pobocznych związanych z działalnością przestępczą.
+Feature/&LowlifeFeatureTitle	Siatka półświatka
+Feature/&LowlifeSkillsDescription	Biegłość w Skradaniu, Zręcznej dłoni i Oszustwie.
+Feature/&LowlifeSkillsTitle	Kieszonkowiec
+Feature/&LowlifeSkillsToolsDescription	Biegłość w narzędziach złodziejskich.
+Feature/&LowlifeSkillsToolsTitle	Włamania
+Feature/&MagicAffinityTraditionLoreMasterSpellAcademicDescription	Przy każdym awansie uczysz się jednego dodatkowego czaru.
+Feature/&MagicAffinityTraditionLoreMasterSpellAcademicTitle	Uczony czarów
+Feature/&MagicWeapon2Description	Magiczny atak, +2 do rzutów na atak i obrażenia
+Feature/&MagicWeapon3Description	Magiczny atak, +3 do rzutów na atak i obrażenia
+Feature/&MagicWeaponDescription	Magiczny atak, +1 do rzutów na atak i obrażenia
+Feature/&MartialChampionImprovedCriticalDescription	Twoje ataki bronią trafiają krytycznie przy wyniku 19 lub 20.
+Feature/&MartialChampionImprovedCriticalTitle	Ulepszone trafienie krytyczne
+Feature/&MartialMountainerShieldBashDescription	Ułatwienie przy pchnięciach, gdy używasz tarczy.
+Feature/&MartialMountainerShieldBashTitle	Cios tarczą
+Feature/&MartialMountainerTunnelFighterDescription	Gdy używasz tarczy i masz ścianę z jednej z czterech stron (bez przekątnych), zyskujesz +2 do KP.
+Feature/&MartialMountainerTunnelFighterTitle	Tunelowy wojownik
+Feature/&MartialSpellBladeMagicWeaponDescription	Twoje ataki bronią są magiczne wobec stworzeń odpornych lub niewrażliwych na ataki niemagiczne.
+Feature/&MartialSpellBladeMagicWeaponTitle	Magiczna broń
+Feature/&MartialSpellbladeSpellcastingDescription	Rzucasz czary i sztuczki czarodzieja ze szkół Przywoływania, Wywoływania, Przemiany i Zauroczenia.
+Feature/&MoveBurrowDescription	Kopanie {0}
+Feature/&MoveClimbDescription	Wspinaczka {0}
+Feature/&MoveDescription	Podstawowa szybkość chodu w polach.
+Feature/&MoveFlyDescription	Lot {0}
+Feature/&MoveIncorporealDescription	Bezcielesność {0}
+Feature/&MoveSwimDescription	Pływanie {0}
+Feature/&MoveTitle	Ruch
+Feature/&MyselfFamilyRestrictionsFormat	Jeśli stworzenie to: {0}
+Feature/&NoContentTitle	Brak
+Feature/&NullifiedByFormat	Chyba że atakujący ma: {0}
+Feature/&PaladinArmorProficiencyTitle	Biegłości Paladyna: zbroje
+Feature/&PaladinCureDiseaseDescription	Wydaj 5 punktów z puli leczenia, aby uleczyć jedną chorobę.
+Feature/&PaladinCureDiseaseTitle	Leczenie choroby
+Feature/&PaladinDivineSenseDescription	Ujawnia niebian, czarty i nieumarłych.
+Feature/&PaladinDivineSenseTitle	Boski zmysł
+Feature/&PaladinDivineSmiteDescription	Gdy trafiasz stworzenie bronią białą, możesz zużyć komórkę czaru, aby zadać 2K8 dodatkowych obrażeń świetlistych. +1K8 za każdy poziom komórki powyżej 1., +1K8 przeciw nieumarłym i czartom.
+Feature/&PaladinDivineSmiteTitle	Boskie ugodzenie
+Feature/&PaladinHealingPoolDescription	Pula mocy leczenia, 5 punktów na poziom paladyna.
+Feature/&PaladinHealingPoolTitle	Pula leczenia
+Feature/&PaladinLayonHandsDescription	Wydaj punkty z puli leczenia, aby przywrócić utracone PW.
+Feature/&PaladinLayonHandsHyeronimusDescription	Przywraca dużą liczbę utraconych PW.
+Feature/&PaladinLayonHandsTitle	Nakładanie rąk
+Feature/&PaladinNeutralizePoisonDescription	Wydaj 5 punktów z puli Nakładania rąk, aby zneutralizować jedną truciznę.
+Feature/&PaladinNeutralizePoisonTitle	Neutralizacja trucizny
+Feature/&PaladinSacredOathDescription	Wybierz i złóż świętą przysięgę, która na zawsze zwiąże cię jako paladyna!
+Feature/&PaladinSacredOathTitle	Święte przysięgi
+Feature/&PaladinSkillsTitle	Umiejętności Paladyna
+Feature/&PaladinSpellcastingTitle	Czary Paladyna
+Feature/&PaladinWeaponProficiencyTitle	Biegłości Paladyna: broń
+Feature/&PerceptionAffinityDivinelyRevealedDescription	Typ i położenie tego stworzenia są ujawnione.
+Feature/&PhilosopherFeatureDescription	Zbierasz rośliny i tworzysz mikstury szybciej niż ktoś, kto nigdy nie wyszedł poza pracownię.
+Feature/&PhilosopherFeatureTitle	Zielarz
+Feature/&PhilosopherSkillsDescription	Biegłość w Medycynie i Perswazji.
+Feature/&PhilosopherSkillsTitle	Medyk
+Feature/&PhilosopherToolsDescription	Biegłość w zestawie zielarskim.
+Feature/&PhilosopherToolsTitle	Alchemik
+Feature/&PowerOathOfDevotionSacredWeaponDescription	Użyj Przywołania Boskości, aby pobłogosławić broń. Przez 1 minutę dodajesz modyfikator z Charyzmy do trafienia tą bronią (minimum +1). Broń świeci też jasnym światłem na 4 pola i słabym na kolejne 4, a jej ataki są magiczne.
+Feature/&PowerOathOfDevotionSacredWeaponShortTitle	Święta broń
+Feature/&PowerOathOfDevotionSacredWeaponTitle	Przywołanie Boskości: Święta broń
+Feature/&PowerOathOfDevotionTurnUnholyDescription	Użyj Przywołania Boskości, aby zmusić do ucieczki czarty i nieumarłych w promieniu 6 pól, którzy cię widzą i nie zdadzą rzutu obronnego na Mądrość.
+Feature/&PowerOathOfDevotionTurnUnholyShortTitle	Odpędzanie nieczystych
+Feature/&PowerOathOfDevotionTurnUnholyTitle	Przywołanie Boskości: Odpędzanie nieczystych
+Feature/&PowerOathOfMotherlandFieryPresenceDescription	Użyj Przywołania Boskości, aby oślepić przeciwników w promieniu 12 pól, którzy nie zdadzą rzutu obronnego na Zręczność. Stworzenia z widzeniem w ciemności lub lepszym mają utrudnienie. Oślepienie trwa 1K4 tury.
+Feature/&PowerOathOfMotherlandFieryPresenceShortTitle	Ognista obecność
+Feature/&PowerOathOfMotherlandFieryPresenceTitle	Przywołanie Boskości: Ognista obecność
+Feature/&PowerOathOfMotherlandFieryWrathDescription	Użyj Przywołania Boskości na stworzeniu w promieniu 12 pól, aby zadać (2K6 + poziom paladyna) obrażeń od ognia i je podpalić. Cel może zgasić ogień testem Zręczności o ST 10, inaczej otrzymuje 1K6 obrażeń od ognia na turę przez minutę.
+Feature/&PowerOathOfMotherlandFieryWrathShortTitle	Ognisty gniew
+Feature/&PowerOathOfMotherlandFieryWrathTitle	Przywołanie Boskości: Ognisty gniew
+Feature/&PowerOathOfTirmarGoldenSpeechDescription	Użyj Przywołania Boskości, aby zyskać ułatwienie w testach Perswazji i Zastraszania na godzinę.
+Feature/&PowerOathOfTirmarGoldenSpeechShortTitle	Złote usta
+Feature/&PowerOathOfTirmarGoldenSpeechTitle	Przywołanie Boskości: Złote usta
+Feature/&PowerOathOfTirmarSmiteTheHiddenDescription	Użyj Przywołania Boskości, aby zadawać 1K6 dodatkowych obrażeń świetlistych przeciwnikom z naturalną zmiennokształtnością lub widzeniem w ciemności (2K6, jeśli mają obie cechy). Efekt trwa 1 minutę.
+Feature/&PowerOathOfTirmarSmiteTheHiddenShortTitle	Plaga ukrytych
+Feature/&PowerOathOfTirmarSmiteTheHiddenTitle	Przywołanie Boskości: Plaga ukrytych
+Feature/&PowerReckless_Description	Ułatwienie w atakach wręcz, ale wrogowie też mają ułatwienie w atakach na brawurową postać.
+Feature/&PowerReckless_Title	Brawura
+Feature/&PowerStandardSubtitle	Moc
+Feature/&PowerTraditionGreenmageMagicalArrowDescription	Twoja strzała może przy trafieniu zmienić się w pnącze. Cel musi zdać rzut obronny na Siłę, inaczej zostanie unieruchomiony do końca twojej następnej tury. Liczba użyć jest równa twojemu modyfikatorowi z Inteligencji (minimum 1). Wszystkie użycia odnawiają się po długim odpoczynku.
+Feature/&PowerTraditionGreenmageMagicalArrowTitle	Oplątujący strzał
+Feature/&PowerTraditionShockArcanistArcaneFuryDescription	Przez 1 minutę dodajesz premię z biegłości i premię z INT do obrażeń czarów Wywoływania. Odnawia się po długim odpoczynku.
+Feature/&PowerTraditionShockArcanistArcaneFuryTitle	Magiczna furia
+Feature/&ProficiencyMarksmanToolChoiceDescription	Zestaw zielarski lub zestaw truciciela.
+Feature/&ProficiencyMarksmanToolChoiceTitle	Dodatkowe biegłości
+Feature/&ProficiencyOathOfTirmarBonusLanguageDescription	Składając Przysięgę Tirmaru, poznajesz język tirmariański.
+Feature/&ProficiencyOathOfTirmarBonusLanguageTitle	Dodatkowy język
+Feature/&RangerArchetypeDescription	Wybierz archetyp Łowcy, który poprowadzi cię w podróżach.
+Feature/&RangerArchetypeTitle	Archetypy Łowcy
+Feature/&RangerArmorProficiencyTitle	Biegłości Łowcy: zbroje
+Feature/&RangerFavoredEnemyDescription	Zyskujesz ułatwienie w testach cech wobec stworzeń tego typu oraz dodatkowe obrażenia przeciw nim, równe twojemu poziomowi wiedzy.
+Feature/&RangerFavoredEnemyTitle	Ulubiony wróg
+Feature/&RangerNaturalExplorerByTypeDescription	Świetnie radzisz sobie z życiem i podróżą w terenie typu: {0}.
+Feature/&RangerNaturalExplorerByTypeTitle	Urodzony odkrywca: {0}
+Feature/&RangerNaturalExplorerDescription	Świetnie radzisz sobie z życiem i podróżą w określonym typie terenu.
+Feature/&RangerNaturalExplorerTitle	Urodzony odkrywca
+Feature/&RangerPrimevalAwarenessDescription	Wykrywa obecność określonych typów stworzeń w lokacji.
+Feature/&RangerPrimevalAwarenessTitle	Pierwotna czujność
+Feature/&RangerShadowTamerDarkSlayerDescription	Gdy atakujesz bronią stworzenie z doskonałym widzeniem w ciemności, dodajesz do obrażeń premię z biegłości.
+Feature/&RangerShadowTamerDarkSlayerTitle	Mroczny pogromca
+Feature/&RangerShadowTamerTunnelWisdomDescription	W słabym świetle lub ciemności masz ułatwienie w rzutach obronnych na Zręczność.
+Feature/&RangerShadowTamerTunnelWisdomTitle	Mądrość tuneli
+Feature/&RangerSkillsTitle	Umiejętności Łowcy
+Feature/&RangerSpellcastingTitle	Czary Łowcy
+Feature/&RangerWeaponProficiencyTitle	Biegłości Łowcy: broń
+Feature/&RitualCastingPreparedDescription	Możesz rzucić czar jako rytuał, jeśli ma cechę rytuału i jest przygotowany.
+Feature/&RitualCastingPreparedTitle	Rytuały
+Feature/&RitualCastingSpellbookTitle	Rytuały
+Feature/&RitualCastingSelectedTitle	Rytuały
+Feature/&RitualCastingSpellbookDescription	Możesz rzucić czar jako rytuał, jeśli ma cechę rytuału i znajduje się w twojej księdze czarów. Nie musi być przygotowany.
+Feature/&RogueArmorProficiencyTitle	Biegłości Łotra: zbroje
+Feature/&RogueCunningActionDescription	W każdej swojej turze walki możesz wykonać akcję dodatkową, ale tylko Sprint, Odwrót lub Ukrycie się.
+Feature/&RogueCunningActionTitle	Sprytna akcja
+Feature/&RogueEvasionTitle	Nieuchwytny cel
+Feature/&MonkEvasionTitle	Nieuchwytny cel
+Feature/&RangerHunterEvasionTitle	Nieuchwytny cel
+Feature/&RogueExpertiseDescription	Wybierz 2 umiejętności lub narzędzia, w których masz biegłość, aby podwoić w nich premię.
+Feature/&RogueExpertiseTitle	Ekspertyza
+Feature/&RogueRoguishArchetypesDescription	Wybierz archetyp Łotra, który ukierunkuje twoje talenty.
+Feature/&RogueRoguishArchetypesTitle	Archetypy Łotra
+Feature/&RogueSkillPointsTitle	Umiejętności Łotra
+Feature/&RogueSneakAttackDescription	Raz na turę 1K6 dodatkowych obrażeń (+1K6 co 2 poziomy) jednemu stworzeniu trafionemu z ułatwieniem bronią finezyjną lub dystansową. Ułatwienie nie jest potrzebne, gdy obok celu stoi aktywny sojusznik.
+Feature/&RogueSneakAttackTitle	Atak z zaskoczenia
+Feature/&RogueToolsTitle	Narzędzia Łotra
+Feature/&RogueWeaponProficiencyTitle	Biegłości Łotra: broń
+Feature/&RoguishDarkweaverBonusProficiencyDescription	Biegłość w zestawie truciciela.
+Feature/&RoguishDarkweaverPredatorDescription	Gdy trafiasz bronią dystansową wroga stojącego niżej, dodaj do obrażeń premię z biegłości.
+Feature/&RoguishDarkweaverPredatorTitle	Drapieżnik
+Feature/&Cutthroat_Predator_Title	Drapieżnik
+Feature/&RoguishDarkweaverSpiderOnWallDescription	Wspinaczka nie kosztuje cię już dodatkowego ruchu, a trudne powierzchnie są dla ciebie zwyczajne.
+Feature/&RoguishDarkweaverSpiderOnWallTitle	Pająk na ścianie
+Feature/&RoguishShadowcasterShadowDodgeDescription	Akcją dodatkową teleportuj się na widoczne pole w promieniu 5 pól. Odnawia się po odpoczynku.
+Feature/&RoguishShadowcasterShadowDodgeTitle	Unik w cieniu
+Feature/&RoguishShadowcasterSpellcastingDescription	Rzucasz czary i sztuczki czarodzieja ze szkół Poznania, Iluzji, Nekromancji i Odpychania.
+Feature/&RoguishThiefFastHandsDescription	Sprytna akcja pozwala też użyć przedmiotu.
+Feature/&RoguishThiefFastHandsTitle	Szybkie ręce
+Feature/&RoguishThiefSecondStoryDescription	Wspinaczka nie kosztuje cię już dodatkowego ruchu, trudne powierzchnie są dla ciebie zwyczajne i możesz skakać dalej.
+Feature/&RoguishThiefSecondStoryTitle	Robota na piętrze
+Feature/&SavingThrowAdvantageFormat	Ułatwienie w rzutach obronnych na cechę {0}
+Feature/&SavingThrowAutomaticallyFailedFormat	Automatyczna porażka w rzutach obronnych na cechę {0}
+Feature/&SavingThrowBonusFormat	{0} do rzutów obronnych na cechę {1}
+Feature/&SavingThrowBonusWithDiceFormat	{0}{1} do rzutów obronnych na cechę {2}
+Feature/&SavingThrowDisadvantageFormat	Utrudnienie w rzutach obronnych na cechę {0}
+Feature/&SavingThrowProficiencyTitle	Biegłości w rzutach obronnych
+Feature/&SavingThrowSpecialHalfDamageFormat	Gdy masz wykonać rzut obronny na cechę {0}, aby otrzymać połowę obrażeń, sukces oznacza brak obrażeń, a porażka tylko połowę.
+Feature/&SellswordFeatureDescription	Ułatwienie w rozmowach ze strażnikami, żołnierzami i oficerami
+Feature/&SellswordFeatureTitle	Człowiek wojny
+Feature/&SellswordSkillsArmorDescription	Biegłość w średnich zbrojach.
+Feature/&SellswordSkillsArmorTitle	W zbroi
+Feature/&SellswordSkillsDescription	Biegłość w Atletyce i Zastraszaniu.
+Feature/&SellswordSkillsTitle	Żołnierka
+Feature/&SkillGainChoicesPluralDescription	Wybierz umiejętności (liczba: {0}) spośród: {1}
+Feature/&SkillGainChoicesSingleDescription	Wybierz jedną z umiejętności: {0}
+Feature/&SkillGainDoubleDescription	Wybierz 2 dowolne umiejętności.
+Feature/&SkillGainDoubleTitle	Dodatkowe umiejętności
+Feature/&SkillGainSingleDescription	Wybierz dowolną umiejętność
+Feature/&SkillGainSingleTitle	Dodatkowa umiejętność
+Feature/&SkillProficiencyPluralDescription	Biegłość w umiejętnościach: {0}
+Feature/&SkillProficiencySingleDescription	Biegłość w umiejętności: {0}
+Feature/&SkillProficiencyTitle	Umiejętności: {0}
+Feature/&SocialAffinityAdvantageFormat	Ułatwienie w testach „{0}” wobec organizacji typu „{1}”
+Feature/&SocialAffinityDisadvantageFormat	Utrudnienie w testach „{0}” wobec organizacji typu „{1}”
+Feature/&Sorak_Saboteur_Immunity_Description	Ten rodzaj Sorr-Akkatha potrafi ignorować swoją wrażliwość na światło.
+Feature/&Sorak_Saboteur_Immunity_Title	Brak wrażliwości na światło
+Feature/&SorakCallOfTheNight_Description	Natychmiast odzyskuje 2K8 punktów wytrzymałości
+Feature/&SorakCallOfTheNight_Title	Zew nocy
+Feature/&SorakCursedBreath_Description	Usuwa korzystny stan wroga.
+Feature/&SorakCursedBreath_Title	Przeklęty oddech
+Feature/&SorakDoomLaughter_Condition_Description	Podatność na obrażenia od trucizny i kłute do końca następnej tury.
+Feature/&SorakDoomLaughter_Condition_Title	Zguba
+Feature/&SorakDoomLaughter_Description	Przeklina wszystkich wrogów na sąsiednich polach, którzy otrzymują większe obrażenia.
+Feature/&SorakDoomLaughter_Title	Śmiech zagłady
+Feature/&SorakShadowEscape_Description	Teleportuje na odległość do 5 pól.
+Feature/&SorakShadowEscape_Title	Ucieczka w cień
+Feature/&GlabrezuGeneralShadowEscape_Title	Ucieczka w cień
+Feature/&SorakShadowMurder_Condition_Description	Niewidzialny i gotowy do zabójczego ataku.
+Feature/&SorakShadowMurder_Condition_Title	Zabójstwo z cienia
+Feature/&SorakShadowMurder_Title	Zabójstwo z cienia
+Feature/&SorakShadowMurder_Description	Użyj Zabójstwa z cienia.
+Feature/&SorakShriek_Description	Przerażający wrzask, który budzi strach w ludzkich sercach.
+Feature/&SorakShriek_Title	Wrzask
+Feature/&SorakTouchOfDarkness_Description	Dotyk tego Soraka zadaje obrażenia nekrotyczne!
+Feature/&SorakTouchOfDarkness_Title	Dotyk ciemności
+Feature/&SorakTranceOfSorrtarr_Condition_Description	Brak wrażliwości na światło.
+Feature/&SorakTranceOfSorrtarr_Condition_Title	Trans Sorr-Tarra
+Feature/&SorakTranceOfSorrtarr_Title	Trans Sorr-Tarra
+Feature/&SorakTranceOfSorrtarr_Description	Użyj Transu Sorr-Tarra.
+Feature/&SpellPowerDescription	Może rzucić czar {0} {1}
+Feature/&SpyFeatureDescription	Znasz szpiegowski fach na tyle, by rozpoznać innego szpiega na pierwszy rzut oka.\nPotrafisz potajemnie porozumiewać się z innymi szpiegami.
+Feature/&SpyFeatureTitle	Szpiegowski fach
+Feature/&SpyLanguageDescription	Znasz wiele szyfrów stosowanych przez wywiady Wschodnich Królestw i potrafisz odczytać większość z nich.
+Feature/&SpyLanguageTitle	Szyfr szpiega
+Feature/&SpySkillsDescription	Biegłość w Skradaniu i Oszustwie.
+Feature/&SpySkillsTitle	Szpiegostwo
+Feature/&SpySkillsToolsDescription	Biegłość w Przyrodzie i zestawie truciciela.
+Feature/&SpySkillsToolsTitle	Szorstka dyplomacja
+Feature/&SylvanMoveSpeedDescription	Twoja podstawowa szybkość chodu to 7 pól.
+Feature/&SylvanMoveSpeedTitle	Leśna chyżość
+Feature/&ToolProficiencyPluralDescription	Biegłość w narzędziach: {0}
+Feature/&ToolProficiencySingleDescription	Biegłość w narzędziu: {0}
+Feature/&ToolProficiencyTitle	Narzędzia: {0}
+Feature/&TraditionGreenmageGreenMagicDescription	Czary z listy Zielonej magii są dla ciebie czarami czarodzieja: {0}
+Feature/&TraditionGreenmageGreenMagicTitle	Zielona magia
+Feature/&TraditionGreenmageWardenOfTheForestDescription	Biegłość: lekka zbroja\n \n Biegłość: krótki łuk\n Styl walki: Łucznictwo\n\n Urodzony odkrywca: w lesie masz te same korzyści co Łowca.
+Feature/&TraditionGreenmageWardenOfTheForestTitle	Strażnik lasu
+Feature/&TraditionLoremasterKeenMindDescription	Ułatwienie w testach umiejętności Wiedza tajemna, Historia i Śledztwo\n Ułatwienie przy przepisywaniu zwojów do księgi czarów\n Koszt i czas tworzenia zwojów i mikstur są o połowę mniejsze
+Feature/&TraditionLoremasterKeenMindTitle	Bystry umysł
+Feature/&TraditionSavantDescription	Gdy wybierasz tę szkołę na 2. poziomie, złoto i czas potrzebne na przepisanie do księgi czaru ze szkoły {0} zmniejszają się o połowę. Ponadto dwa razy szybciej tworzysz mikstury, zwoje i inne przedmioty.
+Feature/&TraditionSavantTitle	Znawca: {0}
+Feature/&TraditionSavantVoyelDescription	Gdy wybierasz tę szkołę na 2. poziomie, złoto i czas potrzebne na przepisanie do księgi czarów ze szkoły {0} zmniejszają się o połowę.
+Feature/&TraditionShockArcanistArcaneWarfareDescription	Czary z listy Wojny są rzucane tak, jakby zużyta komórka była o jeden poziom wyższa: {0}.
+Feature/&TraditionShockArcanistArcaneWarfareTitle	Magia wojenna
+Feature/&UncannyDodgeDescription	Gdy trafi cię atak widocznego przeciwnika, możesz użyć reakcji, aby zmniejszyć obrażenia o połowę.
+Feature/&UncannyDodgeTitle	Nadnaturalny unik
+Feature/&VisionBlindsightDescription	Do ustalenia
+Feature/&VisionBlindsightTitle	Ślepowidzenie
+Feature/&VisionDarkvisionDescription	Widzi normalnie w słabym świetle, a w naturalnej ciemności tak jak w słabym świetle.
+Feature/&VisionDarkvisionTitle	Widzenie w ciemności
+Feature/&VisionDetectInvisibilityDescription	Stworzenie widzi niewidzialne istoty i przedmioty.
+Feature/&VisionDetectInvisibilityTitle	Widzenie niewidzialnego
+Feature/&VisionNormalVisionDescription	Wzrok jest normalny i zależy od zwykłych warunków oświetlenia.
+Feature/&VisionNormalVisionTitle	Normalny wzrok
+Feature/&VisionSuperiorDarkvisionDescription	W podanym zasięgu stworzenie z doskonałym widzeniem w ciemności widzi idealnie w każdym oświetleniu.
+Feature/&VisionSuperiorDarkvisionTitle	Doskonałe widzenie w ciemności
+Feature/&VisionTremorsenseDescription	Stworzenie wyczuwa drgania.
+Feature/&VisionTremorsenseTitle	Wyczuwanie drgań
+Feature/&VisionTruesightTitle	Prawdziwe widzenie
+Feature/&WarListSpellFormat	Lista Wojny: {0}
+Feature/&WeaponTrainingDescription	Biegłość: {0}.
+Feature/&WizardArcaneTraditionsDescription	Daje specjalizację w określonym rodzaju magii.
+Feature/&WizardArcaneTraditionsTitle	Tradycje tajemne
+Feature/&WizardSkillPointsTitle	Umiejętności Czarodzieja
+Feature/&WizardSpellcastingTitle	Czary Czarodzieja
+Feature/&WizardToolsDescription	Umiesz zapisywać magiczne zwoje i używać przyborów do zaklinania.
+Feature/&WizardToolsTitle	Magiczne wytwarzanie
+Feature/&SorcererToolsTitle	Magiczne wytwarzanie
+Feature/&WizardWeaponProficiencyTitle	Biegłości Czarodzieja: broń
+Feature/&CombatAffinityPackTacticsTitle	Taktyka stada
+Feature/&AttributeModifierACPlus1Description	+1 do KP.
+Feature/&SavingThrowModifierRingOfProtectionPlusOneDescription	+1 do wszystkich rzutów obronnych.
+Feature/&AdditionalDamagePoisonTitle	Zatrucie
+Feature/&PowerFunctionApplyPoisonDescription	Nałóż tę truciznę na wybraną broń.
+Feature/&PowerFunctionApplyPoisonTitle	Nałóż
+Feature/&RegenerationLapseFormat	Regeneracja: {0} punktów wytrzymałości, okres: {1}.
+Feature/&RegenerationChildOfDarknessTitle	Regeneracja
+Feature/&RegenerationDefilerTitle	Regeneracja
+Feature/&RegenerationChildOfDarknessDescription	Sorakowie regenerują życie w słabym świetle lub ciemności.
+Feature/&RegenerationDefilerDescription	Plugawiciele regenerują 10 PW na rundę w całkowitej ciemności.
+Feature/&Cutthroat_Finisher_Title	Dobicie
+Feature/&Cutthroat_Predator_Description	Rzezimieszki zadają o 2 obrażenia więcej przy atakach dystansowych na cele stojące niżej.
+Feature/&AttributeModifierBracersDefenseDescription	+2 do KP bez zbroi i tarczy.
+Feature/&VisionTruesightDescription	To stworzenie widzi w zwykłej i magicznej ciemności oraz przez niewidzialność i iluzje.
+Feature/&PowerFunctionManualStudyTitle	Studiuj
+Feature/&MinimalBaseSpeedFormat	Minimalna szybkość: {0}
+Feature/&MinimalBaseSpeedFormatSingle	Minimalna szybkość: {0} ({1})
+Feature/&EncumbranceImmunityFormat	Brak kar za obciążenie.
+Feature/&HeavyArmorImmunityFormat	Brak kar za ciężką zbroję.
+Feature/&CharacterPresentationBeltOfDwarvenKindDescription	50% szans na wyrośnięcie brody.
+Feature/&AttributeModifierBeltOfDwarvenkindDescription	+2 do KON, maksymalnie 20.
+Feature/&ProficiencyBeltOfDwarvenKindDescription	Umie mówić, czytać i pisać po krasnoludzku.
+Feature/&DeflectMissileDescription	Może użyć reakcji, aby zmniejszyć obrażenia od nadlatującego pocisku.
+Feature/&DeflectMissileTitle	Odbicie pocisku
+Feature/&PowerFunctionDustDisappearanceTitle	Rzuć
+Feature/&PowerFunctionDustDisappearanceDescription	Rzuć pył w powietrze, aby wszystkie stworzenia w promieniu 2 pól na kilka minut stały się niewidzialne.
+Feature/&EscapingPerceptionSuffix	przy próbie dostrzeżenia noszącej osoby
+Feature/&ResistingShoveSuffix	przy próbie pchnięcia noszącej osoby
+Feature/&ConditionAffinityCloakOfArachnidaDescription	Pajęczyny nie mogą unieruchomić.
+Feature/&MovementAffinityCloakOfArachnidaDescription	Może chodzić po ścianach.
+Feature/&SavingThrowAffinityGemNecromancyTitle	+2 do rzutów obronnych przeciw czarom Nekromancji
+Feature/&SavingThrowAffinityGemAbjurationTitle	+2 do rzutów obronnych przeciw czarom Odpychania
+Feature/&SavingThrowAffinityGemEvocationTitle	+2 do rzutów obronnych przeciw czarom Wywoływania
+Feature/&SavingThrowAffinityGemIllusionTitle	+2 do rzutów obronnych przeciw czarom Iluzji
+Feature/&SavingThrowAffinityGemConjurationTitle	+2 do rzutów obronnych przeciw czarom Przywoływania
+Feature/&SavingThrowAffinityGemEnchantmentTitle	+2 do rzutów obronnych przeciw czarom Zauroczenia
+Feature/&SavingThrowAffinityGemDivinationTitle	+2 do rzutów obronnych przeciw czarom Poznania
+Feature/&SavingThrowAffinityGemTransmutationTitle	+2 do rzutów obronnych przeciw czarom Przemiany
+Feature/&SavingThrowAffinityCrownOfTheMagisterTitle	+1 do rzutów obronnych
+Feature/&AbilityCheckAffinityCrownOfTheMagisterTitle	+2 do testów Zastraszania i Perswazji
+Feature/&StoneOfGoodLuckAbilityCheckAffinity_Description	+1 do testów cech.
+Feature/&RingOfAllWordsDescription	Biegłość we wszystkich językach.
+Feature/&AttributeModifierACPlus2Description	+2 do KP.
+Feature/&PowerFunctionApplyOilOfSharpnessDescription	Nałóż ten olej na wybraną broń.
+Feature/&MantleOfSpellResistance_Function_Description	Ułatwienie w rzutach obronnych przeciw czarom
+Feature/&HalflingBraveDescription	Ułatwienie w rzutach obronnych przeciw przerażeniu
+Feature/&HunterSteelWillDescription	Ułatwienie w rzutach obronnych przeciw przerażeniu
+Feature/&PowerWinterWolfBreathTitle	Zimny oddech
+Feature/&PowerPeaksTerrorBreathCold_Title	Zimny oddech
+Feature/&PowerWinterWolfBreathDescription	Lodowaty podmuch zimowego wilka, który zadaje obrażenia od zimna.
+Feature/&SavingThrowRestrictedSchoolFormat	Czary: {0}
+Feature/&Fire_Osprey_Blast_Title	Wybuch
+Feature/&Fire_Osprey_Blast_Description	Ognisty rybołów wyzwala wybuch ognia, który rani wszystkich na sąsiednich polach.
+Feature/&AttributeModifierACPlus3Description	+3 do KP
+Feature/&MagicAffinityBattleMagicTitle	Magia bitewna
+Feature/&MagicAffinityBattleMagicDescription	Możesz rzucać czary z komponentem somatycznym bez wolnej ręki, o ile trzymasz broń lub tarczę.
+Feature/&Cutthroat_Finisher_Description	Raz na turę rzezimieszki zadają dodatkowe 1K6 obrażeń już rannym przeciwnikom.
+Feature/&AttackModifierAttackRollIncreasedDescription	Rzut na atak jest zwiększony.
+Feature/&AttackModifierDamageRollIncreasedDescription	Rzut na obrażenia jest zwiększony.
+Feature/&ConditionAutoCriticalFormat	Wszystkie otrzymane ataki są trafieniami krytycznymi.
+Feature/&SavingThrowByAbilityScoreBonus	[ability] do rzutów obronnych na cechę {0}
+Feature/&DomainBattleExtraAttackTitle	Uczony bitwy
+Feature/&AdditionalDamageDomainLifeDivineStrikeDescription	Raz na turę, gdy trafiasz stworzenie atakiem bronią, możesz zadać celowi dodatkowe 1K8 obrażeń świetlistych. Na 14. poziomie dodatkowe obrażenia rosną do 2K8.
+Feature/&AdditionalDamageDomainLifeDivineStrikeTitle	Boskie uderzenie
+Feature/&DomainMischiefDivineStrikeTitle	Boskie uderzenie
+Feature/&DomainElementalHeraldOfTheElementsFireShortTitle	Wezwanie ognia
+Feature/&DomainElementalHeraldOfTheElementsFireTitle	Herold żywiołów: \n Wezwanie ognia
+Feature/&DomainElementalHeraldOfTheElementsColdDescription	Cel otrzymuje obrażenia od zimna i musi zdać rzut obronny na SIŁ, inaczej jest unieruchomiony do końca swojej następnej tury. Liczba użyć między długimi odpoczynkami jest równa twojej premii z MDR.
+Feature/&DomainElementalHeraldOfTheElementsColdShortTitle	Wezwanie zimna
+Feature/&DomainElementalHeraldOfTheElementsColdTitle	Herold żywiołów: \n Wezwanie zimna
+Feature/&DomainElementalHeraldOfTheElementsThunderDescription	Stworzenia w obszarze działania muszą zdać rzut obronny na KON, inaczej otrzymują 2K8 + premia z MDR obrażeń od dźwięku i są unieruchomione do końca swojej następnej tury. Liczba użyć między długimi odpoczynkami jest równa twojej premii z MDR.
+Feature/&DomainElementalHeraldOfTheElementsThunderShortTitle	Wezwanie gromu
+Feature/&DomainElementalHeraldOfTheElementsThunderTitle	Herold żywiołów: \n Wezwanie gromu
+Feature/&DomainInsightDivineLoreDescription	Znasz wszystkie języki w mowie i piśmie. Ponadto raz na długi odpoczynek możesz zidentyfikować magiczny przedmiot.
+Feature/&DomainInsightDivineLoreTitle	Boska wiedza
+Feature/&DomainInsightDivineLoreIdentifyDescription	Ujawnia magiczne właściwości i funkcje przedmiotu.
+Feature/&DomainInsightDivineLoreIdentifyTitle	Boska identyfikacja
+Feature/&DomainInsightDomainSpellsTitle	Czary domeny Intuicji
+Feature/&DomainOblivionMarkOfFateDescription	Oznacz widoczne stworzenie, aby każdy atak zadawał mu dodatkowe obrażenia nekrotyczne równe twojej premii z MDR. Po śmierci celu możesz oznaczyć inny. Zdolność odnawia się po krótkim lub długim odpoczynku. Od 14. poziomu możesz jej użyć dwa razy przed odpoczynkiem.
+Feature/&DomainOblivionMarkOfFateTitle	Znamię losu
+Feature/&DomainLawAnathemaDescription	Po nieudanym rzucie obronnym na MDR unieruchamia stworzenie i co turę zadaje mu obrażenia od mocy równe twojemu modyfikatorowi z MDR. Stworzenie może powtórzyć rzut na końcu swojej tury. Jedno użycie na krótki odpoczynek. \n  Od 14. poziomu masz dwa użycia na krótki odpoczynek, a obrażenia rosną o dodatkowe +2K6.
+Feature/&DomainLawAnathemaTitle	Anatema
+Feature/&PowerOathOfMotherlandVolcanicAuraDescription	Przyjazne stworzenia w aurze zyskują odporność na ogień i +1 do KP.
+Feature/&PowerOathOfMotherlandVolcanicAuraTitle	Wulkaniczna aura
+Feature/&PowerOathOfDevotionAuraDevotionDescription	Dopóki zachowujesz przytomność, przyjaznych stworzeń w aurze nie można zauroczyć.
+Feature/&PowerOathOfDevotionAuraDevotionTitle	Aura oddania
+Feature/&PowerOathOfTirmarAuraTruthDescription	Przyjazne stworzenia w aurze zyskują doskonałe widzenie w ciemności i +2 do percepcji.
+Feature/&PowerOathOfTirmarAuraTruthTitle	Aura prawdy
+Feature/&FeatureSetHunterDefensiveTacticsDescription	Wybierz jedną z opcji:
+Feature/&FeatureSetHunterDefensiveTacticsTitle	Taktyki obronne
+Feature/&HunterEscapeTheHordeDescription	Ataki okazyjne przeciw tobie mają utrudnienie.
+Feature/&tHunterEscapeTheHordeTitle	Ucieczka przed hordą
+Feature/&HunterMultiattackDefenseDescription	Gdy stworzenie trafi cię atakiem, zyskujesz do końca tury premię +4 do KP przeciw jego kolejnym atakom.
+Feature/&HunterMultiattackDefenseTitle	Obrona przed serią ataków
+Feature/&HunterSteelWillTitle	Stalowa wola
+Feature/&ShadowTamerRopeGrappleDescription	Wskaż stworzenie i spróbuj je przyciągnąć, jeśli przegra test przeciwstawny SIŁ.
+Feature/&ShadowTamerRopeGrappleTitle	Lina z hakiem
+Feature/&ShadowTamerKnowDarknessDescription	W słabym świetle lub bez światła masz ułatwienie w Skradaniu, Percepcji i Śledztwie oraz zyskujesz wyczuwanie drgań.
+Feature/&ShadowTamerKnowDarknessTitle	Znajomość ciemności
+Feature/&MarksmanRecyclerDescription	Podczas każdego krótkiego lub długiego odpoczynku możesz wytwarzać strzały.
+Feature/&MarksmanRecyclerTitle	Odzysk
+Feature/&MarksmanStepbackDescription	Gdy jesteś w zasięgu walki wręcz wroga, możesz akcją dodatkową odsunąć się o jedno pole bez prowokowania ataków okazyjnych i zyskać ułatwienie w następnym ataku bronią dystansową w tej turze.
+Feature/&MarksmanStepbackTitle	Krok w tył
+Feature/&MoutaineerCloseQuartersDescription	Akcją dodatkową możesz wymusić zamianę miejsc z wrogiem w zasięgu walki wręcz. Wymaga to testu SIŁ przeciw SIŁ lub ZRĘ, tak jak pchnięcie. Nie narażasz się na ataki okazyjne. Po sukcesie masz ułatwienie w atakach na to stworzenie do końca swojej tury.
+Feature/&MoutaineerCloseQuartersTitle	Walka w zwarciu
+Feature/&ChampionRemarkableAthleteDescription	Dodaj połowę premii z biegłości (zaokrąglając w górę) do testów Siły, Zręczności i Kondycji, które jeszcze jej nie używają. Zwiększa się też długość twoich skoków i zdolność wspinaczki.
+Feature/&ChampionRemarkableAthleteTitle	Wybitny atleta
+Feature/&SpellbladeIntoTheFrayDescription	Każda broń biała, w której masz biegłość, może być twoim fokusem do czarów czarodzieja i służyć zamiast ręki do komponentów somatycznych. Ponadto bliskość wroga nie utrudnia twoich dystansowych ataków czarami.
+Feature/&SpellbladeIntoTheFrayTitle	W wir walki
+Feature/&Smith_Title	Kowalstwo
+Feature/&Smith_Description	Umiesz wytwarzać narzędziami kowalskimi podstawową amunicję: strzały i bełty.
+Feature/&PowerVeil_Title	Mroczna zasłona
+Feature/&PowerVeil_Description	Zasłona ciemności i rozpaczy spowija obszar wokół Plugawiciela. Wszystkie stworzenia oprócz Plugawicieli i ich pomiotów mają utrudnienie w atakach.
+Feature/&Power_Grimblade_Soulscape_Title	Kraina dusz
+Feature/&DomainElementalHeraldOfTheElementsFireDescription	Cel otrzymuje obrażenia od ognia i musi zdać rzut obronny na SIŁ, inaczej zostanie odepchnięty. Liczba użyć między długimi odpoczynkami jest równa twojej premii z MDR.
+Feature/&PowerBloodFealty_Title	Krwawe poddaństwo
+Feature/&PowerBloodFealty_Description	Plugawiciel może wysysać siły życiowe stworzonych przez siebie pomiotów.
+Feature/&RogueEvasionDescription	Gdy działa na ciebie efekt obszarowy, który pozwala rzutem obronnym na Zręczność zmniejszyć obrażenia o połowę, sukces oznacza brak obrażeń, a porażka tylko połowę.
+Feature/&SorakImmunity_MindEffects_Title	Umysł ciemności
+Feature/&SorakImmunity_MindEffects_Description	Umysł Sorr-Akkathów to czysta ciemność. Chronią ich dary ich boga, więc nie działają na nich próby zauroczenia ani dominacji.
+Feature/&ShockArcanistWarcastingTitle	Magia w boju
+Feature/&ShockArcanistWarcastingDescription	Dzięki zmaganiom ze skutkami magicznego wstrząsu zyskujesz biegłość w rzutach obronnych na Kondycję.
+Feature/&ShockArcanistArcaneShockTitle	Magiczny wstrząs
+Feature/&ShockArcanistArcaneShockDescription	Od 10. poziomu możesz akcją dodatkową wywołać Magiczny wstrząs. Najpierw wykonujesz rzut obronny na KON o ST 14, a po porażce otrzymujesz 2K6 obrażeń psychicznych. Do końca tury jesteś w stanie unieruchomienia, ale każda kość twoich czarów ma co najmniej średni wynik.\n  Liczba użyć jest równa twojej premii z biegłości i odnawia się po długim odpoczynku.
+Feature/&GreenMageLeafScalesTitle	Liściaste łuski
+Feature/&GreenMageLeafScalesDescription	Gdy zrani cię atak dystansowy lub czar widocznego przeciwnika, możesz użyć reakcji, aby zmniejszyć obrażenia o połowę. Nie łączy się to z połową obrażeń po udanym rzucie obronnym.
+Feature/&LoreMasterArcaneLoreTitle	Tajemna wiedza
+Feature/&LoreMasterArcaneLoreDescription	Możesz dodać premię z biegłości do liczby zapamiętywanych czarów. Uczysz się też dwóch dodatkowych sztuczek z listy Czarodzieja.
+Feature/&SpellBladeSpellTyrantTitle	Tyran czarów
+Feature/&SpellBladeSpellTyrantDescription	Wskaż stworzenie i przesuń je o jedno pole w dowolnym kierunku, jeśli nie zda rzutu obronnego na SIŁ.
+Feature/&ChampionAdditionalFightingStyleTitle	Dodatkowy styl walki
+Feature/&ChampionAdditionalFightingStyleDescription	Wybierz nowy styl walki.
+Feature/&MountaineerShieldChargeTitle	Pchnięcie tarczą
+Feature/&MountaineerShieldChargeDescription	Jeśli trzymasz tarczę, możesz pchnąć przeciwnika akcją dodatkową.
+Feature/&IndomitableResistanceTitle	Nieugiętość
+Feature/&IndomitableResistanceDescription	Możesz powtórzyć nieudany rzut obronny. Musisz wtedy przyjąć nowy wynik, a ponowne użycie wymaga długiego odpoczynku.
+Feature/&PowerRangerHideInPlainSightTitle	Kryjówka na widoku
+Feature/&PowerRangerHideInPlainSightDescription	Możesz poświęcić 1 minutę na przygotowanie kamuflażu. Potem zyskujesz +10 do ZRĘ (Skradanie), gdy stoisz przy ścianie. Kamuflaż trzeba przygotować od nowa po każdym odpoczynku lub zmianie miejsca.
+Feature/&PowerClericDivineInterventionTitle	Boska interwencja
+Feature/&PowerClericDivineInterventionDescription	Próbujesz poprosić swoje bóstwo o pomoc. Szansa powodzenia wynosi 1% na poziom kapłana.
+Feature/&ThiefSupremeSneakTitle	Mistrzowskie skradanie
+Feature/&ThiefSupremeSneakDescription	Masz ułatwienie w testach ZRĘ (Skradanie).
+Feature/&ClericTurnUndeadAdvancedTitle	Odpędzanie nieumarłych (zniszczenie)
+Feature/&ClericTurnUndeadAdvancedDescription	Użyj Przywołania Boskości, aby zmusić do ucieczki nieumarłych w promieniu 6 pól, którzy cię widzą i nie zdadzą rzutu obronnego na Mądrość.\n Nieumarli o skali wyzwania {0} lub niższej po nieudanym rzucie zostają zniszczeni.
+Feature/&ShadowRetributionTitle	Odwet cienia
+Feature/&ShadowRetributionDescription	Gdy jesteś celem czaru zadającego obrażenia, nawet jeśli cię nie zrani, możesz w reakcji rzucić sztuczkę na jego autora.
+Feature/&DarkweaverPoisonousTitle	Jadowitość
+Feature/&DarkweaverPoisonousDescription	Gdy trafiasz bronią białą i zadajesz co najmniej 1 punkt obrażeń, cel musi zdać rzut obronny na KON o ST 13, inaczej zostaje zatruty na godzinę i otrzymuje dodatkowe 2K6 obrażeń.
+Feature/&PowerRemorazSwallowTitle	Połknięcie
+Feature/&PowerRemorazSwallowDescription	Remorhaz może połknąć pochwycone stworzenie i co turę zadaje mu obrażenia od kwasu, dopóki sam nie otrzyma dość obrażeń, by je zwrócić.
+Feature/&PowerDragonBreath_Poison_Title	Trujący oddech
+Feature/&PowerDragonBreath_Poison_Description	Ten smok potrafi zionąć niszczycielskim stożkiem trucizny.
+Feature/&DragonFrightfulPresence_Title	Przerażająca obecność
+Feature/&DragonFrightfulPresence_Description	Smoki są tak potężne, że sama ich obecność może przerazić tych, którym brak odwagi.
+Feature/&DragonWingAttack_Title	Uderzenie skrzydłami
+Feature/&DragonWingAttack_Description	Smoki potrafią uderzyć skrzydłami tak mocno, że podmuch odrzuca i powala większość humanoidów.
+Feature/&PowerDragonBreath_Fire_Title	Ognisty oddech
+Feature/&PowerDragonBreath_Fire_Description	Ten smok potrafi zionąć niszczycielskim stożkiem ognia.
+Feature/&PowerDragonBreath_Acid_Title	Kwasowy oddech
+Feature/&PowerDragonBreath_Acid_Description	Ten smok potrafi zionąć niszczycielskim stożkiem kwasu.
+Feature/&DefilerShadowEscape_Title	Mglista postać
+Feature/&DefilerShadowEscape_Description	Plugawiciele potrafią niemal do woli zmieniać się w mgłę i teleportować.
+Feature/&HeartOfFireTitle	Serce ognia
+Feature/&HeartOfDescriptionTitle	Arrok zjednoczył się z wulkanem. Stanie obok niego zadaje obrażenia od ognia.
+Feature/&LaetharParalyzingGaze_Title	Paraliżujące spojrzenie
+Feature/&LaetharParalyzingGaze_Description	Spojrzenie cesarza paraliżuje słabych.
+Feature/&LaetharShadowEscape_Title	Upiorny ruch
+Feature/&LaetharShadowEscape_Description	Laethar potrafi niemal do woli zmieniać się w mgłę i teleportować.
+Feature/&SpiderQueenEatFriends_Title	Kanibalizm
+Feature/&SpiderQueenEatFriends_Description	Królowa pająków zjada jedno ze swoich pajączków, aby odzyskać PW.
+Feature/&SpiderQueenPoisonCloud_Title	Chmura trucizny
+Feature/&SpiderQueenPoisonCloud_Description	Królowa pająków wystrzeliwuje wokół siebie salwę małych zatrutych kolców.
+Feature/&Power_Phase_Spider_Teleport_Title	Eteryczny skok
+Feature/&Power_Phase_Spider_Teleport_Description	Pająki fazowe potrafią do woli przechodzić między sferami.
+Feature/&CriticalHitImmunityTitle	Niewrażliwość na trafienia krytyczne
+Feature/&CriticalHitImmunityDescription	Trafienia krytyczne są dla tego stworzenia zwykłymi trafieniami.
+Feature/&SavingThrowAffinityArmorOfSurvival	+2 do rzutów obronnych
+Feature/&PowerShambingMoundSwallowTitle	Pochłonięcie
+Feature/&PowerShambingMoundSwallowDescription	To stworzenie może pochłonąć pochwycone średnie lub mniejsze stworzenie. Pochłonięty cel jest oślepiony, unieruchomiony i nie może oddychać. Na początku każdej tury kopca musi zdać rzut obronny na Kondycję o ST 14, inaczej otrzymuje 13 (2K8+4) obrażeń obuchowych.
+Feature/&DLC1_AdditionalDamage_HolyWeapon_Title	Święte obrażenia
+Feature/&DLC1_AdditionalDamage_HolyWeapon_Description	Ta święta broń zadaje dodatkowe obrażenia określonym typom wrogów.
+Feature/&TraditionCourtMageImprovedSpellShieldDescription	Stworzenia pod działaniem tarczy czarów mają teraz też ułatwienie we wszystkich rzutach obronnych przeciw czarom i magii. Gdy tarcza czarów ma 0 PW, nie pochłania obrażeń, ale jej magia trwa.
+Feature/&SorcererWeaponProficiencyTitle	Biegłości Zaklinacza: broń
+Feature/&SorcererSkillPointsTitle	Umiejętności Zaklinacza
+Feature/&SorcererSpellcastingTitle	Czary Zaklinacza
+Feature/&SorcererSorcerousOriginDescription	Zaklinacze przypisują swojej wrodzonej magii różne źródła.
+Feature/&SorcererSorcerousOriginTitle	Źródło magii
+Feature/&SorcererToolsDescription	Umiesz warzyć ziołowe leki i używać przyborów do zaklinania.
+Feature/&PowerSorcererFlexibleCastingTitle	Elastyczne czarowanie
+Feature/&PowerSorcererFlexibleCastingDescription	Pozwala akcją dodatkową zamieniać komórki czarów na punkty zaklinania i odwrotnie.
+Feature/&PowerSorcererFlexibleCastingCreateSpellSlotTitle	Utwórz komórkę czaru
+Feature/&PowerSorcererFlexibleCastingCreateSpellSlotDescription	Wydaj punkty zaklinania, aby utworzyć nową komórkę czaru, być może wyższą niż twój najwyższy poziom czarów
+Feature/&PowerSorcererFlexibleCastingCreateSorceryPointsTitle	Utwórz punkty zaklinania
+Feature/&PowerSorcererFlexibleCastingCreateSorceryPointsDescription	Zużyj komórkę czaru, aby uzyskać odpowiednią liczbę punktów zaklinania
+Feature/&PointPoolSorcererMetamagicTitle	Metamagia
+Feature/&PointPoolSorcererMetamagicDescription	Potrafisz naginać czary do swoich potrzeb. Zyskujesz dwie wybrane opcje Metamagii
+Feature/&PointPoolSorcererAdditionalMetamagicTitle	Dodatkowa Metamagia
+Feature/&PointPoolSorcererAdditionalMetamagicDescription	Naucz się kolejnej opcji Metamagii
+Feature/&MetamagicOptionEmpoweredSpellRerollDescription	{0} używa Wzmocnionego czaru i przerzuca kość obrażeń {1} z {2} na {3}.
+Feature/&FeatureSetSorcererDraconicChoiceTitle	Wybór smoczego przodka
+Feature/&FeatureSetSorcererDraconicChoiceDescription	Wybierz rodzaj smoka, który jest twoim przodkiem (i związany z nim typ obrażeń)
+Feature/&AncestrySorcererDraconicDescription	Smocze pochodzenie daje ci więź z określonym typem obrażeń
+Feature/&FeatureSetSorcererDraconicResilienceTitle	Smocza odporność
+Feature/&FeatureSetSorcererDraconicResilienceDescription	Zyskujesz jeden dodatkowy punkt wytrzymałości na poziom, a bez zbroi twoja klasa pancerza wynosi 13 + premia ze Zręczności
+Feature/&ProficiencySorcererDraconicKnowledgeTitle	Smocza wiedza
+Feature/&ProficiencySorcererDraconicKnowledgeDescription	Znasz język smoczy
+Feature/&AutoPreparedSpellsSorcererDraconicBloodlineTitle	Czary źródła: Smocza krew
+Feature/&AdditionalDamageSorcererDraconicElementalAffinityTitle	Więź z żywiołem
+Feature/&AdditionalDamageSorcererDraconicElementalAffinityDescription	Gdy zadajesz czarem obrażenia zgodne z twoim smoczym pochodzeniem, dodajesz do nich modyfikator z Charyzmy (dla pierwszego celu).
+Feature/&PowerSorcererDraconicElementalResistanceTitle	Smocza niewzruszoność
+Feature/&PowerSorcererDraconicElementalResistanceDescription	Kosztem jednego punktu zaklinania zyskujesz na godzinę odporność na typ obrażeń swojego przodka.
+Feature/&AutoPreparedSpellsSorcererManaPainterTitle	Czary źródła: Malarz many
+Feature/&PowerSorcererManaPainterDrainTitle	Wysysanie many
+Feature/&PowerSorcererManaPainterDrainDescription	Wykonaj atak czarem wręcz. Po trafieniu cel otrzymuje 1K10 + twój modyfikator z Charyzmy obrażeń od mocy, a ty odzyskujesz 1 punkt zaklinania. Zdolność odnawia się po krótkim odpoczynku.
+Feature/&SavingThrowAffinityManaPainterAbsorbtionTitle	Wchłanianie many
+Feature/&SavingThrowAffinityManaPainterAbsorbtionDescription	W rzutach obronnych przeciw czarom i magii używasz modyfikatora z Charyzmy zamiast innych cech, jeśli jest wyższy.
+Feature/&PowerSorcererManaPainterTapTitle	Czerpanie many
+Feature/&PowerSorcererManaPainterTapDescription	Po krótkim odpoczynku możesz odzyskać punkty zaklinania w liczbie równej połowie poziomów Zaklinacza (zaokrąglając w górę). Ponowne użycie wymaga długiego odpoczynku.
+Feature/&AutoPreparedSpellsSorcererChildRiftTitle	Czary źródła: Dziecko Szczeliny
+Feature/&MagicAffinitySorcererChildRiftMagicTitle	Magia Szczeliny
+Feature/&MagicAffinitySorcererChildRiftMagicDescription	Zaraz po rzuceniu czaru Zaklinacza poziomu od 1 do 5 rzuć 1k20. Jeśli wypadnie 20, komórka czaru nie zostaje zużyta
+Feature/&PowerSorcererChildRiftDeflectionTitle	Osłona Szczeliny
+Feature/&PowerSorcererChildRiftDeflectionDescription	Możesz akcją dodatkową wydać 1 punkt zaklinania, aby do początku następnej tury być trudniejszym celem i lepiej wykonywać rzuty obronne
+Feature/&PowerSorcererChildRiftOfferingTitle	Ofiara dla Szczeliny
+Feature/&PowerSorcererChildRiftOfferingDescription	Możesz akcją dodatkową poświęcić 5 punktów wytrzymałości, aby od razu odzyskać jeden punkt zaklinania. Poświęcone punkty wracają po długim odpoczynku.
+Feature/&ConditionTrueSeeingTitle	Prawdziwe widzenie
+Feature/&ConditionTrueSeeingDescription	Widzi niewidzialne istoty i ukryte drzwi
+Feature/&DieRollModifierRogueReliableTalentTitle	Niezawodny talent
+Feature/&DieRollModifierRogueReliableTalentDescription	Gdy wykonujesz test cechy, do którego możesz dodać premię z biegłości, wynik 9 lub niższy na k20 liczy się jako 10.
+Feature/&ActionAffinityShadowTamerSwiftRetaliationTitle	Szybki odwet
+Feature/&ActionAffinityShadowTamerSwiftRetaliationDescription	Gdy przeciwnik zaatakuje cię z sąsiedniego pola, możesz natychmiast wykonać przeciw niemu atak wręcz.
+Feature/&PaladinImprovedDivineSmiteTitle	Ulepszone boskie ugodzenie
+Feature/&PaladinImprovedDivineSmiteDescription	Gdy trafiasz stworzenie bronią białą, otrzymuje ono dodatkowe 1K8 obrażeń świetlistych, bez względu na to, czy zużywasz komórkę na ugodzenie
+Feature/&FeatureSetRangerHunterMultiattackChoiceTitle	Seria ataków
+Feature/&FeatureSetRangerHunterMultiattackChoiceDescription	Wybierz jedną z opcji serii ataków: Salwę lub Atak wirowy
+Feature/&ActionAffinityRangerHunterVolleyTitle	Salwa
+Feature/&ActionAffinityRangerHunterWhirlwindAttackTitle	Atak wirowy
+Feature/&ActionAffinityRangerMarksmanFastAimTitle	Szybkie celowanie
+Feature/&ActionAffinityRangerMarksmanFastAimDescription	Gdy atakujesz wroga bronią dystansową, możesz akcją dodatkową wykonać kolejny atak dystansowy na ten sam cel
+Feature/&MovementAffinityHeavyArmorImmunityTitle	Szkolenie w ciężkich zbrojach
+Feature/&AncestrySorcererDraconicBlackTitle	Czarny (kwas)
+Feature/&AncestryDragonbornDraconicBlackTitle	Czarny (kwas)
+Feature/&AncestryPathClawDraconicBlackTitle	Czarny (kwas)
+Feature/&AncestrySorcererDraconicGoldTitle	Złoty (ogień)
+Feature/&AncestryDragonbornDraconicGoldTitle	Złoty (ogień)
+Feature/&AncestryPathClawDraconicGoldTitle	Złoty (ogień)
+Feature/&AncestrySorcererDraconicGreenTitle	Zielony (trucizna)
+Feature/&AncestryDragonbornDraconicGreenTitle	Zielony (trucizna)
+Feature/&AncestryPathClawDraconicGreenTitle	Zielony (trucizna)
+Feature/&AncestrySorcererDraconicSilverTitle	Srebrny (zimno)
+Feature/&AncestryDragonbornDraconicSilverTitle	Srebrny (zimno)
+Feature/&AncestryPathClawDraconicSilverTitle	Srebrny (zimno)
+Feature/&BarbarianWeaponProficiencyTitle	Biegłości Barbarzyńcy: broń
+Feature/&BarbarianArmorProficiencyTitle	Biegłości Barbarzyńcy: zbroje
+Feature/&BarbarianSkillPointsTitle	Umiejętności Barbarzyńcy
+Feature/&PrimalPathDescription	Na 3. poziomie wybierasz ścieżkę, która kształtuje naturę twojego szału.
+Feature/&PrimalPathTitle	Pierwotna ścieżka
+Feature/&FeatureSetRageDescription	Walczysz z pierwotną zaciekłością. W swojej turze możesz akcją dodatkową wpaść w szał. Daje on ułatwienie w rzutach obronnych i testach Siły, początkową premię +2 do obrażeń w walce wręcz oraz odporność na obrażenia cięte, obuchowe i kłute. Korzyści działają tylko bez ciężkiej zbroi. Szał trwa 1 minutę i kończy się wcześniej, jeśli od ostatniej tury nie atakujesz ani nie otrzymujesz obrażeń.\n  Zaczynasz z 2 użyciami, które odnawiają się po długim odpoczynku.
+Feature/&FeatureSetRageTitle	Szał
+Feature/&AdditionalRageDamageDescription	Zwiększa obrażenia w szale o +1
+Feature/&AdditionalRageDamageTitle	Dodatkowe obrażenia w szale
+Feature/&AdditionalRageCountDescription	Możesz wpaść w szał o jeden raz więcej między długimi odpoczynkami.
+Feature/&AdditionalRageCountTitle	Dodatkowe użycie szału
+Feature/&UnarmoredDefenseDescription	Gdy nie nosisz zbroi, twoja klasa pancerza wynosi 10 + modyfikator ze Zręczności + modyfikator z Kondycji. Możesz przy tym używać tarczy.
+Feature/&UnarmoredDefenseTitle	Obrona bez zbroi
+Feature/&DangerSenseDescription	Masz ułatwienie w rzutach obronnych na Zręczność przeciw efektom i czarom, o ile nie masz stanu oślepienia ani obezwładnienia.
+Feature/&DangerSenseTitle	Wyczucie zagrożenia
+Feature/&FastMovementTitle	Szybki ruch
+Feature/&FeralInstinctDescription	Twój instynkt jest tak wyostrzony, że masz ułatwienie w rzutach na inicjatywę. Ponadto jeśli na początku walki zaskoczy cię wróg, a nie jesteś w stanie obezwładnienia, możesz normalnie działać w pierwszej turze, o ile najpierw wpadniesz w szał.
+Feature/&FeralInstinctTitle	Dziki instynkt
+Feature/&BrutalCriticalDescription	Przy trafieniu krytycznym atakiem wręcz rzucasz jedną dodatkową kością obrażeń broni.
+Feature/&BrutalCriticalTitle	Brutalne trafienie krytyczne
+Feature/&BrutalCriticalAdvancedDescription	Dodaj kolejną kość obrażeń do trafień krytycznych.
+Feature/&BrutalCriticalAdvancedTitle	Brutalne trafienie krytyczne (zaawansowane)
+Feature/&RelentlessRageDescription	Jeśli w szale twoje punkty wytrzymałości spadną do 0, a nie giniesz od razu, możesz wykonać rzut obronny na Kondycję o ST 10. Po sukcesie zostaje ci 1 punkt wytrzymałości. Każde kolejne użycie podnosi ST o 5. Po krótkim lub długim odpoczynku ST wraca do 10.
+Feature/&RelentlessRageTitle	Niepowstrzymany szał
+Feature/&PowerBerserkerFrenzyTitle	Furia
+Feature/&ConditionBerserkerFrenzyDescription	Dopóki trwa szał, w każdej kolejnej turze możesz akcją dodatkową wykonać jeden atak bronią białą. Po zakończeniu szału otrzymujesz jeden poziom wyczerpania.
+Feature/&ConditionBerserkerFrenzyTitle	Furia
+Feature/&PowerBerserkerMindlessRageDescription	W szale nie można cię zauroczyć ani przerazić.
+Feature/&PowerBerserkerMindlessRageTitle	Bezmyślny szał
+Feature/&PowerBerserkerIntimidatingPresenceDescription	Przeraź stworzenie do końca twojej następnej tury, jeśli przegra test MDR przeciw twojej CHA.
+Feature/&PowerBerserkerIntimidatingPresenceTitle	Onieśmielająca obecność
+Feature/&PowerMagebaneWarCryDescription	Gdy Zguba magii w szale otrzyma obrażenia od czarów lub innej magii, może w reakcji wydać potężny okrzyk wojenny, który zadaje wszystkim wrogom w promieniu 6 pól 1K6 + modyfikator z KON obrażeń psychicznych.
+Feature/&PowerMagebaneWarCryTitle	Okrzyk wojenny
+Feature/&EnemyOfMagicTitle	Wróg magii
+Feature/&RejectMagicTitle	Odrzucenie magii
+Feature/&EnemyOfMagicDescription	W szale Zguba magii po udanym ataku wręcz na stworzenie, które potrafi czarować, rzuca dodatkową kością obrażeń broni.
+Feature/&DruidWeaponProficiencyTitle	Biegłości Druida: broń
+Feature/&DruidArmorProficiencyTitle	Biegłości Druida: zbroje
+Feature/&DruidSkillPointsTitle	Umiejętności Druida
+Feature/&DruidCircleTitle	Krąg druidów
+Feature/&DruidCircleDescription	Na 2. poziomie wybierasz krąg druidów, który lepiej wyraża twój związek z naturą.
+Feature/&PowerDruidWildShapeTitle	Dzika postać
+Feature/&PowerDruidWildShapeDescription	Możesz użyć akcji, aby magicznie przybrać postać bestii zależną od poziomu druida. Wyższe poziomy dają silniejsze postacie i nowe sposoby poruszania się. Masz dwa użycia, które odnawiają się po krótkim lub długim odpoczynku.
+Feature/&ForbiddenArmorFormat	Nie możesz nosić zbroi z materiału: {0}
+Feature/&LanguageProficiencyTitle	Druidzki
+Feature/&LanguageProficiencyDescription	Znasz język druidzki.
+Feature/&DruidSpellcastingTitle	Czary Druida
+Feature/&PointPoolCircleLandBonusCantripDescription	Naucz się wybranej sztuczki druida.
+Feature/&FeatureSetCircleLandCircleSpellsTitle	Czary kręgu
+Feature/&FeatureSetCircleLandCircleSpellsDescription	Wybierz typ terenu, który da ci zestaw zawsze przygotowanych czarów.
+Feature/&FeatureSetCircleLandLandsStrideTitle	Krok krainy
+Feature/&FeatureSetCircleLandLandsStrideDescription	Trudny teren nie kosztuje cię dodatkowego ruchu i nie działają na ciebie magiczne rośliny utrudniające ruch, na przykład czary Oplątanie i Kolczasty porost.
+Feature/&FeatureSetCircleLandNaturesWardTitle	Opieka natury
+Feature/&FeatureSetCircleLandNaturesWardDescription	Żywiołaki i baśniowe istoty nie mogą cię zauroczyć ani przerazić, a do tego nie działają na ciebie trucizny i choroby.
+Feature/&FeatureSetSpiritChoiceTitle	Wybór ducha
+Feature/&FeatureSetSpiritChoiceDescription	Wybierz ducha, z którym się zwiążesz. Daje premię związanemu druidowi.
+Feature/&PowerSpiritBearTitle	Duch niedźwiedzia
+Feature/&PowerSpiritWolfTitle	Duch wilka
+Feature/&PowerSpiritApeTitle	Duch małpy
+Feature/&PowerSpiritViperTitle	Duch żmii
+Feature/&PowerSpiritSpiderTitle	Duch pająka
+Feature/&PowerSpiritEagleTitle	Duch orła
+Feature/&FeatureSetSpiritCallTitle	Wezwanie ducha
+Feature/&FeatureSetSpiritCallDescription	Użyj akcji, aby wezwać bratniego ducha w miejsce w promieniu 6 pól. Jeśli duch zginie, ponowne wezwanie wymaga długiego odpoczynku.
+Feature/&FeatureSetSpiritBondTitle	Więź z duchem
+Feature/&SummoningAffinitySpiritBondTitle	Więź z duchem
+Feature/&FeatureSetSpiritBondDescription	Twój bratni duch ma następujące cechy:\n Premie z biegłości: takie jak druid\n Rzut na atak: atak czarem wręcz druida\n Rzuty obronne: takie jak druid\n INT zawsze wynosi 8\n Ułatwienie w atakach na wrogów walczących z druidem lub jego sojusznikami\n Jeśli bratni duch zginie, druid otrzymuje 3K6 obrażeń psychicznych i jest ogłuszony do końca tury, chyba że jest nieprzytomny.\n Po krótkim odpoczynku duch odzyskuje tyle samo PW, ile druid dzięki Kościom Wytrzymałości.
+Feature/&FeatureSetMagicalSpiritTitle	Magiczny duch
+Feature/&FeatureSetMagicalSpiritDescription	Ataki bratniego ducha są magiczne.\n Ponadto za każdym razem, gdy się leczysz, część leczenia spływa na ducha, który odzyskuje PW w liczbie równej premii z twojej cechy czarowania.
+Feature/&FeatureSetSharedPainTitle	Wspólny ból
+Feature/&FeatureSetSharedPainDescription	W reakcji obrażenia zadane druidowi lub bratniemu duchowi można podzielić równo między obu.
+Feature/&AttackModifierShillelaghDescription	Obrażenia broni wynoszą K8 i są magiczne, a do ataków używana jest cecha czarowania.
+Feature/&AncestrySorcererDraconicBlueTitle	Niebieski (elektryczność)
+Feature/&AncestryDragonbornDraconicBlueTitle	Niebieski (elektryczność)
+Feature/&AncestryPathClawDraconicBlueTitle	Niebieski (elektryczność)
+Feature/&HalfOrcAbilityScoreIncreaseDescription	Siła +2, Kondycja +1
+Feature/&ProficiencyHalfOrcMenacingTitle	Groźny wygląd
+Feature/&RoguishHoodlumMenacingTitle	Groźny wygląd
+Feature/&ProficiencyHalfOrcMenacingDescription	Zyskujesz biegłość w Zastraszaniu
+Feature/&RelentlessEnduranceTitle	Nieustępliwa wytrzymałość
+Feature/&RelentlessEnduranceDescription	Gdy twoje punkty wytrzymałości spadną do 0, ale nie giniesz od razu, zostaje ci 1 punkt. Ponowne użycie wymaga długiego odpoczynku.
+Feature/&SavageAttacksTitle	Dzikie ataki
+Feature/&SavageAttacksDescription	Przy trafieniu krytycznym bronią białą możesz rzucić jedną z kości obrażeń broni jeszcze raz i dodać wynik do dodatkowych obrażeń
+Feature/&PowerStoneResilienceTitle	Kamienna odporność
+Feature/&PowerStoneResilienceDescription	W szale na końcu swojej tury zyskujesz tymczasowe PW równe podwojonej premii z biegłości.
+Feature/&SavingThrowAffinityStoneStrengthWithinTitle	Wewnętrzna siła
+Feature/&SavingThrowAffinityStoneStrengthWithinDescription	W każdym rzucie obronnym używasz rzutu na Kondycję, jeśli jest lepszy od wymaganego.
+Feature/&AttributeModifierStoneRockSolidTitle	Twardy jak skała
+Feature/&AttributeModifierStoneRockSolidDescription	W szale zyskujesz +1 do KP za każdego widocznego wroga w promieniu jednego pola, maksymalnie +4.
+Feature/&PowerWindCarriedByWindTitle	Niesiony wiatrem
+Feature/&PowerWindShelteringBreezeTitle	Osłaniająca bryza
+Feature/&PowerWindShelteringBreezeDescription	Możesz akcją dodatkową otulić Osłaniającą bryzą wszystkich sojuszników w promieniu 6 pól. Do początku twojej następnej tury oni i ty macie ułatwienie we wszystkich rzutach obronnych. Liczba użyć między długimi odpoczynkami jest równa twojej premii z MDR.
+Feature/&PowerWindGuidingWindsTitle	Przewodnie wiatry
+Feature/&PowerWindGuidingWindsDescription	Gdy trafiasz wroga rzutem na atak, następny rzut na atak przeciw niemu przed końcem twojej następnej tury ma ułatwienie.
+Feature/&PowerBerserkerFrenzyDescription	W szale możesz wpaść w furię. Wtedy do końca szału w każdej kolejnej turze możesz akcją dodatkową wykonać jeden atak bronią białą. Po zakończeniu szału otrzymujesz jeden poziom wyczerpania, chyba że zdasz rzut obronny na KON o ST 10. ST rośnie za każdym razem o 5, aż do krótkiego lub długiego odpoczynku.
+Feature/&WandererSkillsLoneWolfTitle	Samotny wilk
+Feature/&WandererSkillsLoneWolfDescription	Biegłość w Przetrwaniu i Przyrodzie.
+Feature/&WandererSkillsCrafterTitle	Rzemieślnik
+Feature/&WandererSkillsCrafterDescription	Biegłość w narzędziach kowalskich i zestawie zielarskim.
+Feature/&MovementAffinitySpiritGuardiansDescription	Stworzenie, które wchodzi na obszar lub zaczyna na nim turę, musi wykonać rzut obronny na Mądrość. Po porażce otrzymuje 3K8 obrażeń (świetlistych od dobrych i neutralnych, nekrotycznych od złych), a po sukcesie połowę.
+Feature/&PowerMummyDreadfulGlareTitle	Straszliwe spojrzenie
+Feature/&PowerMummyDreadfulGlareDescription	Ofiara musi zdać rzut obronny na KON o ST 11, inaczej jest przerażona do końca następnej tury mumii. Jeśli do sukcesu zabraknie co najmniej 5, jest też sparaliżowana. Sukces daje na 24 godziny niewrażliwość na straszliwe spojrzenia wszystkich mumii.
+Feature/&PowerMummyLordDreadfulGlareDescription	Ofiara musi zdać rzut obronny na KON o ST 11, inaczej jest przerażona do końca następnej tury pana mumii. Jeśli do sukcesu zabraknie co najmniej 5, jest też sparaliżowana. Sukces daje na 24 godziny niewrażliwość na straszliwe spojrzenia wszystkich mumii.
+Feature/&DomainMischiefMisayeSmileTitle	Uśmiech Misaye
+Feature/&DomainMischiefMisayeSmileDescription	Nieużywane
+Feature/&MartialCommanderBonusProficienciesTitle	Dodatkowe biegłości
+Feature/&PointPoolCollegeLoreBonusSkillsTitle	Dodatkowe biegłości
+Feature/&MartialCommanderBonusProficienciesDescription	Zyskujesz biegłość w Zastraszaniu i Intuicji.
+Feature/&MartialCommanderRousingShoutTitle	Porywający okrzyk
+Feature/&MartialCommanderRousingShoutDescription	Możesz akcją dodatkową dać wszystkim sojusznikom w promieniu 3 pól (i sobie) ułatwienie w następnym ataku do początku twojej następnej tury. Liczba użyć jest równa premii z biegłości i odnawia się po krótkim odpoczynku.
+Feature/&MartialCommanderCoordinatedDefenseTitle	Skoordynowana obrona
+Feature/&MartialCommanderCoordinatedDefenseDescription	Gdy używasz akcji Atak, możesz zrezygnować z jednego ataku, aby dać sojusznikowi w promieniu 3 pól (lub sobie) Unik do początku twojej następnej tury.
+Feature/&MartialCommanderInvigoratingShoutTitle	Krzepiący okrzyk
+Feature/&MartialCommanderInvigoratingShoutDescription	Zasięg Porywającego okrzyku rośnie z 3 do 6 pól. Sojusznicy objęci okrzykiem zyskują też na 1 minutę tymczasowe punkty wytrzymałości równe twojemu poziomowi.
+Feature/&PowerIronGolem_Poison_Breath_Description	Żelazny golem zionie stożkiem trucizny o szerokości 3 pól.
+Feature/&RoguishHoodlumMeanMugTitle	Groźna mina
+Feature/&RoguishHoodlumMeanMugDescription	Zyskujesz biegłość w Zastraszaniu, a jeśli już ją masz, ekspertyzę.
+Feature/&RoguishHoodlumTheRightToolsTitle	Właściwe narzędzia
+Feature/&RoguishHoodlumTheRightToolsDescription	Zyskujesz biegłość w broni żołnierskiej, średnich zbrojach i tarczach.
+Feature/&RoguishHoodlumHeavyBeatingTitle	Solidny łomot
+Feature/&RoguishHoodlumHeavyBeatingDescription	Możesz używać Ataku z zaskoczenia także z bronią białą, która nie jest finezyjna.
+Feature/&RoguishHoodlumMenacingDescription	Wróg trafiony twoim atakiem z zaskoczenia ma utrudnienie w atakach na ciebie do początku twojej następnej tury.
+Feature/&TraditionCourtMageAlwaysPreparedTitle	Zawsze w gotowości
+Feature/&TraditionCourtMageAlwaysPreparedDescription	Zyskujesz biegłość w tarczach i styl walki Ochrona: gdy trzymasz tarczę, możesz użyć reakcji, aby nałożyć utrudnienie na atak przeciw sojusznikowi obok ciebie.
+Feature/&TraditionCourtMageSpellShieldTitle	Tarcza czarów
+Feature/&TraditionCourtMageSpellShieldDescription	Możesz użyć akcji, aby otoczyć potężną tarczą siebie i widocznego sojusznika w promieniu 6 pól. Tarcza czarów daje obojgu na maksymalnie 1 godzinę tymczasowe punkty wytrzymałości równe 4 x twój poziom. Masz dwa użycia, które odnawiają się po długim odpoczynku.
+Feature/&TraditionCourtMageCounterspellMasteryTitle	Mistrzostwo Kontrczaru
+Feature/&TraditionCourtMageCounterspellMasteryDescription	Masz ułatwienie w testach czarowania, gdy rzucasz Kontrczar przeciw czarom 4. lub wyższego poziomu. Ponadto wrogowie mają utrudnienie w testach czarowania, gdy rzucają Kontrczar przeciw twoim czarom.
+Feature/&TraditionCourtMageImprovedSpellShieldTitle	Ulepszona tarcza czarów
+Feature/&DomainMischiefDomainSpellsTitle	Czary domeny Psot
+Feature/&DomainMischiefBonusProficiencyTitle	Kanciarz
+Feature/&DomainMischiefBonusProficiencyDescription	Biegłość w Skradaniu i Oszustwie
+Feature/&DomainMischiefBorrowedLuckTitle	Pożyczone szczęście
+Feature/&DomainMischiefBorrowedLuckDescription	Gdy nie zdasz rzutu obronnego, w którym nie masz utrudnienia, możesz użyć reakcji, aby rzucić ponownie. Po sukcesie następny rzut obronny wykonujesz z utrudnieniem.
+Feature/&DomainMischiefStrikeOfChaosTitle	Przywołanie Boskości: Uderzenie chaosu
+Feature/&DomainMischiefStrikeOfChaosShortTitle	Uderzenie chaosu
+Feature/&DomainMischiefStrikeOfChaosDescription	Gdy trafiasz stworzenie bronią białą lub dystansową, możesz użyć Przywołania Boskości, aby dodać 1K6 obrażeń psychicznych i nałożyć losowy stan, jeśli cel nie zda rzutu obronnego na Mądrość. Może to być: ułatwienie w atakach, utrudnienie w atakach, oślepienie, unieruchomienie, paraliż lub nic.\n Dodatkowe obrażenia rosną o 1K6 co 3 poziomy powyżej 2. (poziom 5: 2K6, poziom 8: 3K6 itd.)\n Na końcu każdej swojej tury cel wykonuje rzut obronny na Mądrość przeciw ST twoich czarów. Sukces kończy efekt, inaczej trwa on maksymalnie 1 minutę.
+Feature/&DomainMischiefStrikeOfChaosAdvancedTitle	Uderzenie chaosu (zaawansowane)
+Feature/&DomainMischiefStrikeOfChaosAdvancedDescription	Dodaje kolejne 1K6 do obrażeń Uderzenia chaosu.
+Feature/&DomainMischiefStrikeOfChaosAttackAdvantageTitle	Ułatwienie w atakach
+Feature/&AttackAdvantageTitle	Ułatwienie w atakach
+Feature/&DomainMischiefStrikeOfChaosAttackAdvantageDescription	Uderzenie chaosu dało temu stworzeniu ułatwienie w atakach na czas trwania efektu.
+Feature/&DomainMischiefStrikeOfChaosAttackDisadvantageTitle	Utrudnienie w atakach
+Feature/&AttackDisadvantageTitle	Utrudnienie w atakach
+Feature/&DomainMischiefStrikeOfChaosAttackDisadvantageDescription	Uderzenie chaosu nałożyło na to stworzenie utrudnienie w atakach na czas trwania efektu.
+Feature/&DomainMischiefElusiveTargetTitle	Nieuchwytny cel
+Feature/&DomainMischiefElusiveTargetDescription	Od 6. poziomu niezwykle trudno osaczyć cię w walce wręcz. Gdy trafi cię atak wręcz, możesz użyć reakcji, aby do końca następnej tury zyskać korzyści Uniku i Odwrotu.
+Feature/&DomainMischiefDivineStrikeDescription	Raz w każdej swojej turze, gdy trafiasz stworzenie atakiem bronią, możesz zadać dodatkowe 1K8 obrażeń psychicznych. Na 14. poziomie dodatkowe obrażenia rosną do 2K8.
+Feature/&RangerSwiftBladeQuickStepTitle	Szybki krok
+Feature/&RangerSwiftBladeQuickStepDescription	Twoja szybkość rośnie o 2 pola. Ponadto gdy używasz Sprintu, ataki okazyjne przeciw tobie mają utrudnienie.
+Feature/&RangerSwiftBladeBladeDanceTitle	Taniec ostrzy
+Feature/&RangerSwiftBladeBladeDanceDescription	Gdy trzymasz broń białą w każdej ręce, zyskujesz premię +2 do KP.
+Feature/&RangerSwiftBladeBattleFocusTitle	Bitewne skupienie
+Feature/&RangerSwiftBladeBattleFocusDescription	Akcją darmową możesz wejść w stan najwyższego skupienia. Do początku następnej tury wszystkie twoje ataki bronią białą zadają dodatkowe 2K8 obrażeń typu tej broni. Wszystkie użycia odnawiają się po długim odpoczynku.
+Feature/&AutoPreparedSpellsOathOfJugementTitle	Czary Przysięgi Sądu
+Feature/&OathOfJugementWeightOfJusticeTitle	Przywołanie Boskości: Ciężar sprawiedliwości
+Feature/&OathOfJugementWeightOfJusticeShortTitle	Ciężar sprawiedliwości
+Feature/&OathOfJugementWeightOfJusticeDescription	Akcją dodatkową możesz użyć Przywołania Boskości, aby przelać swoją determinację w broń. Następne stworzenie trafione twoją bronią białą musi zdać rzut obronny na Charyzmę, inaczej jest unieruchomione na maksymalnie 1 minutę. Na końcu każdej swojej tury może powtórzyć rzut, aby zakończyć efekt.
+Feature/&OathOfJugementPurgeCorruptionTitle	Przywołanie Boskości: Oczyszczenie z zepsucia
+Feature/&OathOfJugementPurgeCorruptionShortTitle	Oczyszczenie z zepsucia
+Feature/&OathOfJugementPurgeCorruptionDescription	Akcją dodatkową możesz użyć Przywołania Boskości, aby usunąć negatywny stan (oślepienie, ogłuchnięcie, paraliż, zatrucie) z sojusznika w promieniu 6 pól.
+Feature/&OathOfJugementAuraOfRighteousnessTitle	Aura prawości
+Feature/&OathOfJugementAuraOfRighteousnessDescription	Dopóki nie jesteś w stanie obezwładnienia, roztaczasz aurę o promieniu 2 pól. Sojusznicy w aurze (i ty) dodają do obrażeń twoją premię z biegłości.
+Feature/&AutoPreparedSpellsSorcerousHauntedSoulTitle	Czary źródła: Nawiedzona dusza
+Feature/&SorcerousHauntedSoulSpiritVisageTitle	Oblicze ducha
+Feature/&SorcerousHauntedSoulSpiritVisageDescription	Możesz akcją dodatkową spróbować przestraszyć widocznego wroga w promieniu 6 pól. Cel musi zdać rzut obronny na Mądrość, inaczej ma utrudnienie w testach cech i rzutach na atak do początku twojej następnej tury.
+Feature/&SorcerousHauntedSoulVengefulSpiritsTitle	Mściwe duchy
+Feature/&SorcerousHauntedSoulVengefulSpiritsDescription	Możesz akcją dodatkową wezwać na maksymalnie 1 minutę tkwiące w tobie duchy. Wskaż widoczny obszar 3x3 pola w promieniu 18 pól. Każdy przeciwnik, który pierwszy raz w turze na niego wejdzie lub zacznie na nim turę, wykonuje rzut obronny na Charyzmę i po porażce otrzymuje 2K6 + twój modyfikator z Charyzmy obrażeń nekrotycznych (połowę po sukcesie). W każdej turze możesz akcją dodatkową przesunąć obszar o 6 pól. Ponowne użycie wymaga długiego odpoczynku albo wydania 4 punktów zaklinania.
+Feature/&SorcerousHauntedSoulRechargeVengefulSpiritsTitle	Odnowienie Mściwych duchów
+Feature/&SorcerousHauntedSoulRechargeVengefulSpiritsDescription	Wydaj 4 punkty zaklinania, aby odnowić zdolność Mściwe duchy.
+Feature/&PathClawDragonAncestryTitle	Smocze pochodzenie
+Feature/&PathClawDragonAncestryDescription	Wybierasz rodzaj smoka, który jest twoim przodkiem. Związany z nim typ obrażeń dotyczy zdolności zdobywanych później.
+Feature/&PathClawDragonScalesTitle	Smocze łuski
+Feature/&PathClawDragonScalesDescription	W szale zyskujesz premię +1 do KP i odporność na typ obrażeń swojego smoczego przodka.
+Feature/&PathClawDragonicWrathTitle	Smoczy gniew
+Feature/&PathClawDragonicWrathDescription	Możesz akcją dodatkową zionąć 3-polowym stożkiem żywiołu, który zadaje obrażenia w K8 w liczbie równej połowie twojego poziomu (zaokrąglając w górę). Każde stworzenie na obszarze wykonuje rzut obronny na Zręczność o ST 8 + twoja premia z biegłości + modyfikator z Kondycji, a po sukcesie otrzymuje połowę obrażeń.
+Feature/&PathClawDragonsBlessingTitle	Błogosławieństwo smoka
+Feature/&PathClawDragonsBlessingDescription	W szale twoje ataki bronią białą zadają dodatkowe 1K8 obrażeń od żywiołu.
+Feature/&AutoPreparedSpellsCircleBalanceTitle	Czary Kręgu Równowagi
+Feature/&CircleBalanceGiftOfLifeTitle	Dar życia
+Feature/&CircleBalanceGiftOfLifeDescription	Gdy czarem 1. lub wyższego poziomu przywracasz stworzeniu punkty wytrzymałości, na początku swojej następnej tury odzyskuje ono dodatkowo tyle punktów, ile wynosi twój poziom.
+Feature/&CircleBalanceColdEmbraceTitle	Zimny uścisk
+Feature/&CircleBalanceColdEmbraceDescription	Gdy zadajesz przeciwnikowi obrażenia czarem, nie może on odzyskiwać PW do początku twojej następnej tury.
+Feature/&SurvivalOfTheWisestTitle	Przetrwanie najmądrzejszych
+Feature/&SurvivalOfTheWisestDescription	Twoje czary są skuteczniejsze przeciw stworzeniom, z którymi masz już doświadczenie. Do ST i ataku czarami przeciw nim dodajesz połowę poziomu wiedzy (zaokrąglając w górę).
+Feature/&MindControlledByCasterDescription	To stworzenie przywołała osoba rzucająca czary.
+Feature/&DLC1_AdditionalDamage_Dragonblade_Title	Smocze obrażenia
+Feature/&DLC1_AdditionalDamage_Guardian_Title	Smocze obrażenia
+Feature/&DLC1_AdditionalDamage_Dragonblade_Description	Tę broń wykuł manacaloński mistrz, aby raniła zmiennokształtnych.
+Feature/&WarlockWeaponProficiencyTitle	Biegłości Czarownika: broń
+Feature/&WarlockArmorProficiencyTitle	Biegłości Czarownika: zbroje
+Feature/&WarlockSkillPointsTitle	Umiejętności Czarownika
+Feature/&WarlockOtherworldlyPatronsTitle	Pozaziemscy patroni
+Feature/&WarlockOtherworldlyPatronsDescription	Określa patrona, z którym łączy cię pakt.
+Feature/&WarlockSpellcastingTitle	Magia paktu
+Feature/&PointPoolWarlockInvocationInitialTitle	Nadnaturalne inwokacje
+Feature/&PointPoolWarlockInvocationInitialDescription	Poznaj nadnaturalne inwokacje, aby zdobyć nowe zdolności lub czary od swojego patrona. Niektóre inwokacje mają wymagania wstępne.
+Feature/&PointPoolWarlockInvocationAdditionalTitle	Nadnaturalna inwokacja
+Feature/&PointPoolWarlockInvocationAdditionalDescription	Naucz się dodatkowej nadnaturalnej inwokacji
+Feature/&FeatureSetPactSelectionTitle	Dar paktu
+Feature/&FeatureSetPactSelectionDescription	Na 3. poziomie pozaziemski patron obdarza cię darem za wierną służbę. Wybierz jedną z opcji: Pakt Księgi, Pakt Łańcucha, Pakt Ostrza.
+Feature/&FeatureSetPactTomeTitle	Pakt Księgi
+Feature/&FeatureSetPactTomeDescription	Wybierz 3 sztuczki z dowolnej listy czarów
+Feature/&FeatureSetPactChainTitle	Pakt Łańcucha
+Feature/&FeatureSetPactChainDescription	Pozwala Czarownikowi wiązać ze sobą nadprzyrodzone stworzenia, które na krótko dają specjalne zdolności, takie jak odporność lub premia do rzutów obronnych.
+Feature/&PowerPactChainImpTitle	Zwiąż impa
+Feature/&PowerPactChainImpDescription	Wiąże z Czarownikiem impa, który daje widzenie w ciemności oraz odporność na obrażenia od ognia i trucizny
+Feature/&PowerPactChainPseudodragonTitle	Zwiąż pseudosmoka
+Feature/&PowerPactChainPseudodragonDescription	Wiąże z Czarownikiem pseudosmoka, który daje ułatwienie w rzutach obronnych przeciw czarom i magii.
+Feature/&PowerPactChainQuasitTitle	Zwiąż quasita
+Feature/&PowerPactChainQuasitDescription	Wiąże z Czarownikiem quasita, który daje odporność na obrażenia obuchowe, kłute i cięte od ataków niemagicznych.
+Feature/&PowerPactChainSpriteTitle	Zwiąż duszka
+Feature/&PowerPactChainSpriteDescription	Wiąże z Czarownikiem duszka, który daje +2 pola szybkości i niewrażliwość na ataki okazyjne.
+Feature/&FeatureSetPactBladeTitle	Pakt Ostrza
+Feature/&FeatureSetPactBladeDescription	Czarownik zyskuje biegłość w broni żołnierskiej, a jego broń pokonuje odporność i niewrażliwość na obrażenia od broni niemagicznej
+Feature/&PointPoolWarlockMysticArcanum6Title	Mistyczne Arkanum (6. poziom)
+Feature/&PointPoolWarlockMysticArcanum7Title	Mistyczne Arkanum (7. poziom)
+Feature/&PointPoolWarlockMysticArcanum8Title	Mistyczne Arkanum (8. poziom)
+Feature/&PointPoolWarlockMysticArcanum9Title	Mistyczne Arkanum (9. poziom)
+Feature/&PointPoolWarlockMysticArcanumDescription	Wybierz jako arkanum jeden czar podanego poziomu z listy Czarownika. Możesz go rzucić raz bez zużywania komórki czaru. Ponowne użycie wymaga długiego odpoczynku.
+Feature/&MagicAffinityPatronExpandedSpellsTitle	Rozszerzona lista czarów
+Feature/&MagicAffinityPatronExpandedSpellsDescription	Ucząc się nowego czaru, możesz wybrać go także z tej listy: {0}
+Feature/&PowerPatronFiendDarkOnesBlessingTitle	Błogosławieństwo Mrocznego
+Feature/&PowerPatronFiendDarkOnesBlessingDescription	Od 1. poziomu, gdy sprowadzasz wrogie stworzenie do 0 punktów wytrzymałości, zyskujesz tymczasowe punkty wytrzymałości równe modyfikatorowi z Charyzmy + poziom Czarownika (minimum 1).
+Feature/&PowerPatronFiendDarkOnesOwnLuckTitle	Szczęście Mrocznego
+Feature/&PowerPatronFiendDarkOnesOwnLuckDescription	Możesz użyć akcji, aby wezwać uśmiech czarciego losu. Przez następną minutę dodajesz 1K10 do wszystkich testów cech i rzutów obronnych. Ponowne użycie wymaga długiego odpoczynku.
+Feature/&FeatureSetPatronFiendFiendishResilienceTitle	Czarcia wytrwałość
+Feature/&FeatureSetPatronFiendFiendishResilienceDescription	Od 10. poziomu po krótkim lub długim odpoczynku możesz wybrać jeden typ obrażeń. Masz na niego odporność, dopóki nie wybierzesz innego. Obrażenia od broni magicznej i srebrnej ignorują tę odporność.
+Feature/&PowerFiendishResilienceDescription	Daje odporność na ten typ obrażeń, z wyjątkiem broni magicznej i srebrnej.
+Feature/&PowerFiendishResilienceAcidTitle	Czarcia wytrwałość (kwas)
+Feature/&PowerFiendishResilienceBludgeoningTitle	Czarcia wytrwałość (obuchowe)
+Feature/&PowerFiendishResilienceColdTitle	Czarcia wytrwałość (zimno)
+Feature/&PowerFiendishResilienceFireTitle	Czarcia wytrwałość (ogień)
+Feature/&PowerFiendishResilienceForceTitle	Czarcia wytrwałość (moc)
+Feature/&PowerFiendishResilienceLightningTitle	Czarcia wytrwałość (elektryczność)
+Feature/&PowerFiendishResilienceNecroticTitle	Czarcia wytrwałość (nekrotyczne)
+Feature/&PowerFiendishResiliencePiercingTitle	Czarcia wytrwałość (kłute)
+Feature/&PowerFiendishResiliencePoisonTitle	Czarcia wytrwałość (trucizna)
+Feature/&PowerFiendishResiliencePsychicTitle	Czarcia wytrwałość (psychiczne)
+Feature/&PowerFiendishResilienceRadiantTitle	Czarcia wytrwałość (świetliste)
+Feature/&PowerFiendishResilienceSlashingTitle	Czarcia wytrwałość (cięte)
+Feature/&PowerFiendishResilienceThunderTitle	Czarcia wytrwałość (dźwięk)
+Feature/&AdditionalDamagePatronHiveWeakeningPheromonesTitle	Osłabiające feromony
+Feature/&AdditionalDamagePatronHiveWeakeningPheromonesDescription	Od 1. poziomu pierwsze stworzenie, które w danej turze zranisz czarem, ma utrudnienie w następnym rzucie obronnym. Stan mija sam po 1 min.
+Feature/&PowerPatronHiveMagicCounterTitle	Magiczna kontra
+Feature/&PowerPatronHiveMagicCounterDescription	Od 6. poziomu raz na krótki odpoczynek możesz rzucić Kontrczar jako zdolność. Nie zużywa to komórki czaru, a przeciw czarom 4. i wyższych poziomów dodajesz premię z biegłości.
+Feature/&PowerPatronHiveReactiveCarapaceTitle	Pancerz
+Feature/&PowerPatronHiveReactiveCarapaceDescription	Od 10. poziomu, gdy otrzymasz obrażenia od czaru lub magii, możesz użyć reakcji, aby od razu zyskać 1K8 + modyfikator z CHA tymczasowych punktów wytrzymałości. Utrzymują się do początku twojej następnej tury.
+Feature/&DamageAffinityPatronTreePiercingBranchTitle	Kłująca gałąź
+Feature/&DamageAffinityPatronTreePiercingBranchDescription	Od 1. poziomu z twojej skóry wyrastają małe, ostre gałązki. Wróg, który trafi cię atakiem wręcz, otrzymuje 1K6 obrażeń kłutych.
+Feature/&FeatureSetPatronTreeBlessingOfTheTreeTitle	Błogosławieństwo Drzewa
+Feature/&FeatureSetPatronTreeBlessingOfTheTreeDescription	Od 6. poziomu twoja krew i skóra zaczynają delikatnie zmieniać kolor. Nie można cię zatruć i zyskujesz odporność na obrażenia od trucizny i nekrotyczne.
+Feature/&PowerPatronTreeExplosiveGrowthTitle	Wybuchowy wzrost
+Feature/&PowerPatronTreeExplosiveGrowthDescription	Od 10. poziomu raz na krótki odpoczynek możesz wybuchnąć gałęziami: zadajesz 1K4 obrażeń kłutych na poziom, a otaczające cię stworzenia, które nie zdadzą rzutu obronnego na Zręczność, zostają odepchnięte i unieruchomione.
+Feature/&AdditionalDamagePatronTimekeeperCurseOfTimeTitle	Klątwa czasu
+Feature/&AdditionalDamagePatronTimekeeperCurseOfTimeDescription	Od 1. poziomu przeciwnik zraniony twoim czarem zostaje dotknięty Klątwą czasu.\n  Przez następną minutę na początku swojej tury otrzymuje obrażenia od mocy równe połowie twojej premii z biegłości (zaokrąglając w górę).
+Feature/&PowerPatronTimekeeperTimeWarpTitle	Zagięcie czasu
+Feature/&PowerPatronTimekeeperTimeWarpDescription	Od 14. poziomu możesz w swojej turze wykonać jedną akcję więcej, oprócz zwykłej akcji i ewentualnej akcji dodatkowej.\n  Ponowne użycie wymaga długiego odpoczynku.
+Feature/&PowerPatronTimekeeperAccelerateTitle	Rozpędzenie
+Feature/&PowerPatronTimekeeperAccelerateDescription	Od 10. poziomu możesz w swojej turze akcją dodatkową na krótko przyspieszyć sojusznika w promieniu 6 pól. Do początku twojej następnej tury działa na niego Przyspieszenie, ale po jego zakończeniu nie odczuwa letargu.\n  Liczba użyć na długi odpoczynek jest równa twojej premii z biegłości.
+Feature/&PowerPatronTimekeeperTimeShiftTitle	Przesunięcie w czasie
+Feature/&PowerPatronTimekeeperTimeShiftDescription	Od 6. poziomu po otrzymaniu obrażeń możesz użyć reakcji, aby cofnąć się o kilka sekund i anulować te obrażenia, ale nie dodatkowe efekty. Do początku następnej tury jesteś w stanie wygnania.\n  Ponowne użycie wymaga długiego odpoczynku.
+Feature/&BardArmorProficiencyTitle	Biegłości Barda: zbroje
+Feature/&BardWeaponProficiencyTitle	Biegłości Barda: broń
+Feature/&BardToolsTitle	Narzędzia Barda
+Feature/&BardSkillPointsTitle	Umiejętności Barda
+Feature/&BardExpertiseTitle	Ekspertyza Barda
+Feature/&BardExpertiseDescription	Na 3. poziomie wybierz dwie umiejętności, w których masz biegłość. W testach z ich użyciem twoja premia z biegłości jest podwojona. Na 10. poziomie możesz wybrać dwie kolejne umiejętności.
+Feature/&BardCollegesTitle	Kolegia bardów
+Feature/&BardCollegesDescription	Na 3. poziomie zgłębiasz zaawansowane techniki wybranego kolegium bardów, które daje ci zdolności na poziomach 3, 6 i 14.
+Feature/&PointPoolCollegeLoreBonusSkillsDescription	Wstępując na 3. poziomie do Kolegium Wiedzy, zyskujesz biegłość w trzech wybranych umiejętnościach.
+Feature/&PowerCollegeLoreCuttingWordsTitle	Cięte słowa
+Feature/&PowerCollegeLoreCuttingWordsDescription	Możesz akcją dodatkową zużyć jedną Inspirację Barda i wskazać widoczne stworzenie w promieniu 12 pól. Rzuć kością Inspiracji Barda. Do początku twojej następnej tury cel odejmuje jej wynik od wszystkich testów cech, rzutów na atak i na obrażenia.
+Feature/&PointPoolCollegeLoreAdditionalMagicalSecretsTitle	Dodatkowe Magiczne Sekrety
+Feature/&MagicAffinityCollegeLorePeerlessSkillTitle	Niezrównana umiejętność
+Feature/&MagicAffinityCollegeLorePeerlessSkillDescription	Możesz teraz użyć Inspiracji Barda na sobie.
+Feature/&SkillGainAnyPluralDescription	Wybierz umiejętności (liczba: {0})
+Feature/&ArtistSkillsTitle	Umiejętności artysty
+Feature/&ArtistSkillsDescription	Biegłość w Perswazji, Oszustwie i Występach.
+Feature/&AesceticSkillsTitle	Samodyscyplina
+Feature/&AesceticSkillsDescription	Biegłość w Przetrwaniu i Intuicji.
+Feature/&AesceticSkillsToolsTitle	Warzenie zup
+Feature/&AesceticSkillsToolsDescription	Biegłość w zestawie zielarskim
+Feature/&OccultistSkillsTitle	Sztuki kabalistyczne
+Feature/&OccultistSkillsDescription	Biegłość w Wiedzy tajemnej i Oszustwie.
+Feature/&OccultistSkillsToolsTitle	Ukryta wiedza
+Feature/&OccultistSkillsToolsDescription	Biegłość w przyborach do zwojów.
+Feature/&MonkWeaponProficiencyTitle	Biegłości Mnicha: broń
+Feature/&MonkArmorProficiencyTitle	Biegłości Mnicha: zbroje
+Feature/&MonkSkillPointsTitle	Umiejętności Mnicha
+Feature/&MonkMonasticTraditionsTitle	Tradycje klasztorne
+Feature/&MonkOtherworldlyPatronsDescription	Określa wybraną przez ciebie tradycję.
+Feature/&MonkToolsTitle	Narzędzia Mnicha
+Feature/&SlowFallTitle	Spowolnienie upadku
+Feature/&SlowFallDescription	Od 4. poziomu możesz podczas upadku użyć reakcji, aby zmniejszyć obrażenia o pięciokrotność swojego poziomu Mnicha. Ponadto po lądowaniu nie leżysz.
+Feature/&MonkUnarmoredDefenseDescription	Gdy nie nosisz zbroi, twoja klasa pancerza wynosi 10 + modyfikator ze Zręczności + modyfikator z Mądrości. Nie możesz przy tym używać tarczy.
+Feature/&AdditionalActionMonkMartialArtsTitle	Sztuki walki: dodatkowy cios bez broni
+Feature/&AdditionalActionMonkMartialArtsDescription	Gdy w swojej turze wykonujesz akcję Atak ciosem bez broni lub bronią mnicha, możesz akcją dodatkową zadać jeden cios bez broni.
+Feature/&AttackModifierMonkMartialArtsTitle	Sztuki walki
+Feature/&AttackModifierMonkMartialArtsDescription	Bez zbroi i tarczy możesz rzucać K4 zamiast zwykłych obrażeń ciosu bez broni lub broni mnicha. Kość rośnie z poziomem Mnicha (K6 na 5. poziomie, K8 na 11.). W tych atakach i obrażeniach możesz używać Zręczności zamiast Siły.
+Feature/&UnarmoredMovementTitle	Ruch bez zbroi
+Feature/&UnarmoredMovementDescription	Od 2. poziomu bez zbroi i tarczy twoja szybkość jest większa o 2 pola. Premia rośnie do 3 pól na 6. poziomie, 4 pól na 10. i 5 pól na 14.
+Feature/&BardSongOfRestTitle	Pieśń odpoczynku
+Feature/&BardSongOfRestDescription	Podczas krótkiego odpoczynku każdy sojusznik, który używa Kości Wytrzymałości, rzuca jedną dodatkową kością, aby odzyskać punkty wytrzymałości.
+Feature/&PointPoolMagicalSecretsTitle	Magiczne Sekrety
+Feature/&PointPoolMagicalSecretsDescription	Wybierz dwa czary dowolnej klasy i dołącz je do swojej listy.
+Feature/&FeatureSetMonkStillnessOfMindTitle	Spokój umysłu
+Feature/&FeatureSetMonkStillnessOfMindDescription	Od 7. poziomu nie można cię zauroczyć ani przerazić.
+Feature/&FeatureSetMonkPurityOfBodyTitle	Czystość ciała
+Feature/&FeatureSetMonkPurityOfBodyDescription	Na 10. poziomie panowanie nad płynącą w tobie energią ki daje ci niewrażliwość na choroby i trucizny.
+Feature/&MonkUnarmoredMovementImprovedTitle	Ruch bez zbroi (ulepszony)
+Feature/&MonkUnarmoredMovementImprovedDescription	Od 9. poziomu wspinaczka staje się twoją drugą naturą i nie kosztuje cię dodatkowego ruchu.
+Feature/&PatientDefenseTitle	Cierpliwa obrona
+Feature/&PatientDefenseDescription	Możesz wydać 1 punkt ki, aby w swojej turze wykonać Unik akcją dodatkową.
+Feature/&StepOfTheWindDisengageTitle	Krok wiatru: Odwrót
+Feature/&StepOfTheWindDisengageDescription	Możesz wydać 1 punkt ki, aby w swojej turze wykonać Odwrót akcją dodatkową. W tej turze skaczesz też dalej.
+Feature/&StepOfTheWindDashTitle	Krok wiatru: Sprint
+Feature/&StepOfTheWindDashDescription	Możesz wydać 1 punkt ki, aby w swojej turze wykonać Sprint akcją dodatkową. W tej turze skaczesz też dalej.
+Feature/&MonkKiEmpoweredStrikesTitle	Ciosy wzmocnione ki
+Feature/&MonkKiEmpoweredStrikesDescription	Od 6. poziomu twoje ciosy bez broni są magiczne przy pokonywaniu odporności i niewrażliwości na niemagiczne ataki i obrażenia.
+Feature/&MonkStunningStrikeShortTitle	Ogłuszający cios
+Feature/&MonkStunningStrikeTitle	Ogłuszający cios
+Feature/&MonkStunningStrikeToggleTitle	Ogłuszający cios
+Feature/&MonkStunningStrikeDescription	Od 5. poziomu potrafisz zakłócić przepływ ki w ciele przeciwnika. Gdy trafiasz stworzenie bronią białą, możesz wydać 1 punkt ki na próbę ogłuszenia. Cel musi zdać rzut obronny na Kondycję, inaczej jest ogłuszony do końca twojej następnej tury.
+Feature/&MonkEvasionDescription	Na 7. poziomie instynktowna zwinność pozwala ci uskoczyć przed efektami obszarowymi, takimi jak błyskawice niebieskiego smoka lub kula ognia. Gdy rzut obronny na Zręczność ma zmniejszyć obrażenia o połowę, sukces oznacza brak obrażeń, a porażka tylko połowę.
+Feature/&FeatureSetMonkDeflectMissilesTitle	Odbijanie pocisków
+Feature/&FeatureSetMonkDeflectMissilesDescription	Od 3. poziomu, gdy trafi cię atak bronią dystansową, możesz użyć reakcji, aby odbić lub złapać pocisk. Obrażenia zmniejszają się o 1K10 + modyfikator ze Zręczności + poziom Mnicha.\n  Jeśli spadną do 0, możesz złapać pocisk, o ile mieści się w jednej dłoni i masz wolną rękę. W ramach tej samej reakcji możesz wydać 1 punkt ki, aby wykonać atak dystansowy złapanym pociskiem. Atakujesz z biegłością bez względu na znajomość broni, a pocisk liczy się jako broń mnicha o zwykłym zasięgu 4 pól i dalekim 12 pól.
+Feature/&FeatureSetMonkTimelessBodyTitle	Ponadczasowe ciało
+Feature/&FeatureSetMonkTimelessBodyDescription	Na 15. poziomie zyskujesz następujące korzyści:\n  - Odporność na obrażenia nekrotyczne\n  - Ułatwienie w rzutach obronnych przeciw wysysaniu życia\n  - Długi odpoczynek nie wymaga już racji żywnościowej
+Feature/&TraditionOpenHandWholenessOfBodyTitle	Pełnia ciała
+Feature/&TraditionOpenHandWholenessOfBodyDescription	Na 6. poziomie zyskujesz zdolność leczenia siebie. Akcją możesz odzyskać punkty wytrzymałości równe trzykrotności poziomu Mnicha. Ponowne użycie wymaga długiego odpoczynku.
+Feature/&BardSpellcastingTitle	Czary Barda
+Feature/&CastSpellBardDescription	Rzucasz czary barda.
+Feature/&BardJackOfAllTradesTitle	Wszechstronność
+Feature/&BardJackOfAllTradesDescription	Dodaj połowę premii z biegłości do każdego testu cechy, który jeszcze jej nie zawiera.
+Feature/&PowerBardGiveBardicInspirationTitle	Inspiracja Barda
+Feature/&PowerBardGiveBardicInspirationDescription	Akcją dodatkową daj stworzeniu kość Inspiracji Barda, której w ciągu 10 minut może użyć, aby zmienić wynik ataku, rzutu obronnego lub testu cechy. Wartość kości rośnie na wyższych poziomach. Liczba użyć na długi odpoczynek jest równa twojemu modyfikatorowi z CHA.
+Feature/&AttributeModifierBardicInspirationDieD6Title	Inspiracja Barda (K6)
+Feature/&AttributeModifierBardicInspirationDieD6Description	Twoja kość Inspiracji Barda to na początku K6.
+Feature/&AttributeModifierBardicInspirationDieD8Title	Inspiracja Barda (K8)
+Feature/&AttributeModifierBardicInspirationDieD8Description	Twoja kość Inspiracji Barda to teraz K8.
+Feature/&AttributeModifierBardicInspirationDieD10Title	Inspiracja Barda (K10)
+Feature/&AttributeModifierBardicInspirationDieD10Description	Twoja kość Inspiracji Barda to teraz K10.
+Feature/&AttributeModifierBardicInspirationDieD12Title	Inspiracja Barda (K12)
+Feature/&AttributeModifierBardicInspirationDieD12Description	Twoja kość Inspiracji Barda to teraz K12.
+Feature/&PowerBardCountercharmTitle	Kontrurok
+Feature/&PowerBardCountercharmDescription	Rozpocznij występ, który trwa do końca twojej następnej tury. W tym czasie wszyscy sojusznicy w promieniu 6 pól mają ułatwienie w rzutach obronnych przeciw przerażeniu i zauroczeniu.
+Feature/&FeatureSetTraditionSurvivalDefensiveStanceTitle	Postawa obronna
+Feature/&FeatureSetTraditionSurvivalDefensiveStanceDescription	Od 3. poziomu masz premię +2 do KP, gdy nie nosisz zbroi i nie jesteś w stanie obezwładnienia. Gdy używasz Cierpliwej obrony, zyskujesz ułatwienie w atakach do początku następnej tury.
+Feature/&TraditionSurvivalPatientDefenseTitle	Cierpliwa obrona (ulepszona)
+Feature/&TraditionSurvivalPatientDefenseDescription	Ponadto zyskujesz ułatwienie w rzutach na atak do początku następnej tury.
+Feature/&AttackModifierTraditionSurvivalUnmovingStrengthTitle	Niewzruszona siła
+Feature/&AttackModifierTraditionSurvivalUnmovingStrengthDescription	Od 11. poziomu dodajesz modyfikator z KON do obrażeń ciosów bez broni i broni mnicha.
+Feature/&PowerFlurryOfBlowsFreedomTitle	Niekończące się ciosy
+Feature/&PowerFlurryOfBlowsFreedomDescription	Gdy używasz Nawałnicy ciosów, niezrównana szybkość daje ci dodatkowy cios, w sumie 3.
+Feature/&FeatureSetTraditionSurvivalUnbreakableBodyTitle	Niezniszczalne ciało
+Feature/&FeatureSetTraditionSurvivalUnbreakableBodyDescription	Od 6. poziomu, gdy otrzymasz jakiekolwiek obrażenia, na początku następnej tury odzyskujesz punkty wytrzymałości równe premii z biegłości. Gdy używasz Cierpliwej obrony, zyskujesz też odporność na wszystkie typy obrażeń do początku następnej tury.
+Feature/&TraditionSurvivalPatientDefenseImprovedTitle	Cierpliwa obrona (ulepszona II)
+Feature/&TraditionSurvivalPatientDefenseImprovedDescription	Możesz wydać 1 punkt ki, aby w swojej turze wykonać Unik akcją dodatkową. Zyskujesz wtedy ułatwienie w atakach i odporność na wszystkie typy obrażeń do początku następnej tury.
+Feature/&BardFontOfInspirationTitle	Źródło inspiracji
+Feature/&BardFontOfInspirationDescription	Po krótkim lub długim odpoczynku odzyskujesz wszystkie zużyte Inspiracje Barda.
+Feature/&RitualCastingSelectedDescription	Możesz rzucić wybrany czar jako rytuał, jeśli ma cechę rytuału.
+Feature/&FeatureSetMonkFlurryOfBlowsTitle	Nawałnica ciosów
+Feature/&FeatureSetMonkFlurryOfBlowsDescription	Po użyciu w swojej turze akcji Atak możesz wydać 1 punkt ki, aby akcją dodatkową zadać dwa ciosy bez broni.
+Feature/&FeatureSetTraditionFreedomFlurryOfBlowsSwiftStepsTitle	Nawałnica ciosów (ulepszona I)
+Feature/&FeatureSetTraditionFreedomFlurryOfBlowsSwiftStepsDescription	Od 3. poziomu, gdy używasz Nawałnicy ciosów, zyskujesz ułatwienie w następnym ataku i korzyść Sprintu do końca tury.
+Feature/&FeatureSetTraditionFreedomFlurryOfBlowsUnendingStrikesTitle	Nawałnica ciosów (ulepszona II)
+Feature/&FeatureSetTraditionFreedomFlurryOfBlowsUnendingStrikesDescription	Od 11. poziomu, gdy używasz Nawałnicy ciosów, możesz zadać o jeden cios więcej (w sumie do 3).
+Feature/&FeatureSetMonkStepOfTheWindTitle	Krok wiatru
+Feature/&FeatureSetMonkStepOfTheWindDescription	Możesz wydać 1 punkt ki, aby w swojej turze wykonać Odwrót lub Sprint akcją dodatkową. W tej turze skaczesz też dwa razy dalej.
+Feature/&ActionAffinityTraditionFreedomSwirlingDanceTitle	Wirujący taniec
+Feature/&ActionAffinityTraditionFreedomSwirlingDanceDescription	Od 6. poziomu, gdy stworzenie chybi cię atakiem wręcz, możesz użyć reakcji, aby natychmiast je zaatakować.
+Feature/&PowerTraditionOpenHandTranquilityTitle	Spokój
+Feature/&PowerTraditionOpenHandTranquilityDescription	Na 11. poziomie, gdy ma cię trafić atak lub czar wymierzony w jeden cel, możesz wydać jeden punkt ki, aby zyskać korzyści czaru Tarcza.
+Feature/&FeatureSetTraditionOpenHandOpenHandTechniqueTitle	Technika otwartej dłoni
+Feature/&FeatureSetTraditionOpenHandOpenHandTechniqueDescription	Wybierając tę tradycję na 3. poziomie, uczysz się wpływać na ki wroga, gdy używasz własnego. Gdy trafiasz stworzenie jednym z ciosów Nawałnicy ciosów, możesz wywołać jeden z efektów:\n  * Cel musi zdać rzut obronny na Zręczność, inaczej zostaje powalony.\n  * Cel wykonuje rzut obronny na Siłę. Po porażce możesz go odepchnąć o maksymalnie 3 pola.\n  * Cel nie może używać reakcji do końca twojej następnej tury.
+Feature/&PowerTraditionOpenHandOpenHandTechniqueDazzleTitle	Oszołomienie
+Feature/&PowerTraditionOpenHandOpenHandTechniqueDazzleDescription	Cel nie może używać reakcji do końca twojej następnej tury.
+Feature/&PowerTraditionOpenHandOpenHandTechniqueKnockProneTitle	Powalenie
+Feature/&PowerTraditionOpenHandOpenHandTechniqueKnockProneDescription	Cel musi zdać rzut obronny na Zręczność, inaczej zostaje powalony.
+Feature/&PowerTraditionOpenHandOpenHandTechniquePushAwayTitle	Odepchnięcie
+Feature/&PowerTraditionOpenHandOpenHandTechniquePushAwayDescription	Cel musi wykonać rzut obronny na Siłę. Po porażce możesz go odepchnąć o maksymalnie 3 pola.
+Feature/&CollegeHopeWanderingHealerSpellsTitle	Wędrowny uzdrowiciel
+Feature/&CollegeHopeWanderingHealerSpellsDescription	Na twojej liście: {0}
+Feature/&PowerHornOfBlastingTitle	Dmij w róg
+Feature/&PowerHornOfBlastingDescription	Wydaje grzmiący huk w 6-polowym stożku. Wszystkie stworzenia w stożku otrzymują obrażenia i mogą ogłuchnąć.
+Feature/&DragonbornLanguagesDescription	Wspólny, smoczy
+Feature/&DragonbornDamageResistanceTitle	Odporność na obrażenia
+Feature/&DragonbornDamageResistanceDescription	Masz odporność na typ obrażeń związany z twoim smoczym pochodzeniem.
+Feature/&FeatureSetDragonbornDraconicChoiceTitle	Smocze pochodzenie
+Feature/&FeatureSetDragonbornDraconicChoiceDescription	Wybierz rodzaj swojego smoczego pochodzenia (i związany z nim typ obrażeń).
+Feature/&DragonbornAbilityScoreIncreaseDescription	Siła +2, Charyzma +1
+Feature/&SpellAttackModifierPlusOneDescription	Zwiększa atak czarami o 1
+Feature/&SpellAttackModifierPlusTwoDescription	Zwiększa atak czarami o 2
+Feature/&AncestryDragonbornDraconicDescription	Smocze pochodzenie daje ci więź z określonym typem obrażeń.
+Feature/&FeatureSetDragonbornBreathWeaponTitle	Smoczy oddech
+Feature/&FeatureSetDragonbornBreathWeaponDescription	Możesz użyć akcji, aby zionąć niszczycielską energią zależną od smoczego pochodzenia.
+Feature/&PowerDragonbornBreathWeaponBlackTitle	Smoczy oddech: linia kwasu
+Feature/&PowerDragonbornBreathWeaponBlueTitle	Smoczy oddech: linia błyskawic
+Feature/&PowerDragonbornBreathWeaponGoldTitle	Smoczy oddech: stożek ognia
+Feature/&PowerDragonbornBreathWeaponGreenTitle	Smoczy oddech: stożek trucizny
+Feature/&PowerDragonbornBreathWeaponSilverTitle	Smoczy oddech: stożek zimna
+Feature/&PowerDragonbornBreathWeaponBlackDescription	Zioniesz kwasem w linii o szerokości 1 pola i długości 6 pól. Stworzenia w linii wykonują rzut obronny na KON, aby zmniejszyć obrażenia o połowę. Obrażenia wynoszą 2K6 na poziomach od 1 do 5, 3K6 na poziomach od 11 do 15 i 4K6 powyżej.
+Feature/&PowerDragonbornBreathWeaponBlueDescription	Zioniesz błyskawicami w linii o szerokości jednego pola i długości sześciu pól. Stworzenia w linii wykonują rzut obronny na KON, aby zmniejszyć obrażenia o połowę. Obrażenia wynoszą 2K6 do 5. poziomu, 3K6 od 6., 4K6 od 11. i 5K6 od 16.
+Feature/&PowerDragonbornBreathWeaponGoldDescription	Zioniesz ogniem w stożku o szerokości 3 pól. Stworzenia w stożku wykonują rzut obronny na ZRĘ, aby zmniejszyć obrażenia o połowę. Obrażenia wynoszą 2K6 do 5. poziomu, 3K6 od 6., 4K6 od 11. i 5K6 od 16.
+Feature/&PowerDragonbornBreathWeaponGreenDescription	Zioniesz trucizną w stożku o szerokości 3 pól. Stworzenia w stożku wykonują rzut obronny na ZRĘ, aby zmniejszyć obrażenia o połowę. Obrażenia wynoszą 2K6 do 5. poziomu, 3K6 od 6., 4K6 od 11. i 5K6 od 16.
+Feature/&PowerDragonbornBreathWeaponSilverDescription	Zioniesz lodem w stożku o szerokości 3 pól. Stworzenia w stożku wykonują rzut obronny na ZRĘ, aby zmniejszyć obrażenia o połowę. Obrażenia wynoszą 2K6 do 5. poziomu, 3K6 od 6., 4K6 od 11. i 5K6 od 16.
+Feature/&DieRollModifierAuraOfPreeminenceTitle	Aura wyższości
+Feature/&DieRollModifierAuraOfPreeminenceDescription	W testach Zastraszania i Intuicji wynik 9 lub niższy liczy się jako 10.
+Feature/&PowerBardWordsOfHopeTitle	Słowa nadziei
+Feature/&PowerBardWordsOfHopeDescription	Gdy dajesz sojusznikowi kość Inspiracji Barda, rzuca on też kością Pieśni odpoczynku i leczy się, maksymalnie do połowy pełni zdrowia.
+Feature/&BardHopeHealingBalladTitle	Lecząca ballada
+Feature/&BardHopeHealingBalladDescription	Pieśń odpoczynku leczy dodatkowo tyle punktów wytrzymałości, ile wynosi twój modyfikator z Charyzmy. Na koniec krótkiego odpoczynku daje też sojusznikom tymczasowe punkty równe jednej kości Inspiracji Barda plus modyfikator z Charyzmy.
+Feature/&BardTraditionVerbalOnslaughtTitle	Słowna napaść
+Feature/&BardTraditionVerbalOnslaughtDescription	Gdy zrani cię widoczne stworzenie w promieniu 12 pól, możesz w reakcji zużyć jedną Inspirację Barda. Po nieudanym rzucie obronnym na Inteligencję otrzymuje ono 2x kość inspiracji + modyfikator z Charyzmy obrażeń psychicznych i jest ogłuszone do końca swojej następnej tury. Udany rzut zmniejsza obrażenia o połowę.
+Feature/&PowerTraditionLightLuminousKiTitle	Świetliste ki
+Feature/&PowerTraditionLightLuminousKiDescription	Od 3. poziomu znasz sztuczki Światło i Blask (cechą czarowania jest Mądrość).\n  Stworzenie trafione ciosem z Nawałnicy ciosów zaczyna jasno świecić do końca twojej następnej tury.
+Feature/&TraditionLightSpellcastingTitle	Czary Mnicha (Droga Światła)
+Feature/&TraditionLightSpellcastingDescription	Może rzucać sztuczki Blask i Światło.
+Feature/&FeatureSetTraditionLightRadiantStrikesTitle	Świetliste ciosy
+Feature/&FeatureSetTraditionLightRadiantStrikesDescription	Od 6. poziomu, gdy trafiasz cel objęty Blaskiem lub Świetlistym ki, zadajesz dodatkowe 1K4 obrażeń świetlistych.
+Feature/&PowerTraditionLightBlindingFlashTitle	Oślepiający błysk
+Feature/&PowerTraditionLightBlindingFlashDescription	Od 11. poziomu możesz akcją dodatkową wydać 2 punkty ki, aby wywołać oślepiający rozbłysk. Wszystkie stworzenia w promieniu 3 pól muszą zdać rzut obronny na KON, inaczej otrzymują 3K6 obrażeń świetlistych i są oślepione do końca twojej następnej tury (po sukcesie połowa obrażeń).
+Feature/&AuraOfCourageDescription	Dopóki zachowujesz przytomność, ani ciebie, ani sojuszników w promieniu 2 pól nie można przerazić. Na 18. poziomie zasięg rośnie do 6 pól.
+Feature/&CombatAffinityPackTacticsDescription	Stworzenie z Taktyką stada ma ułatwienie w ataku na cel, jeśli w promieniu 1 pola od celu jest co najmniej jeden jego sojusznik, który nie jest obezwładniony.
+Feature/&ActionAffinityRangerHunterVolleyDescription	Możesz użyć akcji, aby wykonać atak dystansowy przeciw dowolnej liczbie stworzeń w promieniu 2 pól od widocznego punktu w zasięgu broni. Potrzebujesz amunicji na każdy cel i wykonujesz osobny rzut na atak przeciw każdemu.
+Feature/&ActionAffinityRangerHunterWhirlwindAttackDescription	Możesz użyć akcji, aby wykonać atak wręcz przeciw dowolnej liczbie stworzeń w promieniu 1 pola, z osobnym rzutem na atak przeciw każdemu.
+Feature/&FastMovementDescription	Bez ciężkiej zbroi twoja szybkość jest większa o 2 pola.
+Feature/&PowerWindCarriedByWindDescription	Rzucenie czaru 1. lub wyższego poziomu daje ci automatycznie darmową akcję Odwrót i +2 do szybkości do końca tury.
+Feature/&PowerBardHeroismBolsterMoraleTitle	Podniesienie morale
+Feature/&PowerBardHeroismBolsterMoraleDescription	Gdy sojusznik używa twojej kości Inspiracji Barda, rzuca dwa razy i wybiera lepszy wynik.
+Feature/&PowerBardHeroismHeroicTaleTitle	Heroiczna opowieść
+Feature/&PowerBardHeroismHeroicTaleDescription	Możesz użyć akcji, aby na 1 minutę wzmocnić widocznego sojusznika w promieniu 6 pól. Zyskuje on niewrażliwość na przerażenie i ułatwienie we wszystkich rzutach obronnych. Ponowne użycie wymaga krótkiego lub długiego odpoczynku.
+Feature/&PowerBardHeroismThunderingVoiceTitle	Gromki głos
+Feature/&PowerBardHeroismThunderingVoiceDescription	Gdy dajesz sojusznikowi Inspirację Barda, najbliższy wróg w promieniu 12 pól musi zdać rzut obronny na MDR, inaczej otrzymuje 1K8 + twój modyfikator z CHA obrażeń od dźwięku i ma utrudnienie w następnym ataku (po sukcesie połowa obrażeń).
+Feature/&PowerBardHeroismAtRoadsEndTitle	U kresu drogi
+Feature/&PowerBardHeroismAtRoadsEndDescription	Gdy punkty wytrzymałości widocznego sojusznika w promieniu 12 pól spadną do 0, możesz użyć reakcji, aby natychmiast przywrócić mu 4K12 + modyfikator z CHA PW. Jedno użycie na krótki lub długi odpoczynek.
+Feature/&ReturnMissileTitle	Odesłanie pocisku
+Feature/&MonkStunningStrikeToggleDescription	Włącz lub wyłącz Ogłuszający cios przy następnym ataku. Nie działa na ogłuszone już stworzenia, a udany cios wyłącza tę opcję.
+Feature/&SorcererMetamagicToggleDescription	Włącz lub wyłącz wybór opcji Metamagii przy następnym rzucaniu czaru.
+Feature/&FeatureSetMonkTimelessBodyLifeDrainedAdvantageDescription	Ułatwienie w rzutach obronnych przeciw wysysaniu życia.
+Feature/&ActionAffinityReactiveTitle	Reaktywność
+Feature/&ActionAffinityReactiveDescription	Może użyć jednej reakcji w każdej turze walki.
+Feature/&AncestryPathClawDraconicDescription	Smocze pochodzenie daje ci więź z określonym typem obrażeń.
+Feature/&PowerBardTraditionAncientTraditionTitle	Pradawna tradycja
+Feature/&PowerBardTraditionAncientTraditionDescription	Rzucaj na siebie do woli Magiczny pancerz: bez zbroi twoja KP wynosi 13 + modyfikator ze ZRĘ.
+Feature/&StunningStrikeBracersDescription	Gdy nosisz te karwasze, ST twojego Ogłuszającego ciosu rośnie o 1.
+Feature/&MonsterPower_GhastStench_ConditionImmunity_Title	Niewrażliwość na smród
+Feature/&MonsterPower_GhastStench_ConditionImmunity_Description	Niewrażliwość na smród ghasta przez 24 godziny.
+Feature/&PowerSpiritBearDescription	Premia druida: +1 PW na poziom\n  Ruch 5\n  Pazury: obrażenia ataku: 2K4 + 2 + modyfikator z MDR druida, cięte\n  Ugryzienie: obrażenia ataku: 1K10 + 2 + modyfikator z MDR druida, kłute\n  KP: 8 + modyfikator z MDR druida \n  PW: 12 + połowa PW druida
+Feature/&PowerSpiritWolfDescription	Premia druida: +1 KP\n  Ruch 8\n  Obrażenia ataku: 1K6 + 3 + modyfikator z MDR druida, kłute\n  KP: 11 + modyfikator z MDR druida\n  PW: 10 + połowa PW druida
+Feature/&PowerSpiritApeDescription	Premia druida: biegłość w rzutach obronnych na ZRĘ\n  Ruch 7\n  Pięść: obrażenia ataku: 1K8 + 2 + modyfikator z MDR druida, obuchowe\n  Głaz: obrażenia ataku: 1K6 + 2 + modyfikator z MDR druida, obuchowe\n  KP: 10 + modyfikator z MDR druida\n  PW: 11 + połowa PW druida
+Feature/&PowerSpiritViperDescription	Premia druida: +1 pole ruchu\n  Lot 12\n  Obrażenia ataku: 1K4 +3 + modyfikator z MDR druida, od trucizny\n  KP: 13 + modyfikator z MDR druida\n  PW: 8 + połowa PW druida
+Feature/&PowerSpiritSpiderDescription	Premia druida: Pajęcza wspinaczka\n  Ruch 6\n  Obrażenia ataku: 2K4 + 1 + modyfikator z MDR druida, od trucizny\n  KP: 12 + modyfikator z MDR druida\n  PW: 10 + połowa PW druida
+Feature/&PowerSpiritEagleDescription	Premia druida: inicjatywa +3\n  Lot 10\n  Dziób: obrażenia ataku: 1K6 + 2 + modyfikator z MDR druida, kłute\n  Szpony: obrażenia ataku: 1K6 +2 + modyfikator z MDR druida, cięte\n  KP: 12 + modyfikator z MDR druida\n  PW: 8 + połowa PW druida
+Feature/&FluteOfRespiteSootheTitle	Kojące nuty
+Feature/&FluteOfRespiteSootheActionDescription	Ulecz sojusznika o 3K4. Zyskuje on też 2K4 + twój modyfikator z Charyzmy tymczasowych punktów wytrzymałości.
+Feature/&DomainLawConditionAnathemaDescription	Stworzenie jest unieruchomione, dopóki na końcu swojej tury nie zda rzutu obronnego na MDR. Co turę otrzymuje też obrażenia od mocy równe modyfikatorowi cechy rzucającego. Od 14. poziomu rzucającego obrażenia rosną o dodatkowe +2K6.
+Feature/&AttackModifierScimitarOfSpeedTitle	Podwójne uderzenie
+Feature/&AttackModifierScimitarOfSpeedDescription	Raz na turę możesz akcją dodatkową wykonać kolejny atak tą bronią.
+Feature/&MagicAffinityConditionRagingDescription	Nie może rzucać czarów ani się na nich koncentrować.
+Feature/&ActionAffinityConjuredItemLinkTitle	Przywołany przedmiot
+Feature/&ActionAffinityConjuredItemLinkDescription	Używasz przywołanego przedmiotu.
+Feature/&MonsterPower_HezrouStench_Title	Smród
+Feature/&MonsterPower_HezrouStench_Description	Stworzenie, które zaczyna turę w promieniu 2 pól od hezrou, musi zdać rzut obronny na Kondycję o ST 14, inaczej jest zatrute do początku swojej następnej tury. Sukces daje niewrażliwość na smród hezrou na 24 godziny.
+Feature/&MonsterPower_HezrouStench_Condition_Title	Zatrucie smrodem
+Feature/&MonsterPower_HezrouStench_Condition_Description	Utrudnienie w rzutach na atak i testach cech.
+Feature/&MonsterPower_HezrouStench_ConditionImmunity_Title	Niewrażliwość na smród hezrou przez 24 godziny.
+Feature/&Power_Marilith_Teleport_Title	Teleportacja
+Feature/&PowerMelekTeleport_Title	Teleportacja
+Feature/&Power_Sessroth_Teleport_Title	Teleportacja
+Feature/&Power_Marilith_Teleport_Description	Marility potrafią do woli teleportować się na odległość do 12 pól.
+Feature/&Power_Marilith_Constricted_Title	Zduszenie
+Feature/&Power_Marilith_Constricted_Description	Unieruchomienie i obrażenia co turę.
+Feature/&Power_Marilith_Constrict_Title	Uścisk ogona
+Feature/&Power_Marilith_Constrict_Description	Marility potrafią dusić cel ogonem.
+Feature/&PowerDelayedBlastFireballDetonateTitle	Opóźniona kula ognia
+Feature/&PowerDelayedBlastFireballDetonateDescription	Kula ognia, która wybucha na twój rozkaz lub gdy stracisz koncentrację.
+Feature/&PowerHolyAuraRetaliationTitle	Odwet Świętej aury
+Feature/&PowerHolyAuraRetaliationDescription	Czarty i nieumarli, którzy trafią cię atakiem wręcz, muszą zdać rzut obronny na Kondycję, inaczej są oślepieni na 1 minutę.
+Feature/&Power_Incubus_Teleport_Description	Inkuby i sukuby potrafią w kilka sekund przemknąć przez sferę eteryczną, co wygląda jak swobodna teleportacja na odległość do 12 pól.
+Feature/&Ranger_Vanish_Title	Zniknięcie
+Feature/&Ranger_Vanish_Description	Od 14. poziomu możesz w swojej turze ukryć się akcją dodatkową.
+Feature/&PowerPeaksTerrorBreathCold_Description	Lodowaty podmuch Postrachu szczytów, który zadaje obrażenia od zimna.
+Feature/&DLC1_AdditionalDamage_Guardian_Description	Tę broń stworzono, aby raniła demony smoczą esencją.
+Feature/&MartialChampionSuperiorCriticalTitle	Doskonałe trafienie krytyczne
+Feature/&MartialChampionSuperiorCriticalDescription	Od 15. poziomu twoje ataki bronią trafiają krytycznie przy wyniku 18–20.
+Feature/&IndomitableResistanceAddTitle	Nieugiętość (zaawansowana)
+Feature/&IndomitableResistanceAddDescription	Możesz użyć Nieugiętości o jeden raz więcej między długimi odpoczynkami.
+Feature/&PowerMartialSpellbladeArcaneEscapeTitle	Magiczna ucieczka
+Feature/&PowerMartialSpellbladeArcaneEscapeDescription	Gdy rzucasz czar, zyskujesz korzyść Uniku do początku następnej tury.
+Feature/&PowerFunctionApplyGreaseTitle	Nałóż smar na broń
+Feature/&PowerFunctionApplyGreaseWeaponDescription	Nałóż ten smar na broń.
+Feature/&PowerFunctionApplyGreaseArmorDescription	Nałóż ten smar na skórę.
+Feature/&ActionAffinityRetaliationTitle	Odwet
+Feature/&ActionAffinityRetaliationDescription	Gdy przeciwnik zaatakuje cię z sąsiedniego pola, możesz natychmiast wykonać przeciw niemu atak wręcz.
+Feature/&PowerMagebaneSpellCrusherTitle	Kruszenie czarów
+Feature/&PowerMagebaneSpellCrusherDescription	W szale możesz akcją dodatkową rozproszyć magiczny efekt na stworzeniu lub przedmiocie, jak czarem Rozproszenie magii z Kondycją jako cechą czarowania. Liczba użyć na długi odpoczynek jest równa twojej premii z biegłości.
+Feature/&MarksmanExtraAttackTitle	Dodatkowy atak (2)
+Feature/&MarksmanExtraAttackDescription	Od 15. poziomu, gdy w swojej turze wykonujesz akcję Atak, możesz zaatakować trzy razy.
+Feature/&AttackAdvantageDescription	Masz ułatwienie w rzutach na atak.
+Feature/&ACIncreasedTitle	Zwiększona klasa pancerza
+Feature/&ACIncreasedDescription	Twoja klasa pancerza jest większa o 2.
+Feature/&MundaneVulnerabilitiesTitle	Podatności
+Feature/&MundaneVulnerabilitiesDescription	Masz podatność na obrażenia obuchowe, cięte i kłute.
+Feature/&DemonGreaseFumesTitle	Opary demonicznego smaru
+Feature/&DemonGreaseFumesDescription	Dopóki działają na ciebie te opary, nie możesz nałożyć więcej smaru.
+Feature/&SpellAtkIncreaseTitle	Silniejszy atak czarami
+Feature/&SpellAtkIncreaseDescription	Zyskujesz premię +2 do ataków czarami.
+Feature/&AttackDisadvantageDescription	Z powodu demonicznego smaru masz utrudnienie w rzutach na atak.
+Feature/&RangerShadowTamerAtHomeInTheDarkTitle	W mroku jak w domu
+Feature/&RangerShadowTamerAtHomeInTheDarkDescription	Na 15. poziomie w słabym świetle lub ciemności masz biegłość we wszystkich rzutach obronnych. Jeśli już którąś masz, zyskujesz w tych rzutach +1.
+Feature/&DisadvantageSavingThrowSpells_Description	Utrudnienie w rzutach obronnych przeciw czarom.
+Feature/&DisadvantageSavingThrowSpells_Title	Podatność na czary
+Feature/&SpellAttackIncreased_Title	Zwiększony atak czarami
+Feature/&SpellAttackIncreased_Description	Dodaj +2 do rzutów na atak czarami.
+Feature/&FeatureSetTieflingHellishResistanceTitle	Piekielna odporność
+Feature/&FeatureSetHellishResistanceDescription	Masz odporność na obrażenia od ognia.
+Feature/&MartialCommanderLeadByExampleTitle	Świecenie przykładem
+Feature/&MartialCommanderLeadByExampleDescription	Raz na turę po trafieniu wroga zostawiasz na nim znak do początku następnej tury. Każdy udany atak sojusznika (lub twój) na oznaczonego wroga zadaje dodatkowe 1K4 obrażeń (tego samego typu co pierwotne).
+Feature/&PaladinOathOfDevotionPurityOfSpiritTitle	Czystość ducha
+Feature/&PaladinOathOfDevotionPurityOfSpiritDescription	Od 15. poziomu stale działa na ciebie czar Ochrona przed złem i dobrem.
+Feature/&PowerSpiritTigerTitle	Duch tygrysa
+Feature/&PowerSpiritTigerDescription	Premia druida: 1 do rzutów na atak\n  Ruch 8\n  Ugryzienie: obrażenia ataku: 1K12 + 2 + modyfikator z MDR druida, kłute\n  Pazury: obrażenia ataku: 2K4 + 2 + modyfikator z MDR druida, cięte\n  KP: 9 + modyfikator z MDR druida\n  PW: 11 + połowa PW druida
+Feature/&GnomeRockTinkerTitle	Majsterkowanie
+Feature/&GnomeRockTinkerDescription	Masz biegłość w narzędziach rzemieślniczych (kowalskich). Dzięki nim wytwarzasz podstawowe przedmioty w jedną czwartą zwykłego czasu, a przy rzucie sprawdzającym postęp wytwarzania twoja premia z biegłości jest podwojona.
+Feature/&GnomeShadowStealthyTitle	Skrytość
+Feature/&GnomeShadowStealthyDescription	Masz biegłość w Skradaniu.
+Feature/&CombatAffinityMartialMountaineerPackStrikerTitle	Atak w grupie
+Feature/&CombatAffinityMartialMountaineerPackStrikerDescription	Od 15. poziomu, gdy używasz tarczy, masz ułatwienie w atakach wręcz na cel, jeśli w promieniu jednego pola od niego jest inny jego wróg, który nie jest obezwładniony.
+Feature/&PowerIceGolem_Breath_Title	Lodowaty oddech
+Feature/&PowerIceGolem_Breath_Description	Lodowy golem potrafi zionąć stożkiem zimna o niszczycielskiej mocy.
+Feature/&Power_Couatl_Constrict_Title	Uścisk
+Feature/&Power_Couatl_Constrict_Description	Couatle potrafią dusić cel ogonem.
+Feature/&PowerMelekTeleport_Description	Meleki potrafią do woli teleportować się na odległość do 12 pól.
+Feature/&GnomeCunningTitle	Gnomi spryt
+Feature/&GnomeCunningDescription	Masz ułatwienie we wszystkich rzutach obronnych na Inteligencję, Mądrość i Charyzmę przeciw magii.
+Feature/&CastSpellGnomeShadowTitle	Mistrz iluzji
+Feature/&CastSpellGnomeShadowDescription	Znasz sztuczkę Natrętna pszczoła. Jej cechą czarowania jest Inteligencja.
+Feature/&GnomeRockArtificersLoreTitle	Wiedza wynalazcy
+Feature/&GnomeRockArtificersLoreDescription	W testach Inteligencji (Historia) możesz dodać podwojoną premię z biegłości zamiast zwykłej.
+Feature/&RangerHunterEvasionDescription	Gdy działa na ciebie efekt, na przykład ognisty oddech czerwonego smoka lub czar Błyskawica, przy którym rzut obronny na Zręczność zmniejsza obrażenia o połowę, sukces oznacza brak obrażeń, a porażka tylko połowę.
+Feature/&RangerHunterStandAgainstTheTideTitle	Opór przed falą
+Feature/&RangerHunterStandAgainstTheTideDescription	Gdy wrogie stworzenie chybi cię atakiem wręcz, możesz użyć reakcji, aby zmusić je do powtórzenia ataku przeciw innemu stworzeniu (ale nie sobie).
+Feature/&SorakDreadLaughter_Title	Straszliwy śmiech
+Feature/&SorakDreadLaughter_Description	Nękacz wyzwala falę psychicznego bólu, która rani wszystkich otaczających go wrogów.
+Feature/&PowerTraditionShockArcanistGreaterArcaneShockTitle	Większy magiczny wstrząs
+Feature/&PowerTraditionShockArcanistGreaterArcaneShockDescription	Od 14. poziomu możesz akcją dodatkową wywołać Większy magiczny wstrząs. Najpierw wykonujesz rzut obronny na KON o ST 16 i otrzymujesz 7K6 obrażeń psychicznych, a po sukcesie połowę. Do końca tury wszystkie kości obrażeń twoich czarów mają maksymalny wynik.\n  Jedno użycie na długi odpoczynek.
+Feature/&FeatureSetTraditionLoreMasterArcaneProfessorTitle	Profesor magii
+Feature/&FeatureSetTraditionLoreMasterArcaneProfessorDescription	Na 14. poziomie zyskujesz po jednej dodatkowej komórce czaru 1., 2., 3. i 4. poziomu. Uczysz się też 4 sztuczek dowolnych klas, które liczą się dla ciebie jako czary czarodzieja.
+Feature/&TraditionCourtMageExpandedSpellShieldTitle	Rozszerzona tarcza czarów
+Feature/&TraditionCourtMageExpandedSpellShieldDescription	Na 14. poziomie możesz otoczyć tarczą czarów dodatkowego sojusznika. Tarcza działa teraz na ciebie i widocznych sojuszników w promieniu 12 pól.
+Feature/&PowerTraditionGreenmageWeakeningEntanglingShotTitle	Osłabiający oplątujący strzał
+Feature/&PowerTraditionGreenmageWeakeningEntanglingShotDescription	Na 14. poziomie cel trafiony Oplątującym strzałem ma utrudnienie we wszystkich rzutach obronnych do końca twojej następnej tury.
+Feature/&PowerSorcererHauntedSoulSoulDrainTitle	Wyssanie duszy
+Feature/&PowerSorcererHauntedSoulSoulDrainDescription	Na 14. poziomie raz na turę, gdy zabijesz co najmniej jedno stworzenie czarem 1. lub wyższego poziomu, odzyskujesz 1 punkt zaklinania. Nie działa na stworzenia o SW 1/2 lub niższej.
+Feature/&PowerSorcererChildRiftRiftwalkTitle	Krok przez Szczelinę
+Feature/&PowerSorcererChildRiftRiftwalkDescription	Na 14. poziomie możesz akcją dodatkową teleportować się na widoczne wolne pole w promieniu 6 pól. Wrogowie w promieniu 1 pola od miejsca lądowania otrzymują obrażenia od mocy równe twojemu modyfikatorowi z CHA (minimum 1). Liczba użyć na długi odpoczynek jest równa twojej premii z biegłości.
+Feature/&MagicAffinitySorcererManaPainterManaBalanceTitle	Równowaga many
+Feature/&MagicAffinitySorcererManaPainterManaBalanceDescription	Na 14. poziomie za każdy wydany punkt zaklinania odzyskujesz 5 PW.
+Feature/&FeatureSetSorcererDraconicDragonWingsTitle	Smocze skrzydła
+Feature/&FeatureSetSorcererDraconicDragonWingsDescription	Na 14. poziomie możesz rozwinąć na plecach parę smoczych skrzydeł i zyskać szybkość lotu równą obecnej szybkości. Tworzysz je w swojej turze akcją dodatkową i znikają dopiero, gdy je odwołasz akcją dodatkową.
+Feature/&SavingThrowAffinityPatronHiveAntimagicChitinTitle	Antymagiczna chityna
+Feature/&SavingThrowAffinityPatronHiveAntimagicChitinDescription	Od 14. poziomu masz ułatwienie w rzutach obronnych przeciw czarom i magii.
+Feature/&FeatureSetMonkTongueSunMoonTitle	Język słońca i księżyca
+Feature/&FeatureSetMonkTongueSunMoonDescription	Od 13. poziomu umiesz dotknąć ki innych umysłów i rozumiesz wszystkie języki mówione. Ponadto każde stworzenie, które zna jakiś język, rozumie to, co mówisz.
+Feature/&FeatureSetMonkDiamondSoulTitle	Diamentowa dusza
+Feature/&FeatureSetMonkDiamondSoulDescription	Od 14. poziomu panowanie nad ki daje ci biegłość we wszystkich rzutach obronnych. Ponadto po nieudanym rzucie obronnym możesz wydać 1 punkt ki, aby rzucić ponownie i przyjąć drugi wynik.
+Feature/&PowerOathOfJugementRetributionTitle	Kara
+Feature/&PowerOathOfJugementRetributionDescription	Od 15. poziomu, gdy zrani cię wróg w promieniu 6 pól, możesz użyć reakcji, aby go ukarać. Wykonuje on rzut obronny na Mądrość przeciw twojej cesze czarowania i otrzymuje 2K8 + modyfikator z CHA obrażeń psychicznych, a po sukcesie połowę.
+Feature/&PowerBardHopeStartSongOfHopeTitle	Rozpocznij Pieśń nadziei
+Feature/&PowerBardHopeStartSongOfHopeDescription	Od następnej tury możesz akcją śpiewać pieśń nadziei, która pomaga sojusznikom w promieniu 6 pól. Daje im odporność na wszystkie obrażenia i ułatwienie we wszystkich rzutach obronnych do początku twojej następnej tury. Gdy otrzymasz obrażenia, musisz zdać rzut obronny na KON (ST równe połowie obrażeń, minimum 10), inaczej Pieśń nadziei się skończy.
+Feature/&PowerBardHopeSingSongOfHopeTitle	Pieśń nadziei
+Feature/&PowerBardHopeSingSongOfHopeDescription	Zaśpiewaj pieśń nadziei sojusznikom w promieniu 6 pól. Daje im odporność na wszystkie obrażenia i ułatwienie we wszystkich rzutach obronnych do początku twojej następnej tury.
+Feature/&PowerBardManacalonsPerfectionTitle	Doskonałość Manacalonu
+Feature/&PowerBardManacalonsPerfectionDescription	Raz na krótki odpoczynek akcją dodatkową daj sobie i sojusznikowi korzyść kości Inspiracji Barda bez zużywania jej. Zawsze wypada na niej maksymalna wartość.
+Feature/&PowerPatronFiendHurlThroughHellTitle	Ciśnięcie przez piekło
+Feature/&PowerPatronFiendHurlThroughHellDescription	Gdy trafiasz stworzenie atakiem, możesz wygnać je do niższych sfer do końca twojej następnej tury. Po powrocie z tego koszmaru otrzymuje ono 10K10 obrażeń psychicznych.\n  Jedno użycie na długi odpoczynek.
+Feature/&FeatureSetPatronTreeOneWithTheTreeTitle	Jedność z Drzewem
+Feature/&FeatureSetPatronTreeOneWithTheTreeDescription	Zyskujesz premię +2 do KP i zawsze masz połowiczną osłonę przed atakami dystansowymi. Twoja Kłująca gałąź przy każdym zadziałaniu zadaje dodatkowe 1K6 obrażeń od trucizny.
+Feature/&PowerDruidCircleBalanceBalanceOfPowerTitle	Równowaga sił
+Feature/&CombatAffinityBalanceOfPowerTitle	Równowaga sił
+Feature/&PowerDruidCircleBalanceBalanceOfPowerDescription	Na 14. poziomie możesz akcją dodatkową dać wszystkim sojusznikom w promieniu 12 pól ułatwienie w atakach do początku twojej następnej tury. W tym czasie wszyscy wrogowie też mają ułatwienie w atakach na ciebie i sojuszników objętych Równowagą sił.\n  Liczba użyć na długi odpoczynek jest równa twojej premii z biegłości.
+Feature/&CombatAffinityBalanceOfPowerDescription	Ułatwienie w rzutach na atak, ale wrogowie też mają ułatwienie w atakach na to stworzenie.
+Feature/&BarbarianStoneLastStandTitle	Ostatni bastion
+Feature/&BarbarianStoneLastStandDescription	Zyskujesz premię do obrażeń bronią białą równą premii z biegłości.
+Feature/&FeatureSetSpiritRageTitle	Szał ducha
+Feature/&FeatureSetSpiritRageDescription	Na 14. poziomie możesz akcją dodatkową użyć Szału ducha na swoim bratnim duchu. Na 1 minutę staje się on silniejszy i zyskuje:\n  - premię do KP i obrażeń równą twojej premii z biegłości;\n  - 2. atak.\n  Liczba użyć na długi odpoczynek jest równa twojej premii z biegłości.
+Feature/&FeatureSetWindUnfetteredTitle	Bez okowów
+Feature/&FeatureSetWindUnfetteredDescription	Od 14. poziomu stale działa na ciebie Swoboda ruchu, a do tego zyskujesz +1 pole ruchu i premię +3 do inicjatywy.
+Feature/&BarbarianClawFrightfulStrikeTitle	Przerażający cios
+Feature/&BarbarianClawFrightfulStrikeDescription	W szale pierwsze stworzenie trafione w danej turze twoim atakiem wręcz musi zdać rzut obronny na Mądrość (ST 8 + premia z biegłości + modyfikator z SIŁ), inaczej jest przerażone do końca swojej tury.
+Feature/&PowerDruidCircleLandNaturesSanctuaryTitle	Azyl natury
+Feature/&PowerDruidCircleLandNaturesSanctuaryDescription	Od 14. poziomu wróg zraniony twoim czarem 1. lub wyższego poziomu musi zdać rzut obronny na SIŁ, inaczej jest unieruchomiony do początku twojej następnej tury. Po jednym zadziałaniu staje się niewrażliwy na ten efekt.
+Feature/&ConditionDruidCircleLandNaturesSanctuaryImmunityTitle	Niewrażliwość na Azyl natury
+Feature/&ConditionDruidCircleLandNaturesSanctuaryImmunityDescription	To stworzenie jest niewrażliwe na Azyl natury.
+Feature/&PowerFunctionApplyGreaseSelfTitle	Nałóż smar na skórę
+Feature/&FeatureSetOathOfMotherlandHeartOfLavaTitle	Serce z lawy
+Feature/&FeatureSetOathOfMotherlandHeartOfLavaDescription	Od 15. poziomu masz niewrażliwość na ogień, a w niebezpieczeństwie twoją skórę pokrywają kamienne łuski, które zmniejszają o 5 otrzymywane obrażenia cięte, obuchowe i kłute.
+Feature/&RogueSlipperyMindTitle	Śliski umysł
+Feature/&RogueSlipperyMindDescription	Masz większą siłę umysłu. Zyskujesz biegłość w rzutach obronnych na Mądrość.
+Feature/&RogueBlindsenseTitle	Ślepy zmysł
+Feature/&RogueBlindsenseDescription	Znasz położenie każdego ukrytego lub niewidzialnego stworzenia w promieniu 2 pól.
+Feature/&PowerOathOfTirmarSoraksBaneTitle	Zguba Soraków
+Feature/&PowerOathOfTirmarSoraksBaneDescription	Od 15. poziomu, gdy atakujesz wręcz przeciwnika z naturalnym widzeniem w ciemności lub zmiennokształtnością, możesz akcją dodatkową wykonać kolejny atak wręcz i dodać do obrażeń premię z Charyzmy.
+Feature/&PowerPaladinCleansingTouchTitle	Oczyszczający dotyk
+Feature/&PowerPaladinCleansingTouchDescription	Od 14. poziomu możesz użyć akcji, aby zakończyć jeden czar działający na ciebie lub na chętne stworzenie, którego dotkniesz. Liczba użyć jest równa twojemu modyfikatorowi z Charyzmy (minimum jedno). Zużyte użycia odnawiają się po długim odpoczynku.
+Feature/&PowerRoguishHoodlumDirtyFightingTitle	Brudne sztuczki
+Feature/&PowerRoguishHoodlumDirtyFightingDescription	Możesz akcją dodatkową zaskoczyć cel w promieniu 1 pola. Musi on zdać rzut obronny na KON (ST 8 + premia z biegłości + modyfikator z SIŁ), inaczej jest oślepiony i obezwładniony do końca twojej następnej tury. Na ten sam cel Brudne sztuczki działają tylko raz.
+Feature/&RoguishDarkweaverShadowyTitle	Mroczność
+Feature/&RoguishDarkweaverShadowyDescription	W słabym świetle lub ciemności, poza polem widzenia wroga, możesz akcją dodatkową ukryć się i zyskać niewidzialność do końca tury.
+Feature/&RoguishShadowcasterShadowCastingTitle	Czary z cienia
+Feature/&RoguishShadowcasterShadowCastingDescription	Możesz użyć Ataku z zaskoczenia, gdy ranisz wrogów czarami wymagającymi rzutu na atak, tak jak bronią finezyjną lub dystansową. Pozostałe zasady Ataku z zaskoczenia nadal obowiązują.
+Feature/&CastSpellTieflingTitle	Piekielne dziedzictwo
+Feature/&CastSpellTieflingDescription	Znasz sztuczkę Stworzenie płomienia. Od 3. poziomu możesz dzięki tej cesze raz rzucić Piekielną naganę jako czar 2. poziomu. Od 5. poziomu możesz tak samo raz rzucić Ciemność. Każde z tych użyć odnawia się po długim odpoczynku. Cechą czarowania dla tych czarów jest Charyzma.
+Feature/&SorakWordOfDarkness_Title	Słowo ciemności
+Feature/&SorakWordOfDarkness_Description	Sorakowie wzywają moc Sorr-Tarra, aby szerzyć wokół siebie ciemność.
+Feature/&GlabrezuGeneralShadowEscape_Description	Biała Śmierć potrafi do woli teleportować się dzięki sorackiej mocy „Ucieczka w cień”.
+Feature/&PowerStormGiantLightingBolt_Title	Błyskawica
+Feature/&PowerStormGiantLightingBolt_Description	Olbrzymy burzowe potrafią ciskać błyskawicami, które wybuchają przy uderzeniu we wroga.
+Feature/&PowerMarilithParryTitle	Parowanie
+Feature/&PowerKnightParryTitle	Parowanie
+Feature/&PowerMarilithParryDescription	Stworzenie dodaje 5 do KP przeciw jednemu atakowi wręcz, który miałby je trafić.
+Feature/&SessrothBreath_Fire_Title	Demoniczny oddech
+Feature/&SessrothBreath_Fire_Description	Sessroth potrafi zionąć długim stożkiem ognia, aby zamienić wrogów w popiół.
+Feature/&PowerKnightParryDescription	Stworzenie dodaje 2 do KP przeciw jednemu atakowi wręcz, który miałby je trafić.
+Feature/&AttributeModifierGarmentsOfTheWiseCHA	Daje +2 do charyzmy
+Feature/&AttributeModifierGarmentsOfTheWiseWIS	Daje +2 do mądrości
+Feature/&SavingThrowAffinityGarmentsOfTheWise	Ułatwienie w rzutach obronnych na CHA i MDR.
+Feature/&WisdomSavingThrow+2	Daje +2 do rzutów obronnych na mądrość
+Feature/&AttributeModifierStaffOfMetisDescription	Daje +2 do inteligencji (maksymalnie do 20)
+Feature/&ExtraBonusAttackDescription	Możesz akcją dodatkową wykonać dodatkowy atak bronią.
+Feature/&ConditionBerserkerGroundedTitle	Mocno na nogach
+Feature/&ConditionBerserkerGroundedDescription	Zyskujesz +5 do testów przeciw pchnięciu.
+Feature/&CastSpellGnomeShadowFixedTagTitle	Gnom
+Feature/&CastSpellTieflingFixedTagTitle	Diablę
+Feature/&FeatureSetRangerHunterSuperiorHuntersDefenseChoiceTitle	Doskonała obrona myśliwego
+Feature/&FeatureSetRangerHunterSuperiorHuntersDefenseChoiceDescription	Wybierz jedną z opcji: Opór przed falą, Nieuchwytny cel lub Nadnaturalny unik.
+Feature/&PowerRangerSwiftBladeUncatchableTitle	Nie do złapania
+Feature/&PowerRangerSwiftBladeUncatchableDescription	Na 15. poziomie niezwykle trudno cię przyszpilić. Gdy otrzymasz obrażenia, możesz użyć reakcji, aby zyskać niewidzialność, dopóki nie zaatakujesz, nie rzucisz czaru lub nie skończy się twoja następna tura. Liczba użyć jest równa premii z biegłości i odnawia się po długim odpoczynku.
+Feature/&MagicAffinityUseMagicalItemTitle	Użycie magicznych przedmiotów
+Feature/&MagicAffinityUseMagicalItemDescription	Na 13. poziomie znasz magię na tyle, by używać przedmiotów, które nie są dla ciebie przeznaczone. Ignorujesz wszystkie wymagania klasy, pochodzenia i poziomu przy używaniu magicznych przedmiotów.
+Feature/&Power_Sessroth_Teleport_Description	Sessroth potrafi teleportować się na odległość do 18 pól.
+Feature/&PowerGlabrezuGeneralBreath_Description	Król Trucizny potrafi zionąć niszczycielskim stożkiem trucizny.
+Feature/&HeartOfWinterDescription	Zadaje pobliskim wrogom obrażenia od zimna.
+Feature/&GlabrezuBreathCold_Description	Wydycha w dużym stożku niezwykle zimną mgłę, która zadaje obrażenia od zimna i może zamrozić cele.
+Feature/&AbilityScoreIncreaseGuardian	+1 do wszystkich cech
+Feature/&SavingThrowAffinityShapechangerMoonbeamTitle	Wrażliwość na Promień księżyca
+Feature/&SavingThrowAffinityShapechangerMoonbeamDescription	Stworzenie ma utrudnienie w rzutach obronnych przeciw czarowi Promień księżyca.
+Feature/&PowerDragonBreath_Frost_Title	Lodowy oddech
+Feature/&PowerDragonBreath_Frost_Description	Ten smok potrafi zionąć niszczycielskim stożkiem mrozu.
+Feature/&KeenHearingSmell_Title	Czuły słuch i węch
+Feature/&KeenHearingSmell_Description	To stworzenie ma ułatwienie w testach percepcji opartych na słuchu i węchu.
+Feature/&KeenSight_Title	Bystry wzrok
+Feature/&KeenSight_Description	To stworzenie ma ułatwienie w testach percepcji opartych na wzroku.
+Feature/&KeenSmell_Title	Czuły węch
+Feature/&KeenSmell_Description	To stworzenie ma ułatwienie w testach percepcji opartych na węchu.

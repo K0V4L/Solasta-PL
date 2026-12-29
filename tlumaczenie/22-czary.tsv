@@ -1,0 +1,961 @@
+Monster/&Acolyte_Description	Wędrowny kapłan szukający chwały i bitwy.
+Monster/&Acolyte_Title	Akolita
+Monster/&Archmage_Description	Zły mag, który znalazł odludne miejsce, by bez przeszkód przeprowadzać okropne eksperymenty.
+Monster/&Archmage_Title	Arcymag
+Monster/&Badlands Hunter_Description	Wędrowny łowca szukający chwały i bitwy.
+Monster/&Badlands Hunter_Title	Łowca z Jałowych Ziem
+Monster/&BanditCaptain_Description	Doświadczony bandyta, znacznie zdolniejszy od swoich ludzi.
+Monster/&BanditCaptain_Title	Herszt bandytów
+Monster/&Berserker_Description	Berserkerzy z barbarzyńskich krain łączą się w drużyny wojenne, by szukać bitwy.
+Monster/&Berserker_Title	Berserker
+Monster/&BroodOfBloodDescription	Krwiożercze stworzenie zrodzone przez Plugawiciela.
+Monster/&BroodOfDreadDescription	Krwiożercze stworzenie zrodzone przez Plugawiciela.
+Monster/&BroodOfFleshDescription	Krwiożercze stworzenie zrodzone przez Plugawiciela.
+Monster/&BroodOfBloodTitle	Pomiot Krwi
+Monster/&BroodOfDreadTitle	Pomiot Grozy
+Monster/&BroodOfFleshTitle	Pomiot Ciała
+Monster/&CultFanatic_Description	Fanatycy należą do przywódców kultu. Dogmatem i charyzmą wpływają na ludzi o słabej woli i na nich żerują.
+Monster/&CultFanatic_Title	Fanatyk kultu
+Monster/&Darkweaver_Description	Wędrowny łotr szukający chwały i bitwy.
+Monster/&Darkweaver_Title	Tkacz mroku
+Monster/&DireWolf_Description	Wyjątkowo duży wilk.
+Monster/&DireWolf_Title	Straszliwy wilk
+Monster/&EagleMatriarchDescription	Bardzo duży orzeł spotykany w Marchiach.
+Monster/&EagleMatriarchTitle	Orla matka
+Monster/&FireSpider_Description	Olbrzymi pająk, którego dziwna magia Jałowych Ziem połączyła z małym żywiołakiem ognia.
+Monster/&FireSpider_Title	Ognisty pająk
+Monster/&FlyingSnakeDescription	Skrzydlaty wąż spotykany na Jałowych Ziemiach.
+Monster/&FlyingSnakeTitle	Siarkowa żmija
+Monster/&GargoyleDescription	[TYMCZASOWE] Do ustalenia
+Monster/&PoisonousSnakeDescription	[TYMCZASOWE] Do ustalenia
+Monster/&GargoyleTitle	Gargulec
+Monster/&Generic_ShockArcanist_Description	Potężny czarodziej bitewny szukający wyzwania.
+Monster/&Generic_ShockArcanist_Title	Mag szturmowy
+Monster/&Generic_Warlord_Description	Bardzo doświadczony i potężny wojownik, który zebrał zwolenników i zdobył ziemie.
+Monster/&Generic_Warlord_Title	Watażka
+Monster/&GhastDescription	Potężniejsza odmiana ghula, znana ze straszliwego smrodu.
+Monster/&GhastTitle	Ghast z Jałowych Ziem
+Monster/&Ghost_Description	Potężny, eteryczny nieumarły.
+Monster/&Ghost_Title	Widmowy mściciel
+Monster/&GhostWolf_Description	Martwy wilk ożywiony mocą nekromancji.
+Monster/&GhostWolf_Title	Wilk widmo
+Monster/&GhoulDescription	Żarłoczny nieumarły, który stale szuka mięsa do zjedzenia.
+Monster/&ZombieDescription	Żarłoczny nieumarły, który stale szuka mięsa do zjedzenia.
+Monster/&GhoulTitle	Ghul
+Monster/&GiantEagle_Description	Olbrzymi orzeł wypaczony przez magiczne wiry Jałowych Ziem.
+Monster/&GiantEagle_Title	Orzeł z Jałowych Ziem
+Monster/&GiantSpiderDescription	Bardzo duże pająki, które żyją w głębinach Jałowych Ziem i są wrażliwe na światło.
+Monster/&GiantSpiderTitle	Pająk głębinowy
+Monster/&GoblinDescription	Zielonkawe, złe, małe stworzenie.
+Monster/&GoblinShaman_Description	Goblin o mocach zbliżonych do kapłańskich.
+Monster/&GoblinShamanTitle	Goblin szaman
+Monster/&GoblinSkirmisherDescription	Goblin łucznik.
+Monster/&GoblinSkirmisherTitle	Goblin harcownik
+Monster/&GoblinTitle	Goblin
+Monster/&Guard_Description	Żołnierz niskiej rangi, pełni zwykłe zadania strażnicze.
+Monster/&Guard_Title	Strażnik
+Monster/&Highpriest_Description	Potężny kapłan, który przemierza kraj i szerzy wiarę łagodnym słowem i twardym czynem.
+Monster/&Highpriest_Title	Arcykapłan
+Monster/&MinotaurDescription	To monstrum jest dziełem czarodziejów Manacalonu, którzy próbowali stworzyć kolejną rasę niewolników.
+Monster/&MinotaurTitle	Minotaur
+Monster/&MummyDescription	Potężny nieumarły, zakonserwowany na życie po śmierci.
+Monster/&MummyTitle	Mumia
+Monster/&Mummy_Title	Mumia
+Monster/&Necromancer_Description	Zły czarodziej specjalizujący się w nekromancji.
+Monster/&Necromancer_Title	Nekromanta
+Monster/&OgreDescription	Ogry są wielkie i potężne, ale głupie. Żyją zabijaniem, padliną i prostymi przyjemnościami.
+Monster/&OgreTitle	Ogr
+Monster/&OgreZombie_Description	Ogr ożywiony mocą nekromancji.
+Monster/&OgreZombie_Title	Ogr zombi
+Monster/&OrcArcherDescription	Orkowie mają w swoich oddziałach łuczników. Choć są skuteczni, uchodzą za tchórzy i zwykle stoją w drugim szeregu.
+Monster/&OrcArcherTitle	Orkowy łucznik
+Monster/&OrcBerserkerDescription	Berserkerzy to oszalali wojownicy, którzy w bitewnym transie ignorują wszelkie niebezpieczeństwo. Szybcy i brutalni, nie czują bólu ani strachu.
+Monster/&OrcBerserkerTitle	Orkowy berserker
+Monster/&OrcChieftainDescription	Wodzowie to silniejsi orkowie, którzy przetrwali bitwy i wyzwania innych orków, by zdobyć władzę.
+Monster/&OrcChieftainTitle	Orkowy wódz
+Monster/&OrcDescription	Orkowie to brutalni, plemienni wojownicy, znani z barbarzyńskich obyczajów. Żyją z najazdów i grabieży.
+Monster/&OrcShaman_Description	Ktoś, kto u orków najbardziej przypomina kapłana. Ma pewne mistyczne moce.
+Monster/&OrcShaman_Title	Orkowy szaman
+Monster/&OrcTitle	Ork
+Monster/&PhaseSpider_Description	Potworny pająk, który swobodnie przechodzi do sfery eterycznej i z powrotem.
+Monster/&PhaseSpider_Title	Pająk fazowy
+Monster/&PoisonousSnakeTitle	Jadowity wąż
+Monster/&Priest_Description	Zły kapłan przewodzi sekcie, która w cieniu szanowanego społeczeństwa odprawia zdeprawowane obrzędy.
+Monster/&Priest_Title	Zły kapłan
+Monster/&Scout_Description	Zwiadowcy to zdolni łowcy i tropiciele, którzy oferują swoje usługi za opłatą.
+Monster/&Scout_Title	Zwiadowca
+Monster/&SkeletonArcherDescription	Szkielety ożywia mroczna magia. Kiedyś były żywymi istotami, a dziś to puste skorupy nienawiści, powstałe z grobów i pól bitew, łaknące życia… by zabijać.
+Monster/&SkeletonDescription	Szkielety ożywia mroczna magia. Kiedyś były żywymi istotami, a dziś to puste skorupy nienawiści, powstałe z grobów i pól bitew, łaknące życia… by zabijać.
+Monster/&SkeletonArcherTitle	Szkielet łucznik
+Monster/&SkeletonEnforcer_Description	Potężny nieumarły uzbrojony w topór i tarczę.
+Monster/&SkeletonEnforcer_Title	Szkieletowy egzekutor
+Monster/&SkeletonKnight_Description	Potężny nieumarły, powstały z ożywionego rycerza.
+Monster/&SkeletonKnight_Title	Szkieletowy rycerz
+Monster/&SkeletonSorcerer_Description	Potężny nieumarły o mocach nekromanty.
+Monster/&SkeletonSorcerer_Title	Szkieletowy zaklinacz
+Monster/&SkeletonTitle	Szkielet
+Monster/&SorakAbominationDescription	Bardzo duży rodzaj Sorr-Akkatha, znacznie silniejszy i groźniejszy od mniejszych pobratymców, ale najwyraźniej mniej inteligentny.
+Monster/&SorakAbominationTitle	Abominacja Sorr-Akkathów
+Monster/&SorakAcolyteOfSorr-TarrDescription	Ci czarujący wyglądają na kapłanów Sorr-Tarra.
+Monster/&SorakAcolyteOfSorr-TarrTitle	Akolita Sorr-Tarra
+Monster/&SorakAntipaladinDescription	Potężny wojownik w zbroi, o doskonałych odpornościach i magicznych zdolnościach.
+Monster/&SorakAntipaladinTitle	Shikkath Sorr-Akkathów
+Monster/&SorakAssassinDescription	Groźny zabójca, który czai się w cieniu.
+Monster/&SorakAssassinTitle	Zabójca Sorr-Akkathów
+Monster/&SorakGruntDescription	Zwykły wojownik Sorr-Akkathów, agresywny i bezwzględny.
+Monster/&SorakGruntTitle	Wojownik Sorr-Akkathów
+Monster/&SorakSaboteurDescription	Wojownik wsparcia, szybki, przebiegły i okrutny.
+Monster/&SorakSaboteurTitle	Sabotażysta Sorr-Akkathów
+Monster/&SorakSkirmisherDescription	Wojownik dystansowy Sorr-Akkathów.
+Monster/&SorakSkirmisherTitle	Harcownik Sorr-Akkathów
+Monster/&SpectralSpiderDescription	Martwe pająki z Jałowych Ziem, które jakimś sposobem stały się nieumarłymi.
+Monster/&SpectralSpiderTitle	Widmowy pająk
+Monster/&SpiderDescription	Większy od zwykłego pająka domowego i całkiem groźny.
+Monster/&SpiderTitle	Pająk z Jałowych Ziem
+Monster/&Spy_Description	Łotr spoza prawa, wyszkolony, by szpiegować i zabijać dla bogatych panów.
+Monster/&Spy_Title	Szpieg
+Monster/&Thug_Description	Oprychy to bezwzględni wykonawcy, biegli w zastraszaniu i przemocy. Pracują za pieniądze i mają niewiele skrupułów.
+Monster/&Thug_Title	Oprych
+Monster/&TigerDrake_Description	Duży latający wąż ze straszliwą trucizną w kłach.
+Monster/&TigerDrake_Title	Tygrysi drak
+Monster/&TutoAlphaWolfDescription	Dorosły wilk, który wygląda na wyjątkowo agresywnego.
+Monster/&TutoAlphaWolfTitle	Szarogrzbiety wilk
+Monster/&TutoWolfDescription	Zbłąkany wilk, chudy i słaby, ale wygłodniały.
+Monster/&TutoWolfTitle	Wygłodniały wilk
+Monster/&VeteranDescription	Weterani to zawodowi wojownicy, którzy walczą za pieniądze lub w obronie tego, co cenią albo w co wierzą. Są wśród nich byli żołnierze i najemnicy, którzy zawsze służyli tylko własnym interesom.
+Monster/&VeteranTitle	Weteran
+Monster/&WightDescription	Upiór
+Monster/&WightTitle	Upiór
+Monster/&WinterWolf_Description	Duży arktyczny wilk, który zionie zimnem.
+Monster/&WinterWolf_Title	Zimowy wilk
+Monster/&WolfDescription	Typowe dzikie zwierzę z łąk i lasów Solasty.
+Monster/&WolfTitle	Wilk
+Monster/&WorkerDescription	Człowiek pracujący na Jałowych Ziemiach, nie wiadomo dla kogo.
+Monster/&WorkerTitle	Nieznany człowiek
+Monster/&ZombieTitle	Zombi
+Spell/&AcidArrowDescription	Wystrzel kwasową strzałę, która zadaje obrażenia, nawet jeśli chybi.
+Spell/&AcidArrowTitle	Kwasowa strzała
+Spell/&AcidSplashDescription	Wystrzel kwasowy pocisk.
+Spell/&AcidSplashTitle	Rozprysk kwasu
+Spell/&AidDescription	Tymczasowo zwiększa punkty wytrzymałości maksymalnie trzech sojuszników.
+Spell/&AidTitle	Wsparcie
+Spell/&AnimateDeadDescription	Stwórz nieumarłego sługę.
+Spell/&AnimateDeadTitle	Ożywienie zmarłego
+Spell/&BaneDescription	Na pewien czas osłabia ataki i rzuty obronne wrogów.
+Spell/&BaneTitle	Zguba
+Spell/&BarkskinDescription	Daje tobie lub dotkniętemu sojusznikowi KP co najmniej 16.
+Spell/&BarkskinTitle	Korowa skóra
+Spell/&BeaconOfHopeDescription	Budzi nadzieję i siły życiowe.
+Spell/&BeaconOfHopeTitle	Promień nadziei
+Spell/&BestowCurseAbilityCharismaTitle	Nałożenie klątwy (Charyzma)
+Spell/&BestowCurseAbilityConstitutionTitle	Nałożenie klątwy (Kondycja)
+Spell/&BestowCurseAbilityDexterityTitle	Nałożenie klątwy (Zręczność)
+Spell/&BestowCurseAbilityIntelligenceTitle	Nałożenie klątwy (Inteligencja)
+Spell/&BestowCurseAbilityStrengthTitle	Nałożenie klątwy (Siła)
+Spell/&BestowCurseAbilityWisdomTitle	Nałożenie klątwy (Mądrość)
+Spell/&BestowCurseDescription	Przeklina dotknięte stworzenie.
+Spell/&BestowCurseOnActionTurnTitle	Nałożenie klątwy (akcja)
+Spell/&BestowCurseOnAttackRollTitle	Nałożenie klątwy (atak)
+Spell/&BestowCurseOnDamageAddNecroticTitle	Nałożenie klątwy (obrażenia)
+Spell/&BestowCurseTitle	Nałożenie klątwy
+Spell/&BlessDescription	Na pewien czas wzmacnia rzuty obronne i ataki sojuszników.
+Spell/&BlessTitle	Błogosławieństwo
+Spell/&BlindnessDescription	Oślepia wroga na jedną minutę.
+Spell/&BlindnessTitle	Ślepota
+Spell/&BlurDescription	Rozmywa twoją postać na maksymalnie minutę, przez co trudniej cię trafić.
+Spell/&BlurTitle	Rozmycie
+Spell/&BrandingSmiteDescription	Twoje następne trafienie zadaje dodatkowe obrażenia świetliste, a cel zaczyna świecić.
+Spell/&BrandingSmiteTitle	Piętnujące ugodzenie
+Spell/&BurningHandsDescription	Zieje przed tobą stożkiem ognia.
+Spell/&BurningHandsTitle	Płonące dłonie
+Spell/&CharmPersonDescription	Zmienia wroga w sojusznika.
+Spell/&CharmPersonTitle	Zauroczenie osoby
+Spell/&ChillTouchDescription	Zadaje obrażenia jednemu wrogowi i na pewien czas uniemożliwia mu leczenie.
+Spell/&ChillTouchTitle	Mroźny dotyk
+Spell/&ColorSprayTitle	Kolorowy rozbłysk
+Spell/&ConjureGoblinoidsDescription	Przywołuje 2 gobliny, które słuchają twoich rozkazów, dopóki nie stracisz koncentracji.
+Spell/&ConjureGoblinoidsTitle	Przywołanie goblinoidów
+Spell/&CounterspellDescription	Przerywa rzucanie czaru przez wroga.
+Spell/&CounterspellTitle	Kontrczar
+Spell/&CreateFoodDescription	Tworzy 15 jednostek żywności.
+Spell/&CreateFoodTitle	Tworzenie żywności
+Spell/&CureWoundsDescription	Leczy sojusznika dotykiem.
+Spell/&CureWoundsTitle	Leczenie ran
+Spell/&DancingLightsDescription	Tworzy tańczące światła, które poruszają się na twój rozkaz.
+Spell/&DancingLightsTitle	Tańczące światła
+Spell/&DarknessDescription	Tworzy obszar magicznej ciemności.
+Spell/&DarknessTitle	Ciemność
+Spell/&DarkvisionDescription	Daje celowi widzenie w ciemności.
+Spell/&DarkvisionTitle	Widzenie w ciemności
+Spell/&DaylightDescription	Przywołuje kulę jasnego światła.
+Spell/&DaylightTitle	Światło dnia
+Spell/&DazzleDescription	Obniża KP celu i uniemożliwia mu reakcje do początku jego następnej tury.
+Spell/&DazzleTitle	Olśnienie
+Spell/&DetectEvilAndGoodDescription	Wykrywa pobliskie stworzenia o złej lub dobrej naturze.
+Spell/&DetectEvilAndGoodTitle	Wykrycie zła i dobra
+Spell/&DetectMagicDescription	Wykrywa pobliskie magiczne przedmioty i stworzenia.
+Spell/&DetectMagicTitle	Wykrycie magii
+Spell/&DispelMagicDescription	Kończy czary działające na stworzenie lub przedmiot.
+Spell/&DispelMagicTitle	Rozproszenie magii
+Spell/&DivineFavorDescription	Na pewien czas daje dodatkowe obrażenia świetliste.
+Spell/&DivineFavorTitle	Boska łaska
+Spell/&EnhanceAbilityBearsEnduranceDescription	Daje tymczasowe punkty wytrzymałości i ułatwienie w testach Kondycji.
+Spell/&EnhanceAbilityBearsEnduranceTitle	Wytrzymałość niedźwiedzia
+Spell/&EnhanceAbilityBullsStrengthDescription	Zwiększa udźwig i daje ułatwienie w testach Siły.
+Spell/&EnhanceAbilityBullsStrengthTitle	Siła byka
+Spell/&EnhanceAbilityCatsGraceDescription	Zmniejsza obrażenia od upadku i daje ułatwienie w testach Zręczności.
+Spell/&EnhanceAbilityCatsGraceTitle	Koci wdzięk
+Spell/&EnhanceAbilityDescription	Daje sojusznikowi tymczasowe moce na maksymalnie godzinę.
+Spell/&EnhanceAbilityEaglesSplendorDescription	Ułatwienie w testach Charyzmy.
+Spell/&EnhanceAbilityEaglesSplendorTitle	Orla wspaniałość
+Spell/&EnhanceAbilityFoxsCunningDescription	Ułatwienie w testach Inteligencji.
+Spell/&EnhanceAbilityFoxsCunningTitle	Lisi spryt
+Spell/&EnhanceAbilityOwlsWisdomDescription	Ułatwienie w testach Mądrości.
+Spell/&EnhanceAbilityOwlsWisdomTitle	Sowia mądrość
+Spell/&EnhanceAbilityTitle	Wzmocnienie cechy
+Spell/&ExpeditiousRetreatDescription	Na pewien czas daje punkty ruchu i pozwala wykonać Sprint akcją dodatkową.
+Spell/&ExpeditiousRetreatTitle	Pospieszny odwrót
+Spell/&FaerieFireDescription	Podświetla stworzenia, dzięki czemu wszyscy mają ułatwienie w atakach na nie.
+Spell/&FaerieFireTitle	Baśniowy ogień
+Spell/&FalseLifeDescription	Na pewien czas daje kilka tymczasowych punktów wytrzymałości.
+Spell/&FalseLifeTitle	Fałszywe życie
+Spell/&FearDescription	Przeraża stworzenia i zmusza je do ucieczki.
+Spell/&FearTitle	Strach
+Spell/&FeatherFallDescription	Zapewnia bezpieczne lądowanie, gdy ty lub sojusznik spadacie.
+Spell/&FeatherFallTitle	Powolne opadanie
+Spell/&FindTrapsDescription	Wykrywa mechaniczne i magiczne pułapki, ale nie naturalne zagrożenia.
+Spell/&FindTrapsTitle	Wykrycie pułapek
+Spell/&FireballDescription	Wystrzel kulę ognia, która wybucha w wybranym punkcie.
+Spell/&FireballTitle	Kula ognia
+Spell/&FireBoltDescription	Wystrzel ognisty pocisk.
+Spell/&FireBoltTitle	Ognisty pocisk
+Spell/&FlamingSphereDescription	Przywołuje płonącą kulę, którą można przesuwać.
+Spell/&FlamingSphereTitle	Płonąca kula
+Spell/&FlyDescription	Dotknięty sojusznik na pewien czas zyskuje zdolność lotu.
+Spell/&FlyTitle	Lot
+Spell/&FogCloudDescription	Na pewien czas tworzy kulę gęstej mgły. Obszar jest mocno przesłonięty, co utrudnia działanie stworzeniom, które polegają na wzroku.
+Spell/&FogCloudTitle	Chmura mgły
+Spell/&GlyphOfWardingDescription	Tworzy nieruchomą magiczną pułapkę.
+Spell/&GlyphOfWardingTitle	Glif ochronny
+Spell/&GuidanceDescription	Na pewien czas wzmacnia testy cech sojusznika.
+Spell/&GuidanceTitle	Przewodnictwo
+Spell/&GuidingBoltDescription	Atakuje wroga światłem i sprawia, że łatwo go trafić.
+Spell/&GuidingBoltTitle	Kierujący pocisk
+Spell/&HasteDescription	Na pewien czas sojusznik jest szybszy i zwinniejszy i ma dodatkową akcję.
+Spell/&HasteTitle	Przyspieszenie
+Spell/&HealingWordDescription	Leczy widocznego sojusznika.
+Spell/&HealingWordTitle	Słowo leczenia
+Spell/&HeroismDescription	Na pewien czas sojusznik zyskuje tymczasowe punkty wytrzymałości i nie można go przerazić.
+Spell/&HeroismTitle	Heroizm
+Spell/&HideousLaughterDescription	Obezwładnia wroga niepohamowanym śmiechem.
+Spell/&HideousLaughterTitle	Ohydny śmiech
+Spell/&HoldPersonDescription	Na pewien czas paraliżuje widocznego humanoida.
+Spell/&HoldPersonTitle	Unieruchomienie osoby
+Spell/&HuntersMarkDescription	Na pewien czas zadajesz wrogowi dodatkowe obrażenia i łatwo go wykrywasz.
+Spell/&HuntersMarkTitle	Znak łowcy
+Spell/&HypnoticPatternDescription	Zaurocza wrogów, którzy są nieszkodliwi do czasu ataku, ale działa też na sojuszników w zasięgu.
+Spell/&HypnoticPatternTitle	Hipnotyczny wzór
+Spell/&IdentifyDescription	Ujawnia ukryte właściwości przedmiotu.
+Spell/&IdentifyTitle	Identyfikacja
+Spell/&InflictWoundsDescription	Zadaje trafionemu wrogowi obrażenia nekrotyczne.
+Spell/&InflictWoundsTitle	Zadanie ran
+Spell/&InvisibilityDescription	Na pewien czas czyni sojusznika niewidzialnym.
+Spell/&InvisibilityTitle	Niewidzialność
+Spell/&JumpDescription	Zwiększa długość skoku sojusznika.
+Spell/&JumpTitle	Skok
+Spell/&KnockDescription	Magicznie otwiera zamknięte drzwi, skrzynie i tym podobne.
+Spell/&KnockTitle	Otwarcie
+Spell/&LesserRestorationDescription	Usuwa z sojusznika szkodliwy stan.
+Spell/&LesserRestorationTitle	Mniejsze przywrócenie
+Spell/&LevitateTitle	Lewitacja
+Spell/&LightDescription	Dotknięty przedmiot na pewien czas emituje mocne światło.
+Spell/&LightningBoltDescription	Wyzwala w wybranym kierunku błyskawicę, która rani wszystkich na swojej drodze.
+Spell/&LightningBoltTitle	Błyskawica
+Spell/&LightTitle	Światło
+Spell/&LongstriderDescription	Zwiększa szybkość sojusznika o dwa pola na turę.
+Spell/&LongstriderTitle	Długi krok
+Spell/&MageArmorDescription	Daje magiczny pancerz sojusznikowi bez zbroi.
+Spell/&MageArmorTitle	Magiczny pancerz
+Spell/&MagicCircleDescription	Tworzy magiczny krąg, który chroni przed atakami niebian, żywiołaków, baśniowych istot, czartów i nieumarłych oraz ogranicza ich ruch.
+Spell/&MagicCircleProtectOuterDescription	Niebianie, żywiołaki, baśniowe istoty, czarty i nieumarli atakują stworzenia w kręgu z utrudnieniem i nie mogą do niego wejść.
+Spell/&MagicCircleProtectOuterTitle	Magiczny krąg (chroni przed wrogami z zewnątrz)
+Spell/&MagicCircleRestrictInnerDescription	Niebianie, żywiołaki, baśniowe istoty, czarty i nieumarli atakują stworzenia poza kręgiem z utrudnieniem i nie mogą go opuścić.
+Spell/&MagicCircleRestrictInnerTitle	Magiczny krąg (więzi wrogów w środku)
+Spell/&MagicCircleTitle	Magiczny krąg
+Spell/&MagicMissileDescription	Uderza co najmniej jednego wroga pociskami, które nigdy nie chybiają.
+Spell/&MagicMissileTitle	Magiczny pocisk
+Spell/&MagicWeaponDescription	Zwykła broń na maksymalnie godzinę staje się bronią +1.
+Spell/&MagicWeaponTitle	Magiczna broń
+Spell/&MassHealingWordDescription	Natychmiast leczy do sześciu widocznych sojuszników.
+Spell/&MassHealingWordTitle	Masowe słowo leczenia
+Spell/&MistyStepDescription	Teleportuje cię na widoczne wolne pole w promieniu 6 pól.
+Spell/&MistyStepTitle	Mglisty krok
+Spell/&PassWithoutTraceDescription	Na godzinę ułatwia skradanie tobie i maksymalnie 5 sojusznikom.
+Spell/&PassWithoutTraceTitle	Bez śladu
+Spell/&PoisonSprayDescription	Rozpyla truciznę na widocznego wroga w zasięgu.
+Spell/&PoisonSprayTitle	Trujący obłok
+Spell/&PrayerOfHealingDescription	Leczy wielu sojuszników jednocześnie.
+Spell/&PrayerOfHealingTitle	Modlitwa uzdrawiająca
+Spell/&ProtectionFromEnergyAcidDescription	Dotknij chętne stworzenie, aby dać mu odporność na ten typ obrażeń.
+Spell/&ProtectionFromEnergyColdDescription	Dotknij chętne stworzenie, aby dać mu odporność na ten typ obrażeń.
+Spell/&ProtectionFromEnergyDescription	Dotknij chętne stworzenie, aby dać mu odporność na ten typ obrażeń.
+Spell/&ProtectionFromEnergyFireDescription	Dotknij chętne stworzenie, aby dać mu odporność na ten typ obrażeń.
+Spell/&ProtectionFromEnergyLightningDescription	Dotknij chętne stworzenie, aby dać mu odporność na ten typ obrażeń.
+Spell/&ProtectionFromEnergyThunderDescription	Dotknij chętne stworzenie, aby dać mu odporność na ten typ obrażeń.
+Spell/&ProtectionFromEnergyAcidTitle	Ochrona przed kwasem
+Spell/&ProtectionFromEnergyColdTitle	Ochrona przed zimnem
+Spell/&ProtectionFromEnergyFireTitle	Ochrona przed ogniem
+Spell/&ProtectionFromEnergyLightningTitle	Ochrona przed elektrycznością
+Spell/&ProtectionFromEnergyThunderTitle	Ochrona przed dźwiękiem
+Spell/&ProtectionFromEnergyTitle	Ochrona przed energią
+Spell/&ProtectionFromEvilGoodDescription	Dotknij sojusznika, aby na pewien czas dać mu ochronę przed złymi lub dobrymi stworzeniami.
+Spell/&ProtectionFromEvilGoodTitle	Ochrona przed złem i dobrem
+Spell/&ProtectionFromPoisonDescription	Leczy zatrucie i chroni przed trucizną.
+Spell/&ProtectionFromPoisonTitle	Ochrona przed trucizną
+Spell/&RaiseDeadDescription	Przywraca życie jednemu stworzeniu do 10 dni po śmierci.
+Spell/&RaiseDeadTitle	Wskrzeszenie zmarłego
+Spell/&RayOfEnfeeblementDescription	Osłabia wroga, który przez minutę zadaje mniejsze obrażenia.
+Spell/&RayOfEnfeeblementTitle	Promień osłabienia
+Spell/&RayOfFrostDescription	Wystrzel we wroga lodowy promień, który rani i spowalnia.
+Spell/&RayOfFrostTitle	Promień mrozu
+Spell/&RemoveCurseDescription	Usuwa wszystkie klątwy działające na cel.
+Spell/&RemoveCurseTitle	Zdjęcie klątwy
+Spell/&ResistanceDescription	Daje sojusznikowi jednorazową premię do rzutów obronnych.
+Spell/&ResistanceTitle	Odporność
+Spell/&ResurrectionDescription	Przywraca życie jednemu stworzeniu do 100 lat po śmierci.
+Spell/&ResurrectionTitle	Wskrzeszenie
+Spell/&RevivifyDescription	Przywraca życie jednemu stworzeniu do 1 minuty po śmierci.
+Spell/&RevivifyTitle	Przywrócenie życia
+Spell/&SacredFlameDescription	Zadaje wrogowi obrażenia świetliste.
+Spell/&SacredFlameTitle	Święty płomień
+Spell/&SanctuaryDescription	Chroni cel przed atakami.
+Spell/&Create or Destroy waterDescription	Chroni cel przed atakami.
+Spell/&CreateWaterDescription	Chroni cel przed atakami.
+Spell/&DestroyWaterDescription	Chroni cel przed atakami.
+Spell/&Floating DiskDescription	Chroni cel przed atakami.
+Spell/&Purify FoodDescription	Chroni cel przed atakami.
+Spell/&SanctuaryTitle	Azyl
+Spell/&ScorchingRayDescription	Ciska promieniami ognia w co najmniej jednego wroga.
+Spell/&ScorchingRayTitle	Palący promień
+Spell/&SeeInvisibilityDescription	Widzisz niewidzialne stworzenia.
+Spell/&SeeInvisibilityTitle	Widzenie niewidzialnego
+Spell/&ShadowArmorDescription	Daje 3 tymczasowe punkty wytrzymałości na minutę.
+Spell/&ShadowArmorTitle	Zbroja z cienia
+Spell/&ShadowDaggerDescription	Wystrzeliwuje iluzoryczny sztylet, który zadaje obrażenia psychiczne.
+Spell/&ShadowDaggerTitle	Sztylet z cienia
+Spell/&ShatterDescription	Wywołuje nagły huk, który zadaje obrażenia od dźwięku w promieniu 2 pól.
+Spell/&ShatterTitle	Roztrzaskanie
+Spell/&ShieldDescription	Zwiększa twoją KP o 5 tuż przed otrzymaniem ciosu.
+Spell/&ShieldOfFaithDescription	Na pewien czas zwiększa KP sojusznika o 2.
+Spell/&ShieldOfFaithTitle	Tarcza wiary
+Spell/&ShieldTitle	Tarcza
+Spell/&ShockingGraspDescription	Po udanym dotyku rani i oszałamia wroga.
+Spell/&ShockingGraspTitle	Porażający uchwyt
+Spell/&SleepTitle	Sen
+Spell/&SleetStormDescription	Tworzy obszar, w którym grunt jest śliski, widoczność słaba, a koncentracja trudniejsza.
+Spell/&SleetStormTitle	Burza śnieżna
+Spell/&SlowDescription	Spowalnia maksymalnie 6 stworzeń i ogranicza ich akcje.
+Spell/&SlowTitle	Spowolnienie
+Spell/&SpareTheDyingDescription	Dotknij umierającego sojusznika, aby go ustabilizować.
+Spell/&SpareTheDyingTitle	Ocalenie umierającego
+Spell/&SpiderClimbDescription	Dotknij sojusznika, aby na pewien czas mógł chodzić po ścianach jak pająk.
+Spell/&SpiderClimbTitle	Pajęcza wspinaczka
+Spell/&SpiritGuardiansDescription	Wzywa duchy, które cię chronią.
+Spell/&SpiritGuardiansTitle	Duchowi strażnicy
+Spell/&SpiritualWeaponDescription	Przywołuje broń, która walczy za ciebie.
+Spell/&ArcaneSwordDescription	Przywołuje broń, która walczy za ciebie.
+Spell/&SpiritualWeaponTitle	Duchowa broń
+Spell/&StinkingCloudDescription	Tworzy chmurę obezwładniającego, cuchnącego gazu.
+Spell/&StinkingCloudTitle	Cuchnąca chmura
+Spell/&ThunderwaveDescription	Wyzwala falę siły, która rani oraz odpycha stworzenia i przedmioty.
+Spell/&ThunderwaveTitle	Fala gromu
+Spell/&TonguesDescription	Na godzinę daje znajomość wszystkich języków.
+Spell/&TonguesTitle	Języki
+Spell/&TrueStrikeDescription	Jednorazowo zwiększa szansę trafienia widocznego celu.
+Spell/&TrueStrikeTitle	Celny cios
+Spell/&VampiricTouchDescription	Na minutę daje ci atak wręcz, który wysysa życie.
+Spell/&VampiricTouchTitle	Wampiryczny dotyk
+Spell/&WallOfFireDescription	Tworzy płonącą ścianę, która rani stworzenia w niej i obok niej.
+Spell/&WallOfFireLineTitle	Ściana ognia (linia)
+Spell/&WallOfFireTitle	Ściana ognia
+Spell/&WaterBreathingDescription	Pozwala oddychać pod wodą maksymalnie dziesięciu stworzeniom.
+Spell/&WaterBreathingTitle	Oddychanie pod wodą
+Spell/&WaterWalkDescription	Na godzinę pozwala chodzić po powierzchni cieczy.
+Spell/&WaterWalkTitle	Chodzenie po wodzie
+Spell/&WindWallDescription	Tworzy ścianę wiatru, która rani, odpycha stworzenia i przedmioty oraz rozwiewa mgłę i gazy.
+Spell/&WindWallTitle	Ściana wiatru
+Spell/&AnnoyingBeeTitle	Natrętna pszczoła
+Spell/&AnnoyingBeeDescription	Cel widzi dokuczającą mu iluzoryczną pszczołę i ma utrudnienie w testach koncentracji do początku swojej następnej tury.
+Spell/&GreaseTitle	Tłuszcz
+Spell/&GreaseDescription	Pokrywa tłuszczem obszar 2 x 2 pola. Stworzenia, które próbują przejść, mogą się przewrócić.
+Monster/&Werewolf_Title	Wilkołak
+Monster/&Werewolf_Description	Zmiennokształtny w ludzkiej postaci, który zachował część nienaturalnych mocy, w tym niezwykłą odporność na broń inną niż srebrna.
+Spell/&GoodberryTitle	Dobra jagoda
+Spell/&DetectPoisonAndDiseaseTitle	Wykrycie trucizn i chorób
+Spell/&ComprehendLanguagesTitle	Rozumienie języków
+Spell/&ComprehendLanguagesDescription	Na czas trwania czaru rozumiesz dosłowne znaczenie wszystkich usłyszanych słów.
+Spell/&AnimalFriendshipTitle	Przyjaźń zwierząt
+Spell/&AnimalFriendshipDescription	Wybierz widoczną bestię w zasięgu czaru. Musi zdać rzut obronny na Mądrość, inaczej jest zauroczona na czas trwania czaru.
+Spell/&PurifyFoodTitle	Oczyszczenie żywności
+Spell/&Purify FoodTitle	Oczyszczenie żywności
+Spell/&EntangleTitle	Oplątanie
+Spell/&EntangleDescription	Stworzenia na kwadratowym obszarze o boku czterech pól są unieruchomione, jeśli nie zdadzą rzutu obronnego na SIŁ
+Spell/&CommandTitle	Rozkaz
+Spell/&CommandTitleDescription	Wypowiadasz jedno słowo i nakazujesz stworzeniu wykonać prostą czynność
+Spell/&CommandApproachTitle	Zbliż się
+Spell/&CommandApproachDescription	Cel idzie do ciebie najkrótszą i najprostszą drogą
+Spell/&CommandDropTitle	Upuść
+Spell/&CommandDropDescription	Cel upuszcza to, co trzyma, i kończy turę
+Spell/&CommandFleeTitle	Uciekaj
+Spell/&CommandFleeDescription	Cel przez całą turę ucieka
+Spell/&CommandGrovelTitle	Na kolana
+Spell/&CommandGrovelDescription	Cel pada na ziemię i kończy turę
+Spell/&CommandHaltTitle	Stój
+Spell/&CommandHaltDescription	Cel się nie porusza i nie wykonuje akcji
+Monster/&ConjuredBeast_Title	Przywołana bestia
+Monster/&ConjuredBeast_Description	To stworzenie zostało przywołane.
+Spell/&CalmEmotionsTitle	Uspokojenie emocji
+Spell/&CalmEmotionsOnAllyTitle	Uspokojenie sojusznika
+Spell/&CalmEmotionsOnAllyDescription	Uwalnia co najmniej jedno stworzenie od zauroczenia lub przerażenia.
+Spell/&CalmEmotionsOnEnemyTitle	Uspokojenie wroga
+Spell/&AlarmTitle	Alarm
+Spell/&AlarmDescription	Magicznie wykrywa krążące potwory podczas obozowania w drodze.
+Spell/&Create or Destroy waterTitle	Tworzenie lub niszczenie wody
+Spell/&CreateWaterTitle	Tworzenie wody
+Spell/&DestroyWaterTitle	Niszczenie wody
+Spell/&Floating DiskTitle	Lewitujący dysk
+Spell/&SilenceTitle	Uciszenie
+Spell/&SilenceDescription	Tworzy kulę o promieniu czterech pól, w której nie istnieje dźwięk. Chroni przed obrażeniami od dźwięku i uniemożliwia czary z komponentami werbalnymi.
+Spell/&WardingBondTitle	Więź ochronna
+Spell/&WardingBondDescription	Tworzy więź z celem, który zyskuje +1 do KP, +1 do rzutów obronnych i odporność na wszystkie obrażenia, ale otrzymujesz te same obrażenia co on. Trwa godzinę.
+Spell/&ConditionRestrictedInsideMagicCircleTitle	Uwięzienie w magicznym kręgu
+Spell/&ConditionProtectedInsideMagicCircleTitle	Ochrona w magicznym kręgu
+Monster/&Redscar_Orc_Grunt_Title	Ork z Czerwonej Blizny
+Monster/&Redscar_Orc_Grunt_Description	Jeden ze sług Arroka, ork pobłogosławiony mocą ognia.
+Monster/&Redscar_Orc_Beastmaster_Title	Orkowy władca bestii
+Monster/&Redscar_Orc_Beastmaster_Description	Nieuchwytny ork, mniej skory do bezpośredniej walki, który posyła do boju oswojone bestie.
+Spell/&Shine_Title	Blask
+Spell/&Shine_Description	Widoczny wróg na pewien czas zaczyna świecić.
+Spell/&Sparkle_Title	Iskra
+Spell/&Sparkle_Description	Wskaż do trzech obiektów, które można zapalić, a natychmiast się zaświecą.
+Monster/&GoblinCutthroatTitle	Goblin rzezimieszek
+Monster/&GoblinCutthroatDescription	Goblin weteran, który stał się zręcznym zabójcą.
+Spell/&GoodberryDescription	Tworzy 10 jagód przesyconych magią. Zjedzenie jagody przywraca 1 punkt wytrzymałości i zapewnia pożywienie na długi odpoczynek. Jagody znikają po długim odpoczynku.
+Monster/&Veteran_Agent_Description	Tego najemnego weterana zdaje się ogarniać fanatyczna furia.
+Monster/&Veteran_Agent_Title	Tajemniczy napastnik
+Monster/&Darkweaver_Agent_Title	Tajemniczy napastnik
+Monster/&Darkweaver_Agent_Description	Tego tkacza mroku zdaje się ogarniać fanatyczna furia.
+Monster/&CaravanMerchant_Title	Wędrowny kupiec
+Spell/&ColorSprayDescription	Zieje świetlistym stożkiem, który na krótko oślepia wrogów. Rzuć 6K10: suma to łączna liczba punktów wytrzymałości stworzeń, na które czar może zadziałać.
+Spell/&ConjureAnimalsDescription	Przywołuje duchy w postaci bestii, które pomogą ci w walce
+Spell/&ConjureAnimalsFourBeastsDescription	Przywołuje 4 średnie bestie
+Spell/&ConjureAnimalsFourBeastsTitle	Przywołanie 4 bestii
+Spell/&ConjureAnimalsOneBeastDescription	Przywołuje 1 potężną bestię
+Spell/&ConjureAnimalsOneBeastTitle	Przywołanie 1 bestii
+Spell/&ConjureAnimalsTitle	Przywołanie zwierząt
+Spell/&ConjureAnimalsTwoBeastsDescription	Przywołuje 2 bestie
+Spell/&ConjureAnimalsTwoBeastslTitle	Przywołanie 2 bestii
+Monster/&SpiderQueenTitle	Królowa pająków
+Monster/&SpiderQueenDescription	Olbrzymi pająk, który musiał żyć w ciemności od stuleci.
+Monster/&FireOsprey_Title	Ognisty rybołów
+Monster/&FireOsprey_Description	Żywiołak ognia w kształcie nietoperza, spotykany tylko w głębi Jałowych Ziem.
+Spell/&GustOfWindTitle	Podmuch wiatru
+Monster/&OrcMerchantTitle	Orkowy kupiec
+Spell/&LevitateDescription	Na pewien czas pozwala stworzeniu lewitować i daje kontrolę nad jego ruchem w powietrzu. Działa też na wrogów średnich i mniejszych.
+Spell/&IdentifyCreaturesTitle	Rozpoznanie stworzeń
+Spell/&IdentifyCreaturesDescription	Ujawnia pełną wiedzę z bestiariusza o wybranych stworzeniach.
+Spell/&BanishmentTitle	Wygnanie
+Spell/&BanishmentDescription	Wygania stworzenie, dopóki trwa twoja koncentracja. Istoty z innych sfer może wygnać na stałe.
+Spell/&BlackTentaclesTitle	Czarne macki
+Spell/&BlackTentaclesDescription	Przywołuje czarne macki, które unieruchamiają i ranią stworzenia na obszarze.
+Spell/&BlightTitle	Uwiąd
+Spell/&BlightDescription	Wysysa życie ze stworzenia i zadaje ogromne obrażenia nekrotyczne.
+Spell/&ConfusionTitle	Zamęt
+Spell/&ConfusionDescription	Wywołuje u stworzenia zamęt i chaotyczne zachowanie, przez co może zaatakować swoich sojuszników.
+Spell/&ConjureMinorElementalsTitle	Przywołanie mniejszych żywiołaków
+Spell/&ConjureMinorElementalsDescription	Przywołuje podległe ci żywiołaki, które znikają, gdy czar się skończy lub zostanie przerwany.
+Spell/&ConjureMinorElementalsOneTitle	Przywołanie 1 żywiołaka
+Spell/&ConjureMinorElementalsOneDescription	Przywołuje 1 żywiołaka (SW 2).
+Spell/&ConjureMinorElementalsTwoTitle	Przywołanie 2 żywiołaków
+Spell/&ConjureMinorElementalsTwoDescription	Przywołuje 2 żywiołaki (SW 2).
+Spell/&ConjureMinorElementalsFourTitle	Przywołanie 4 żywiołaków
+Spell/&ConjureMinorElementalsFourDescription	Przywołuje 4 żywiołaki (SW 1/2).
+Spell/&DeathWardTitle	Ochrona przed śmiercią
+Spell/&DeathWardDescription	Raz chroni stworzenie przed natychmiastową śmiercią lub spadkiem do 0 punktów wytrzymałości.
+Spell/&DimensionDoorTitle	Drzwi przez wymiary
+Spell/&DimensionDoorDescription	Przenosi rzucającego i przyjazne stworzenie we wskazane miejsce.
+Spell/&FireShieldTitle	Ognista tarcza
+Spell/&FireShieldDescription	Daje odporność na ogień lub zimno i rani stworzenia, które atakują rzucającego wręcz.
+Spell/&FireShieldWarmTitle	Ciepła tarcza
+Spell/&FireShieldWarmDescription	Odporność na obrażenia od zimna, a atakujący otrzymują obrażenia od ognia.
+Spell/&FireShieldColdTitle	Zimna tarcza
+Spell/&FireShieldColdDescription	Odporność na obrażenia od ognia, a atakujący otrzymują obrażenia od zimna.
+Spell/&FreedomOfMovementTitle	Swoboda ruchu
+Spell/&FreedomOfMovementDescription	Daje niewrażliwość na ograniczenia ruchu, paraliż i unieruchomienie.
+Spell/&GiantInsectTitle	Olbrzymi owad
+Spell/&GiantInsectDescription	Przywołuje olbrzymią wersję zwykłego owada lub stawonoga.
+Spell/&GreaterInvisibilityTitle	Większa niewidzialność
+Spell/&GreaterInvisibilityDescription	Cel jest niewidzialny na czas trwania czaru, nawet gdy atakuje lub czaruje.
+Spell/&GuardianOfFaithTitle	Strażnik wiary
+Spell/&GuardianOfFaithDescription	Przywołuje dużego widmowego strażnika, który rani zbliżających się wrogów.
+Spell/&IceStormTitle	Lodowa burza
+Spell/&IceStormDescription	Zadaje na obszarze obrażenia obuchowe i od zimna oraz zmienia grunt w trudny teren.
+Spell/&PhantasmalKillerTitle	Widmowy zabójca
+Spell/&PhantasmalKillerDescription	Co turę zadaje celowi obrażenia psychiczne, dopóki cel nie zda rzutu obronnego lub efekt się nie skończy.
+Spell/&StoneskinTitle	Kamienna skóra
+Spell/&StoneskinDescription	Daje odporność na niemagiczne obrażenia obuchowe, cięte i kłute.
+Spell/&WallOfFireRingInnerTitle	Ściana ognia (pierścień, do środka)
+Spell/&WallOfFireRingOuterTitle	Ściana ognia (pierścień, na zewnątrz)
+Monster/&FireElemental_Title	Żywiołak ognia
+Monster/&SkeletonMarksman_Title	Szkieletowy strzelec
+Monster/&SkeletonMarksman_Description	Potężny szkielet łucznik, który miota magicznymi strzałami przesyconymi nekromancją.
+Monster/&Wraith_Title	Zjawa z Jałowych Ziem
+Monster/&Wraith_Description	Bezcielesny nieumarły, który potrafi wyssać życie i nienawidzi światła.
+Monster/&MinorFireElemental_Title	Ognisty błazen
+Monster/&MinorFireElemental_Description	Mały żywiołak ognia, który lubi podpalać.
+Monster/&Orc_Grimblade_Title	Orkowe Ponure Ostrze
+Monster/&Orc_Grimblade_Description	Podstępny ork, który wykorzystuje cienie, by wbijać wrogom ostrze w plecy.
+Monster/&CrimsonSpider_Title	Szkarłatny pająk
+Monster/&CrimsonSpider_Description	Olbrzymi pająk z podziemnych jezior kwasu Jałowych Ziem.
+Spell/&SleepDescription	Na pewien czas usypia kilka stworzeń. Rzuć 5K8: suma to łączna liczba punktów wytrzymałości stworzeń, na które czar może zadziałać.
+Spell/&CloudKillTitle	Zabójcza chmura
+Spell/&CloudKillDescription	Tworzy trującą chmurę, która ogranicza widoczność i co rundę się przesuwa.
+Spell/&ConeOfColdTitle	Stożek zimna
+Spell/&ConeOfColdDescription	Zadaje w stożku ogromne obrażenia od zimna.
+Spell/&ConjureElementalTitle	Przywołanie żywiołaka
+Spell/&ConjureElementalDescription	Przywołuje żywiołaka wybranego żywiołu, który walczy u twojego boku. Jeśli stracisz koncentrację, żywiołak zostaje i staje się wrogi.
+Spell/&ConjureElementalAirTitle	Przywołanie żywiołaka (powietrze)
+Spell/&ConjureElementalEarthTitle	Przywołanie żywiołaka (ziemia)
+Spell/&ConjureElementalFireTitle	Przywołanie żywiołaka (ogień)
+Spell/&ContagionTitle	Zaraza
+Spell/&ContagionDescription	Traf stworzenie, aby zarazić je wybraną chorobą.
+Spell/&ContagionBlindingSicknessTitle	Oślepiająca choroba
+Spell/&ContagionBlindingSicknessDescription	Stworzenie jest oślepione i ma utrudnienie w testach i rzutach obronnych na Mądrość.
+Spell/&ContagionFilthFeverTitle	Gorączka brudu
+Spell/&ContagionFilthFeverDescription	Stworzenie ma utrudnienie w testach i rzutach obronnych na Siłę oraz w atakach opartych na Sile.
+Spell/&ContagionFleshRotTitle	Gnicie ciała
+Spell/&ContagionFleshRotDescription	Stworzenie ma utrudnienie w testach Charyzmy i podatność na wszystkie obrażenia.
+Spell/&ContagionMindfireTitle	Ogień umysłu
+Spell/&ContagionMindfireDescription	Stworzenie ma utrudnienie w testach i rzutach obronnych na Inteligencję, a w walce zachowuje się jak pod działaniem czaru Zamęt.
+Spell/&ContagionSeizureTitle	Drgawki
+Spell/&ContagionSeizureDescription	Stworzenie ma utrudnienie w testach i rzutach obronnych na Zręczność oraz w atakach opartych na Zręczności.
+Spell/&ContagionSlimyDoomTitle	Śluzowata zguba
+Spell/&ContagionSlimyDoomDescription	Stworzenie ma utrudnienie w testach i rzutach obronnych na Kondycję. Ponadto gdy otrzyma obrażenia, jest ogłuszone do końca swojej następnej tury.
+Spell/&DispelEvilAndGoodTitle	Rozproszenie zła i dobra
+Spell/&DispelEvilAndGoodDescription	Niebianie, żywiołaki, baśniowe istoty, czarty i nieumarli mają utrudnienie w atakach na ciebie. Czar pozwala też raz anulować wrogi urok lub odesłać istotę z innej sfery trafioną twoim atakiem.
+Spell/&DominatePersonTitle	Dominacja osoby
+Spell/&DominatePersonDescription	Daje ci kontrolę nad wrogim stworzeniem.
+Spell/&FlameStrikeTitle	Słup płomieni
+Spell/&FlameStrikeDescription	Przywołuje płonący słup ognia i światła, który działa na wszystkie stworzenia w środku.
+Spell/&GreaterRestorationTitle	Większe przywrócenie
+Spell/&GreaterRestorationDescription	Usuwa jeden szkodliwy stan, na przykład urok, klątwę lub efekt obniżający cechę albo punkty wytrzymałości.
+Spell/&HoldMonsterTitle	Unieruchomienie potwora
+Spell/&HoldMonsterDescription	Paraliżuje stworzenie, jeśli nie zda rzutu obronnego na MDR. Nie działa na nieumarłych.
+Spell/&InsectPlagueTitle	Plaga owadów
+Spell/&InsectPlagueDescription	Przywołuje kulę kąsających owadów.
+Spell/&MassCureWoundsTitle	Masowe leczenie ran
+Spell/&MassCureWoundsDescription	Leczy do 6 stworzeń.
+Spell/&WallOfForceTitle	Ściana mocy
+Spell/&WallOfForceDescription	Tworzy niewidzialną ścianę, która blokuje ruch i ataki.
+Spell/&MindTwistTitle	Skręcenie umysłu
+Spell/&MindTwistDescription	Zadaje ogromne obrażenia psychiczne wszystkim stworzeniom wokół ciebie i obezwładnia te, które nie zdadzą rzutu obronnego na INT.
+Monster/&AirElemental_Title	Żywiołak powietrza
+Monster/&AirElemental_Description	Latający wir powietrza ożywiony magicznymi siłami żywiołów.
+Monster/&FireElemental_Description	Stworzenie z czystego ognia, ożywione magicznymi siłami żywiołów.
+Monster/&EarthElemental_Title	Żywiołak ziemi
+Monster/&EarthElemental_Description	Masywne kamienne stworzenie ożywione magicznymi siłami żywiołów.
+Monster/&WindSnake_Title	Wietrzny wąż
+Monster/&WindSnake_Description	Mały żywiołak powietrza, który potrafi zamrozić na śmierć.
+Monster/&SkarnGhoul_Title	Skarnowy ghul
+Monster/&SkarnGhoul_Description	Mały żywiołak ziemi ze skarnu, który potrafi boleśnie przydepnąć stopy.
+Monster/&Redeemer_PilgrimTitle	Pielgrzym
+Monster/&Redeemer_PilgrimDescription	Duży owad z gatunku odkupicieli. Jego ugryzienie jest kwasowe, a rozpylane feromony wprawiają pobratymców w szał.
+Monster/&Redeemer_ZealotTitle	Zelota
+Monster/&Redeemer_ZealotDescription	Bardzo duży owad z gatunku odkupicieli, który atakuje wyładowaniami elektrycznymi.
+Monster/&Highpriest_Infiltrator_Title	Kapłan Arivada
+Spell/&CalmEmotionsDescription	Uwalnia sojuszników od zauroczenia lub przerażenia, a wrogich humanoidów czyni obojętnymi.
+Spell/&CalmEmotionsOnEnemyDescription	Czyni wrogów obojętnymi wobec twoich sojuszników, dopóki nie zostaną zranieni.
+Monster/&CubeOfLightTitle	Sześcian światła
+Monster/&CubeOfLightDescription	Dziwne stworzenie ze światła i magii, nieznanego pochodzenia.
+Monster/&GreenDragon_Title	Zielony smok
+Monster/&GreenDragon_Description	Ten smok zdaje się być Mistrzem Przywoływania dawnego imperialnego Arcaneum!
+Monster/&Remorhaz_Title	Remorhaz
+Monster/&Remorhaz_Description	Potworny owad, który potrafi połknąć poszukiwacza przygód w całości!
+Monster/&Sorak_Tshar_Boss_Title	Tshar Sorr-Akkathów
+Monster/&Sorak_Tshar_Boss_Description	Przywódca Soraków na Solaście, prastary i potężny akolita Sorr-Tarra.
+Monster/&Divine_Avatar_01_Title	Boski awatar
+Monster/&Divine_Avatar_01_Description	Potężne stworzenie zesłane przez bóstwo, by wesprzeć wiernego w potrzebie.
+Monster/&BlackDragon_Title	Czarny smok
+Monster/&BlackDragon_Description	Wygląda na to, że ten czarny smok to w rzeczywistości Mardracht, Mistrz Nekromancji manacalońskiego Arcaneum!
+Monster/&Spiderling_Title	Pajączki
+Monster/&Spiderling_Description	Potomstwo Starej Królowej. Kocha je tak bardzo, że od czasu do czasu któreś zjada.
+Monster/&YoungRemorhaz_Title	Młody remorhaz
+Monster/&YoungRemorhaz_Description	Potomstwo największego drapieżnika to przerażające małe potwory.
+Monster/&BlackYoungDragon_Title	Młody czarny smok
+Monster/&BlackYoungDragon_Description	Mniejszy smok, zwyrodniały od chaotycznej magii Jałowych Ziem.
+Monster/&GreenYoungDragon_Description	Mniejszy smok, zwyrodniały od chaotycznej magii Jałowych Ziem.
+Spell/&Spell_Flameblade_Title	Płonące ostrze
+Spell/&Spell_Flameblade_Description	Tworzy na dziesięć minut ogniste ostrze, którym możesz walczyć.
+Monster/&GreenYoungDragon_Title	Młody zielony smok
+Monster/&GoldDragon_Title	Złoty smok
+Monster/&GoldDragon_Description	Wygląda na to, że ten złoty smok to w rzeczywistości Adrasteia, Mistrzyni Odpychania manacalońskiego Arcaneum!
+Spell/&GustOfWindDescription	Przez czas trwania czaru wieje od ciebie w wybranym kierunku silny wiatr.
+Spell/&DetectPoisonAndDiseaseDescription	Przez czas trwania czaru wyczuwasz obecność i położenie jadowitych stworzeń i chorób w promieniu 6 pól.
+Spell/&SacredFlameTitle_backer	Święty płomień*
+Monster/&TigerDrake_Mutant_Title	Zmutowany tygrysi drak
+Monster/&TigerDrake_Mutant_Description	Krzyżówka tygrysiego draka z innymi potworami Jałowych Ziem.
+Monster/&Generic_DLC_Barbarian_Title	Barbarzyńca
+Monster/&Generic_DLC_Barbarian_Description	Wędrowny barbarzyńca.
+Monster/&Generic_DLC_Sorcerer_Title	Zaklinacz
+Monster/&Generic_DLC_Sorcerer_Description	Wędrowny zaklinacz.
+Spell/&ConjureCelestialDescription	Przywołuje niebianina o skali wyzwania 4, który walczy u twojego boku. Jeśli stracisz koncentrację, stworzenie znika.
+Spell/&ConjureCelestialTitle	Przywołanie niebianina
+Spell/&ArcaneSwordTitle	Tajemny miecz
+Spell/&DominateBeastTitle	Dominacja bestii
+Spell/&DominateBeastDescription	Daje ci kontrolę nad wrogą bestią.
+Monster/&BrownBear_Title	Niedźwiedź brunatny
+Monster/&BrownBear_Description	Dzika bestia, spotykana wszędzie w znanym świecie.
+Monster/&BlackBear_Title	Czarny niedźwiedź
+Monster/&BlackBear_Description	Groźna bestia, często spotykana w jaskiniach i lasach.
+Monster/&WereBear_Title	Niedźwiedziołak
+Monster/&WereBear_Description	Potworny likantrop w postaci ogromnego niedźwiedzia, którego prawie nie da się zranić.
+Monster/&BadlandsBear_Title	Niedźwiedź z Jałowych Ziem
+Monster/&BadlandsBear_Description	Kolejna bestia, którą magia Jałowych Ziem przez pokolenia straszliwie zmutowała, aż stała się monstrum.
+Monster/&MutatedBear_Title	Zmutowany niedźwiedź
+Monster/&MutatedBear_Description	Ten niedźwiedź z Jałowych Ziem został celowo zmieniony magią, przez co stał się jeszcze brutalniejszy i groźniejszy.
+Monster/&MinotaurElite_Description	Z szeregów potężnych minotaurów wyrastają czasem lepsi wojownicy. Po dodatkowym szkoleniu opanowują zabójcze umiejętności i zyskują jeszcze większą siłę i moc niż ich bracia.
+Monster/&SpectralMinotaur_Title	Widmowy minotaur
+Monster/&SpectralMinotaur_Description	Tak straszne stworzenia tworzą tylko zwyrodniali nekromanci, którzy chcą bez końca przedłużać niewolę minotaura, nawet po śmierci.
+Monster/&FrostGiant_Title	Olbrzym lodowy
+Monster/&FrostGiant_Description	Zrodzone z lodu i śniegu, serca też mają zimne. Żyją dla bitwy i zamętu.
+Monster/&FireGiant_Title	Olbrzym ognisty
+Monster/&FireGiant_Description	Zrodzone w ogniu wulkanów pod Jałowymi Ziemiami, szkolone do walki i kowalstwa, te ogromne stworzenia są niestety zwykle wrogie.
+Monster/&StoneGiant_Title	Olbrzym kamienny
+Monster/&StoneGiant_Description	Ogromne stworzenia zrodzone z samej ziemi Solasty. Mieszkają w olbrzymich jaskiniach i nigdy nie czują się dobrze pod gołym niebem.
+Monster/&HillGiant_Title	Olbrzym wzgórzowy
+Monster/&HillGiant_Description	Głupie i żarłoczne, stale szukają jedzenia, a może nim być cała wasza drużyna.
+Monster/&Troll_Title	Troll
+Monster/&Troll_Description	Żarłoczne zielone olbrzymy o niesamowitej zdolności regeneracji.
+Monster/&Troll_Regeneration_Title	Regeneracja
+Monster/&Oni_Regeneration_Title	Regeneracja
+Monster/&MutatedMinotaur_Regeneration_Title	Regeneracja
+Monster/&AncientRemorhaz_Regeneration_Title	Regeneracja
+Monster/&Troll_Regeneration_Description	Trolle regenerują 10 PW na rundę, chyba że zrani je kwas lub ogień.
+Spell/&CircleOfDeathTitle	Krąg śmierci
+Spell/&CircleOfDeathDescription	Kula negatywnej energii zadaje obrażenia nekrotyczne wokół wybranego punktu
+Spell/&FreezingSphereTitle	Lodowa kula
+Spell/&FreezingSphereDescription	Ciska ogromną kulę zimna, która wybucha przy uderzeniu
+Spell/&TrueSeeingTitle	Prawdziwe widzenie
+Spell/&TrueSeeingDescription	Dotknięte stworzenie zyskuje na godzinę prawdziwe widzenie
+Monster/&GiantBeetle_Title	Olbrzymi chrząszcz
+Monster/&GiantBeetle_Description	Ogromny owad z Jałowych Ziem. Mógł być przodkiem strasznych odkupicieli.
+Spell/&BladeBarrierTitle	Bariera ostrzy
+Spell/&BladeBarrierWallTitle	Bariera ostrzy (ściana)
+Spell/&BladeBarrierRingTitle	Bariera ostrzy (pierścień)
+Spell/&BladeBarrierDescription	Tworzy ścianę ostrych jak brzytwa ostrzy, która zadaje 6K10 obrażeń ciętych każdemu, kto przez nią przejdzie
+Spell/&ChainLightningTitle	Łańcuch błyskawic
+Spell/&DisintegrateTitle	Dezintegracja
+Spell/&DisintegrateDescription	Zadaje celowi ogromne obrażenia od mocy i może go zdezintegrować, gdy jego punkty wytrzymałości spadną do 0
+Spell/&EyebiteTitle	Urok wzroku
+Spell/&EyebiteDescription	Twoje oczy zyskują wybraną moc, którą co turę możesz skierować na stworzenie
+Spell/&EyebiteAsleepTitle	Urok wzroku (sen)
+Spell/&EyebiteAsleepDescription	Stworzenie zasypia, dopóki ktoś nim nie potrząśnie lub go nie zrani
+Spell/&EyebitePanickedTitle	Urok wzroku (panika)
+Spell/&EyebitePanickedDescription	Stworzenie jest przerażone i musi przed tobą uciekać
+Spell/&EyebiteSickenedTitle	Urok wzroku (choroba)
+Spell/&EyebiteSickenedDescription	Stworzenie ma utrudnienie w atakach, dopóki nie zda rzutu obronnego na MDR
+Spell/&GlobeOfInvulnerabilityTitle	Kula niewrażliwości
+Spell/&GlobeOfInvulnerabilityDescription	Otaczająca cię kula nie dopuszcza, by na osoby w środku działał jakikolwiek czar do 5. poziomu.
+Spell/&HarmTitle	Krzywda
+Spell/&HarmDescription	Zadaje niszczycielskie obrażenia nekrotyczne i o tyle samo zmniejsza maksymalne punkty wytrzymałości. Nie może obniżyć ich poniżej 1
+Spell/&HealTitle	Uzdrowienie
+Spell/&HealDescription	Leczy 70 punktów wytrzymałości, a także usuwa ślepotę i choroby
+Spell/&HeroesFeastTitle	Uczta bohaterów
+Spell/&HeroesFeastDescription	Przywołuje ucztę, która leczy większość dolegliwości, daje niewrażliwość na truciznę i przerażenie, ułatwienie w rzutach obronnych na MDR i zwiększa maksymalne punkty wytrzymałości
+Spell/&SunbeamTitle	Promień słońca
+Spell/&SunbeamDescription	Tworzy linię światła, która pali i oślepia stworzenia. Nieumarli i szlamy mają utrudnienie w rzucie obronnym. Promień można co turę skierować gdzie indziej
+Monster/&SpiritDescription	Duchowe stworzenie związane z druidem.
+Spell/&ProduceFlameTitle	Stworzenie płomienia
+Spell/&ProduceFlameDescription	Tworzy w dłoni migoczący płomień, który daje światło albo może zostać rzucony, by zadać obrażenia od ognia.
+Spell/&ProduceFlameHoldTitle	Trzymanie płomienia
+Spell/&ProduceFlameHoldDescription	Trzymaj płomień w wolnej dłoni, aby oświetlić 2 pola jasnym światłem i 2 kolejne słabym.
+Spell/&ProduceFlameHurlTitle	Rzut płomieniem
+Spell/&ProduceFlameHurlDescription	Rzuć płomieniem jako dystansowy atak czarem, który zadaje obrażenia od ognia.
+Spell/&ShillelaghTitle	Magiczna pałka
+Spell/&ShillelaghDescription	Tworzy magiczną pałkę, której ataki są magiczne i używają cechy czarowania zamiast siły.
+Spell/&HeatMetalTitle	Rozgrzanie metalu
+Spell/&HeatMetalDescription	Metalowa zbroja celu rozgrzewa się do czerwoności, zadaje obrażenia od ognia i daje utrudnienie w atakach i testach cech. Co turę możesz akcją dodatkową powtórzyć obrażenia.
+Spell/&MoonBeamTitle	Promień księżyca
+Spell/&MoonBeamDescription	Tworzy pionową kolumnę księżycowego światła, która zadaje obrażenia świetliste. Zmiennokształtni mają utrudnienie w rzucie obronnym.
+Spell/&SpikeGrowthTitle	Kolczasty porost
+Spell/&SpikeGrowthDescription	Na obszarze wyrastają kolce i ciernie, które tworzą trudny teren i ranią przy każdym przebytym polu.
+Spell/&CallLightningTitle	Wezwanie błyskawic
+Spell/&CallLightningDescription	Przywołuje burzową chmurę, z której możesz wezwać pionową błyskawicę zadającą celom 3K10 obrażeń od elektryczności. Co turę możesz akcją wezwać kolejną.
+Spell/&ConjureFeyTitle	Przywołanie baśniowej istoty
+Spell/&ConjureFeyDescription	Przywołuje baśniową istotę o skali wyzwania od 1 do 6, która walczy u twojego boku. Jeśli stracisz koncentrację, zostaje, ale staje się wroga.
+Spell/&WallOfThornsTitle	Ściana cierni
+Spell/&WallOfThornsDescription	Tworzy ścianę twardych, ostrych jak igły cierni, która rani i spowalnia każde stworzenie w środku.
+Spell/&WallOfThornsLineTitle	Ściana cierni (linia)
+Spell/&WallOfThornsRingTitle	Ściana cierni (pierścień)
+Spell/&VenomousSpikeTitle	Jadowity kolec
+Spell/&VenomousSpikeDescription	Kościany kolec, który przebija i zatruwa cel.
+Spell/&ConjureMinorElementalsWindSnake	Przywołujesz jednego wietrznego węża (SW 2)
+Spell/&ConjureMinorElementalsFireJesters	Przywołujesz dwa ogniste błazny (SW 1)
+Spell/&ConjureMinorElementalsSkarnGhoul	Przywołujesz jednego skarnowego ghula (SW 2)
+Monster/&CrimsonSpiderling_Title	Mały szkarłatny pająk
+Monster/&CrimsonSpiderling_Description	Niewielki, przynajmniej w porównaniu z innymi, szkarłatny pająk.
+Monster/&FeyWolf_Title	Baśniowy wilk
+Monster/&FeyWolf_Description	Ogromny i potężny wilk, spotykany tylko w najgłębszych i najstarszych lasach Solasty.
+Spell/&ConjureFeyDryad_Title	Przywołanie baśniowej istoty: driada
+Spell/&ConjureFeyWolf_Title	Przywołanie baśniowej istoty: wilk
+Spell/&ConjureFeyHag_Title	Przywołanie baśniowej istoty: zielona wiedźma
+Spell/&ConjureFeyBear_Title	Przywołanie baśniowej istoty: niedźwiedź
+Spell/&ConjureFeyApe_Title	Przywołanie baśniowej istoty: małpa
+Spell/&ConjureFeyEagle_Title	Przywołanie baśniowej istoty: orzeł
+Monster/&FeyEagle_Title	Baśniowy orzeł
+Monster/&FeyEagle_Description	Ogromny i potężny orzeł, spotykany tylko w najgłębszych i najstarszych lasach Solasty.
+Monster/&FeyBear_Title	Baśniowy niedźwiedź
+Monster/&FeyBear_Description	Stary i potężny niedźwiedź, spotykany tylko w najgłębszych i najstarszych lasach Solasty.
+Monster/&MutatedMonster_Generic_Description	To stworzenie zostało jakoś zmienione magią, przez co stało się brutalniejsze i groźniejsze niż dawniej.
+Monster/&Ape_Title	Goryl
+Monster/&Ape_Description	Duża, silna małpa, typowa dla dżungli Starego Imperium.
+Monster/&GiantApe_Title	Olbrzymia małpa
+Monster/&GiantApe_Description	Ta potworna małpa jest znacznie większa i twardsza od zwykłej.
+Monster/&MutatedGiantApe_Title	Zmutowana olbrzymia małpa
+Monster/&MutatedGiantApe_Description	Zmutowana wersja olbrzymiej małpy, niewiarygodnie silna i zdolna do regeneracji.
+Monster/&Dryad_Title	Driada
+Monster/&Dryad_Description	Baśniowa istota typowa dla lasów i dżungli Solasty.
+Monster/&BadlandsDryad_Title	Driada z Jałowych Ziem
+Monster/&BadlandsDryad_Description	Dziwna i potężna driada, zapewne zmieniona chaotyczną magią Jałowych Ziem.
+Monster/&MutatedDryad_Title	Zmutowana driada
+Monster/&MutatedDryad_Description	Ta driada przeszła najwyraźniej potworne mutacje.
+Monster/&StoneGolem_Title	Kamienny golem
+Monster/&StoneGolem_Description	Magiczny konstrukt o ogromnej odporności i sile.
+Monster/&ClayGolem_Description	Magiczny konstrukt o ogromnej odporności i sile.
+Monster/&IronGolem_Description	Magiczny konstrukt o ogromnej odporności i sile.
+Monster/&ClayGolem_Title	Gliniany golem
+Monster/&IronGolem_Title	Żelazny golem
+Monster/&Roc_Title	Rok
+Monster/&Roc_Description	Olbrzymi ptak, który mógłby połknąć humanoida średniej wielkości. Pewnie kolejne monstrum zrodzone z Kataklizmu.
+Monster/&WightLord_Title	Pan upiorów
+Monster/&WightLord_Description	Potężny upiór, przyzwyczajony do światła dziennego.
+Monster/&MinotaurElite_Title	Elitarny minotaur
+Monster/&Bulette_Title	Bulette
+Monster/&Bulette_Description	Zwany też piaskowym rekinem, potrafi ryć pod stopami i dosłownie odgryźć nogi.
+Monster/&Mummy_Description	Pradawni żołnierze lub kapłani zaginionej cywilizacji, wciąż owinięci w całuny. Ci nieumarli strzegą świętych miejsc, a czasem służą mistrzowi nekromancji.
+Monster/&MummyLord_Title	Pan mumii
+Monster/&MummyLordTitle	Pan mumii
+Monster/&MummyLord_Description	Te niezwykle potężne mumie były niegdyś królami lub arcykapłanami i zachowały znacznie więcej dawnej mocy i umysłu niż zwykłe mumie.
+Monster/&MummyLordDescription	Potężny czarujący nieumarły, bardzo trudny do zabicia.
+Monster/&GiantCrow_Title	Olbrzymia wrona
+Monster/&GiantCrow_Description	Ogromny ptak, na tyle agresywny, by atakować zagrożenia wielkości człowieka.
+Monster/&GiantMerchantTitle	Gartok
+Monster/&DLC1_Complex_Trained_Wolf_Title	Tresowany wilk
+Monster/&DLC1_Complex_Trained_Wolf_Description	Bojowy wilk wytresowany przez straż kompleksu.
+Monster/&DLC1_Complex_Trained_Direwolf_Title	Tresowany straszliwy wilk
+Monster/&DLC1_Complex_Trained_Direwolf_Description	Straszliwy wilk wytresowany przez straż kompleksu.
+Monster/&Mutated_Direwolf_Title	Zmutowany straszliwy wilk
+Monster/&Mutated_Direwolf_Description	Straszliwy wilk zmutowany magią, agresywniejszy i groźniejszy od zwykłego.
+Monster/&Mutated_Bulette_Title	Zmutowany bulette
+Monster/&Mutated_Bulette_Description	Ten bulette to kolejna hybryda z ohydnych eksperymentów w tajnym ośrodku i oczywiście jest jeszcze gorszy od zwykłego.
+Monster/&Oni_Regeneration_Description	Oni regenerują 10 PW na rundę, gdy mają co najmniej 1 PW.
+Monster/&Mutated_Zombie_Title	Zmutowany zombi
+Monster/&Mutated_Zombie_Description	Wygląda na to, że nieumarli też bywają mutantami.
+Monster/&MutatedGiantApe_Regeneration_Title	Regeneracja zmutowanej olbrzymiej małpy
+Monster/&MutatedGiantApe_Regeneration_Description	Zmutowane olbrzymie małpy regenerują 5 PW na turę, chyba że zrani je kwas.
+Monster/&MutatedBear_Regeneration_Title	Regeneracja zmutowanego niedźwiedzia
+Monster/&MutatedBear_Regeneration_Description	Zmutowane niedźwiedzie regenerują 2 PW na turę.
+Monster/&ShamblingMound_Title	Kroczący kopiec
+Monster/&ShamblingMound_Description	Ogromna, żywa roślina.
+Monster/&FeyApe_Title	Baśniowa małpa
+Monster/&FeyApe_Description	Ogromna i potężna małpa, spotykana tylko w najgłębszych i najstarszych lasach Solasty.
+Monster/&GreenHag_Title	Zielona wiedźma
+Monster/&GreenHag_Description	Baśniowa czarownica, która potrafi zmieniać wygląd i znikać w mroku nocy.
+Monster/&DryadQueen_Title	Królowa driad
+Monster/&Werebear_Title	Królowa driad
+Monster/&DryadQueen_Description	Duża i potężna driada, która najwyraźniej przewodzi gromadzie pomniejszych driad.
+Monster/&Werebear_Description	Duża i potężna driada, która najwyraźniej przewodzi gromadzie pomniejszych driad.
+Monster/&Golem_Description	Golemy to konstrukty tworzone przez potężnych czarodziejów jako strażnicy i słudzy. Są odporne na magię i większość zwykłej broni.
+Monster/&InvisibleStalker_Title	Niewidzialny tropiciel
+Monster/&InvisibleStalker_Description	Żywiołak, którego można przywołać, by służył panu, często po to, żeby kogoś zabić.
+Monster/&Mutated_Troll_Title	Zmutowany troll
+Monster/&Mutated_Troll_Description	Ten mutant wyraźnie różni się od zwykłych trolli i niemal na pewno jest groźniejszy.
+Monster/&Redeemer_Juggernaut_Title	Moloch
+Monster/&Redeemer_Juggernaut_Description	Ten gigantyczny odkupiciel stoi bez wątpienia na szczycie łańcucha pokarmowego swojej rodziny.
+Monster/&Swamp_Hag_Title	Bagienna wiedźma
+Monster/&Swamp_Hag_Description	Zwyrodniała baśniowa istota, która w mroku bagien nauczyła się magii tajemnej.
+Monster/&SmartGiant_Description	Ten olbrzym wzgórzowy wydaje się mądrzejszy niż przeciętny. A właściwie dużo mądrzejszy.
+Monster/&BadlandsApe_Title	Małpa z Jałowych Ziem
+Monster/&BadlandsApe_Description	Bardzo duża małpa, którą pokolenia życia na Jałowych Ziemiach uczyniły jeszcze groźniejszą.
+Monster/&Oni_Title	Oni
+Monster/&Oni_Description	Nieużywane
+Monster/&BadlandsOni_Description	Nieużywane
+Monster/&BadlandsOni_Title	Oni z Jałowych Ziem
+Monster/&MutatedMinotaur_Regeneration_Description	Zmutowany minotaur regeneruje 10 punktów wytrzymałości na turę.
+Monster/&MutatedMinotaur_Title	Zmutowany minotaur
+Monster/&MutatedMinotaur_Description	Ogromny minotaur, przemieniony okropnymi eksperymentami.
+Spell/&EldritchBlastTitle	Nadnaturalny podmuch
+Spell/&EldritchBlastDescription	Wystrzel we wroga promień trzaskającej energii jako dystansowy atak czarem. Przy trafieniu zadaje 1K10 obrażeń od mocy.
+Spell/&HellishRebukeTitle	Piekielna nagana
+Spell/&HellishRebukeDescription	Gdy zrani cię stworzenie w zasięgu, możesz użyć reakcji, aby zadać mu obrażenia od ognia.
+Spell/&MaledictionTitle	Klątwa
+Spell/&MaledictionDescription	Dopóki trwa czar, każde twoje trafienie celu zadaje dodatkowe 1K6 magicznych obrażeń tego samego typu co atak.
+Spell/&ViciousMockeryTitle	Złośliwa drwina
+Spell/&ViciousMockeryDescription	Zasyp widoczne stworzenie potokiem magicznie wzmocnionych obelg. Musi zdać rzut obronny na Mądrość, inaczej otrzymuje obrażenia psychiczne i ma utrudnienie w następnym ataku. Efekt trwa do końca jego następnej tury.
+Spell/&HilarityTitle	Wesołość
+Spell/&HilarityDescription	Wybierz jeden cel. Pada ze śmiechu, jest powalony i obezwładniony i otrzymuje obrażenia psychiczne, dopóki na końcu którejś swojej tury nie zda rzutu obronnego lub czar się nie skończy.
+Spell/&DreadfulOmenTitle	Straszny omen
+Spell/&DreadfulOmenDescription	Szepczesz straszne słowa, które wywołują u wrogów ogromną udrękę. Po nieudanym rzucie obronnym na Mądrość otrzymują obrażenia psychiczne i są przerażeni do końca swojej następnej tury, więc uciekają od ciebie jak najdalej. Po sukcesie otrzymują połowę obrażeń i nie są przerażeni.
+Spell/&PurifyFoodDescription	Cała niemagiczna żywność w kuli o promieniu 1 pola zostaje oczyszczona z trucizn i chorób.
+Spell/&ChainLightningDescription	Razi stworzenie błyskawicą, która może przeskoczyć na 3 inne cele w promieniu 6 pól.
+Spell/&ThunderstormTitle	Burza z piorunami
+Spell/&ThunderstormDescription	Tworzysz kulisty wybuch gromu, który zadaje wszystkim obrażenia od dźwięku i elektryczności, a tych, którzy nie zdadzą rzutu obronnego na KON, może oślepić lub ogłuszyć.
+Monster/&Hezrou_Title	Hezrou
+Monster/&Hezrou_Description	Znane z nieznośnego smrodu, te demony brutalną siłą przełamują szeregi wrogów i niszczą ich morale. Silne, ale niezbyt bystre, łatwo dają się manipulować i posyłać na śmierć w służbie potężniejszych demonów.
+Monster/&Marilith_Title	Marilith
+Monster/&Marilith_Description	Te potworne demony mają dość rąk, by dorównać najlepszym szermierzom, i wyrafinowany zmysł taktyczny. Często służą jako oficerowie w armiach otchłani.
+Monster/&StormGiant_Title	Olbrzym burzowy
+Monster/&StormGiant_Description	Istoty ogromnej mocy i samotniczego usposobienia. Olbrzymy burzowe żyją na uboczu i zwykle nie są agresywne, ale kto je rozgniewa, pozna prawdziwe znaczenie słowa „gniew”.
+Monster/&CouatlTitle	Couatl
+Monster/&CouatlDescription	Niebiański pierzasty wąż ze skrzydłami.
+Spell/&DivineWordTitle	Boskie słowo
+Spell/&DivineWordDescription	Wypowiadasz boskie słowo, które nakłada na widocznych wrogów różne negatywne stany zależnie od ich PW. Wygania też wszystkich niebian, żywiołaki, baśniowe istoty i czarty, które nie zdadzą rzutów obronnych.
+Spell/&DivineWordEffectFormsDescription	Od 41 do 50 PW: ogłuchnięcie na 1 minutę\n  Od 31 do 40 PW: ogłuchnięcie i oślepienie na 10 minut\n  Od 21 do 30 PW: oślepienie, ogłuchnięcie i ogłuszenie na 1 godzinę\n  20 PW lub mniej: natychmiastowa śmierć\n  Niebianin, żywiołak, baśniowa istota lub czart: wygnanie
+Spell/&PrismaticSprayTitle	Pryzmatyczny rozprysk
+Spell/&PrismaticSprayDescription	Na każde stworzenie w stożku działa losowo jeden lub dwa promienie (gdy na k8 wypadnie 8) o następujących efektach:
+Spell/&DelayedBlastFireballTitle	Opóźniona kula ognia
+Spell/&DelayedBlastFireballDescription	Tworzy kulę ognia, która z czasem rośnie w siłę i wybucha, gdy stworzenie wejdzie na jej pole lub czar się skończy.
+Spell/&DelayedBlastFireballSpecificDescription	Wybuchająca kula zadaje 12K6 obrażeń od ognia w promieniu 4 pól plus 1K6 za każdą turę koncentracji. Wybuch wywołuje też wejście na jej pole, przerwanie koncentracji (celowe lub nie) albo koniec czasu trwania.
+Spell/&FingerOfDeathTitle	Palec śmierci
+Spell/&FingerOfDeathDescription	Przepuszcza negatywną energię przez stworzenie w zasięgu.
+Spell/&RegenerateTitle	Regeneracja
+Spell/&RegenerateDescription	Dotykiem pobudza naturalną zdolność stworzenia do leczenia.
+Spell/&FireStormTitle	Burza ognia
+Spell/&FireStormDescription	W wybranym miejscu w zasięgu wybucha szeroka ściana huczących płomieni.
+Spell/&GravitySlamTitle	Uderzenie grawitacji
+Spell/&GravitySlamDescription	Zwiększa grawitację i ciska o ziemię wszystkich na wybranym obszarze.
+Spell/&SymbolTitle	Symbol
+Spell/&SymbolDescription	Zapisujesz na powierzchni glif. Gdy wróg zacznie turę na obszarze lub na niego wejdzie, efekt glifu działa w kuli o promieniu 12 pól.
+Spell/&SymbolOfDeathTitle	Symbol śmierci
+Spell/&SymbolOfDeathDescription	Każdy wróg wykonuje rzut obronny na Kondycję i po porażce otrzymuje 10K10 obrażeń nekrotycznych, a po sukcesie połowę.
+Spell/&SymbolOfFearTitle	Symbol strachu
+Spell/&SymbolOfFearDescription	Każdy wróg musi zdać rzut obronny na Mądrość, inaczej jest przerażony i próbuje uciec.
+Spell/&SymbolOfHopelessnessTitle	Symbol beznadziei
+Spell/&SymbolOfHopelessnessDescription	Każdy wróg musi zdać rzut obronny na Charyzmę. Po porażce cel na 1 minutę ogarnia rozpacz i nie może atakować ani używać przeciw nikomu szkodliwych zdolności, czarów i innej magii.
+Spell/&SymbolOfInsanityTitle	Symbol obłędu
+Spell/&SymbolOfInsanityDescription	Każdy wróg musi zdać rzut obronny na Inteligencję. Po porażce cel na 1 minutę popada w obłęd, porusza się chaotycznie i nie może wykonywać akcji.
+Spell/&SymbolOfPainTitle	Symbol bólu
+Spell/&SymbolOfPainDescription	Każdy wróg musi zdać rzut obronny na Kondycję. Po porażce na 1 minutę obezwładnia go potworny ból.
+Spell/&SymbolOfSleepTitle	Symbol snu
+Spell/&SymbolOfSleepDescription	Każdy wróg musi zdać rzut obronny na Mądrość. Po porażce traci przytomność na 10 minut.
+Spell/&DominateMonsterTitle	Dominacja potwora
+Spell/&DominateMonsterDescription	Daje ci kontrolę nad wrogim stworzeniem dowolnego typu.
+Spell/&IncendiaryCloudTitle	Paląca chmura
+Spell/&IncendiaryCloudDescription	Pojawia się kula dymu o promieniu 4 pól. Chmura rani każde stworzenie w środku i co turę oddala się od ciebie, aż do końca czaru lub rozwiania przez umiarkowany wiatr.
+Spell/&PowerWordStunTitle	Słowo mocy: ogłuszenie
+Spell/&PowerWordStunDescription	Przytłacza umysł stworzenia, które ma najwyżej 150 punktów wytrzymałości, i je ogłusza.
+Spell/&SunburstTitle	Rozbłysk słońca
+Spell/&SunburstDescription	W kuli o promieniu 12 pól rozbłyska jaskrawe światło słoneczne. Każde stworzenie, które nie zda rzutu obronnego na Kondycję, otrzymuje obrażenia świetliste i jest oślepione na 1 minutę. Ciemność stworzona na tym obszarze czarem zostaje rozproszona.
+Spell/&SymbolOfStunTitle	Symbol ogłuszenia
+Spell/&SymbolOfStunDescription	Każdy wróg musi zdać rzut obronny na Mądrość, inaczej jest ogłuszony na 1 minutę.
+Spell/&HolyAuraTitle	Święta aura
+Spell/&HolyAuraDescription	Sojusznicy, którzy są w promieniu 6 pól w chwili rzucenia czaru, do jego końca mają ułatwienie we wszystkich rzutach obronnych, a inne stworzenia mają utrudnienie w atakach na nich. Ponadto czart lub nieumarły, który trafi objęte aurą stworzenie atakiem wręcz, musi zdać rzut obronny na Kondycję, inaczej jest oślepiony do końca czaru.
+Spell/&EarthquakeTitle	Trzęsienie ziemi
+Spell/&EarthquakeDescription	Wywołujesz wstrząs sejsmiczny, który przez czas trwania czaru gwałtownie trzęsie ziemią i stojącymi na niej stworzeniami.
+Spell/&MazeTitle	Labirynt
+Spell/&MazeDescription	Wyganiasz widoczne stworzenie w zasięgu do półsfery będącej labiryntem. Cel pozostaje tam przez czas trwania czaru lub do chwili, gdy znajdzie wyjście.
+Monster/&Vrock_Title	Vrock
+Monster/&Vrock_Description	Skrzydlaty demon, który ogłusza strasznym wrzaskiem i zatruwa wrogów zarodnikami.
+Spell/&FeeblemindTitle	Otępienie
+Spell/&FeeblemindDescription	Uderzasz w umysł jednego stworzenia, próbując zniszczyć jego intelekt i osobowość. Cel otrzymuje 4K6 obrażeń psychicznych i wykonuje rzut obronny na Inteligencję. Po porażce jego Inteligencja, Charyzma i Mądrość spadają do 1 i nie może rzucać czarów. Efekty trwają 1 minutę.
+Monster/&DLC3_ScavengerScout_Male_Title	Zbieracz
+Monster/&DLC3_ScavengerScout_Female_Title	Zbieracz
+Monster/&DLC3_ScavengerScout_Male_Description	Członek gildii Zbieraczy: odważny, wszechstronny i biedny.
+Monster/&DLC3_ScavengerScout_Female_Description	Członek gildii Zbieraczy: odważny, wszechstronny i biedny.
+Monster/&Incubus_Title	Inkub
+Monster/&Incubus_Description	Te uwodzicielskie, zmiennokształtne demony to mistrzowie infiltracji i oszustwa.
+Monster/&Succubus_Description	Te uwodzicielskie, zmiennokształtne demony to mistrzowie infiltracji i oszustwa.
+Monster/&Succubus_Title	Sukub
+Monster/&Monster_Spectral_Dragon_Title	Widmowy smok
+Monster/&Monster_Spectral_Dragon_Magister	Smok uwięziony w postaci nieumarłego, o umyśle strzaskanym gniewem i nienawiścią.
+Monster/&PeaksTerror_Title	Postrach szczytów
+Monster/&PeaksTerror_Definition	Brutalne, włochate humanoidy, które małymi grupami przemierzają najodleglejsze góry i polują na każde nieszczęsne stworzenie, jakie napotkają.
+Monster/&PeaksAbomination_Title	Abominacja szczytów
+Monster/&PeaksAbomination_Definition	Te ogromne i brutalne stworzenia są groźniejsze nawet od Postrachów szczytów. Polują na podróżnych i zwierzynę na swoich zimnych, jałowych ziemiach.
+Monster/&Sorak_Kratshar_Title	Kratshar Sorr-Akkathów
+Monster/&Sorak_Kratshar_Description	Soracki mag bitewny, wyszkolony pod fałszywą tożsamością w najlepszych szkołach magii Solasty.
+Spell/&DivineBladeTitle	Boskie ostrze
+Spell/&DivineBladeDescription	Z twojej dłoni wyrasta lśniące ostrze czystej energii. Trafiony cel otrzymuje 6K8 obrażeń świetlistych i musi zdać rzut obronny na Mądrość, inaczej jest ogłuszony do końca swojej następnej tury.
+Monster/&Glabrezu_Title	Glabrezu
+Monster/&Glabrezu_Description	Niszczycielskie w walce glabrezu najbardziej kochają jednak deprawować. Przebiegły umysł i wielka charyzma pozwalają im kusić ofiary i prowadzić je do zguby.
+Monster/&WhiteDragon_Title	Biały smok
+Monster/&WhiteDragon_Description	Białe smoki to typowe zdziczałe smoki północy. Żyją na mroźnych ziemiach i żywią się wszystkim, co żyje.
+Monster/&Vrockling_Title	Młody vrock
+Monster/&Vrockling_Description	Małe potomstwo skrzydlatego demona.
+Monster/&Sessroth_Regeneration_Title	Demoniczna regeneracja
+Monster/&Sessroth_Regeneration_Description	Sessroth Arcygrabieżca regeneruje 15 PW na turę, chyba że zranią go obrażenia świetliste.
+Monster/&TundraTiger	Tygrys z tundry
+Monster/&TundraTigerDescription	Duża bestia przyzwyczajona do surowych warunków północnej Solasty.
+Monster/&MelekTitle	Melek
+Monster/&MelekDescription	Niebiański anioł.
+Monster/&KutkartalTitle	Kutkartal
+Monster/&KutkartalDescription	Niebiański orzeł.
+Spell/&ConjureCelestialCouatlTitle	Przywołanie couatla
+Spell/&ConjureCelestialCouatlDescription	Przywołuje couatla do twojej sfery.
+Spell/&ConjureCelestialMelekTitle	Przywołanie meleka
+Spell/&ConjureCelestialMeleklDescription	Przywołuje meleka do twojej sfery.
+Spell/&ConjureCelestialKutkartalTitle	Przywołanie kutkartala
+Spell/&ConjureCelestialKutkartalDescription	Przywołuje kutkartala do twojej sfery.
+Monster/&Bulette_Snow_Title	Śnieżny bulette
+Monster/&Bulette_Snow_Description	Straszny drapieżnik lodowych krain Śnieżnego Sojuszu, który potrafi ryć w lodzie i rozrywać każdą zbroję.
+Monster/&PolarBear_Title	Niedźwiedź polarny
+Monster/&PolarBear_Description	Typowa bestia Śnieżnego Sojuszu. To dzikie zwierzę zaciekle atakuje każdego, kto wejdzie na jego teren.
+Monster/&IceGolem_Title	Lodowy golem
+Monster/&IceGolem_Description	Niezwykle potężny konstrukt starszy niż Imperium Manacalonu, pozostawiony, by błąkał się po krainach północy.
+Monster/&AncientRemorhaz_Regeneration_Description	Prastary remorhaz regeneruje 12 PW na turę, chyba że zranią go obrażenia nekrotyczne.
+Monster/&Ancient_Remorhaz_Title	Prastary remorhaz
+Monster/&Ancient_Remorhaz_Description	To stworzenie jest legendą Śnieżnego Sojuszu. Od pokoleń przemierza Wielką Biel i pożarło już niezliczonych wędrowców.
+Monster/&FeralDragonGreen_Title	Zdziczały zielony smok
+Monster/&FeralDragon_Description	Zwyrodniałe smoki, wyklute z jaj skażonych podczas Kataklizmu lub urodzone bez rodziców. Są agresywne, a przy tym znacznie mniej inteligentne i potężne niż zdrowe smoki.
+Monster/&FeralDragonRed_Title	Zdziczały czerwony smok
+Monster/&SorakHarasser_Title	Nękacz Sorr-Akkathów
+Monster/&SorakHarasser_Description	Straszny szpieg i zabójca, rozwinięta forma sorackiego zabójcy.
+Monster/&SorakDevastator_Title	Soracki niszczyciel
+Monster/&SorakDevastator_Description	Niszczyciel, abominacja zrodzona ze zmieszania krwi Soraków i demonów, to straszny przeciwnik w walce wręcz.
+Monster/&DLC3_Sorr-Tarr_Avatar_Title	Awatar Sorr-Tarra
+Monster/&DLC3_Sorr-Tarr_Avatar_Description	Półbóg zesłany przez samego Sorr-Tarra do Krainy Demonów, aby was zabić!
+Monster/&DLC3_Arcanist_Title	Mag bitewny
+Monster/&DLC3_Arcanist_Description	Ten czarodziej to wyznawca Arivada wyszkolony na maga szturmowego.
+Monster/&Hezrou_Small_Title	Pomniejszy hezrou
+Monster/&Hezrou_Small_Description	Mały hezrou, pewnie osłabiony za karę przez rozgniewanego potężniejszego czarta.
+Monster/&DLC3_HezrouGeneral_Title	Król Trucizny
+Monster/&DLC3_HezrouGeneral_Description	Hezrou, który zdołał zdobyć tytuł generała w armii Sessrotha, wraz z przydomkiem od swojego ulubionego sposobu zabijania wrogów.
+Monster/&DemonGeneral_Regeneration_Title	Mroczna regeneracja
+Monster/&DemonGeneral_Regeneration_Description	Generałowie demonów regenerują 5 PW na turę w ciemności lub słabym świetle, chyba że zranią ich obrażenia świetliste.
+Monster/&Hjalmar_Title	Hjalmar Mściwe Serce
+Monster/&Sorr-Akkath_TemplarTitle	Templariusz Sorr-Akkathów
+Monster/&Sorr-Akkath_TemplarDescription	Rodzaj potężnego sorackiego wojownika
+Monster/&Sorr-Akkath_SlayerTitle	Zabijaka Sorr-Akkathów
+Monster/&Sorr-Akkath_SlayerDescription	Rodzaj zabójcy Sorr-Akkathów
+Monster/&Sorr-Akkath_Priest_of_Sorr-TarrTitle	Kapłan Sorr-Tarra
+Monster/&Sorr-Akkath_Priest_of_Sorr-TarrDescription	Rodzaj mrocznego sorackiego kapłana
+Monster/&Sorr-Akkath_Archpriest_of_Sorr-TarrTitle	Arcykapłan Sorr-Tarra
+Monster/&Sorr-Akkath_Archpriest_of_Sorr-TarrDescription	Potężny soracki arcykapłan
+Monster/&IceElemental_Title	Żywiołak lodu
+Monster/&IceElemental_Description	Stworzenie z czystego lodu, ożywione magicznymi siłami, które utrzymują też jego niezwykle niską temperaturę.
+Spell/&SpellWardTitle	Ochrona przed czarami
+Spell/&SpellWardDescription	Tworzy ruchomą kulę, której nie przenikną czary wrogów rzucane z zewnątrz.
+Spell/&AnimalShapesTitle	Zwierzęce postacie
+Spell/&AnimalShapesDescription	Zmienia inne stworzenia w bestie na jeden dzień.
+Monster/&DLC3_Venerable_WhiteDragon_Title	Wielki biały smok
+Monster/&DLC3_Venerable_WhiteDragon_Description	Wielki i przerażający biały smok. Kto wie, ile ma lat?
+Monster/&Knight_Title	Rycerz
+Monster/&Knight_Description	Rycerze ślubują służbę władcom lub zakonom. To zaciekli wojownicy oddani sprawie, w którą wierzą.
+Monster/&DLC3_MasterArcanist_Title	Mistrz magii
+Monster/&DLC3_MasterArcanist_Description	Mistrz magii i dawny królewski doradca, który popadł w niełaskę, a dziś służy mrocznym celom i deprawuje napotkanych ludzi o słabej woli.
+Monster/&SorakDevastatorTitle	Niszczyciel Sorr-Akkathów
+Monster/&SorakDevastatorDescription	Choć podobne do abominacji, niszczyciele są jeszcze groźniejsze!
+Spell/&FireStormSessrothTitle	Burza ognia Sessrotha
+Spell/&FireStormSessrothDescription	Burza huczących płomieni uderza w każdego wroga na obszarze.
+Spell/&HellishRebukeTieflingTitle	Piekielna nagana diablęcia
+Spell/&HellishRebukeTieflingDescription	Gdy zrani cię stworzenie w zasięgu, możesz użyć reakcji, aby zadać mu obrażenia od ognia. Ta diablęca wersja czaru jest silniejsza od zwykłej, ale nie może używać wyższej komórki czaru do zwiększenia obrażeń.
