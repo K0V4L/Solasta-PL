@@ -1999,8 +1999,8 @@ Equipment/&DLC1_Equipment_Quest_Forge_01_Receipt_Title	Pokwitowanie od Henrika
 Equipment/&DLC1_Equipment_Quest_Forge_01_Receipt_Description	Zapieczętowany papier, który potwierdza, że Henrik otrzymał od Teleriena paczkę mięsa.
 Equipment/&DLC1_Equipment_Quest_Mask_01_Amulet_Title	Amulet Kuźni
 Equipment/&DLC1_Equipment_Quest_Mask_01_Amulet_Description	Stalowy amulet z wyrytym kowadłem.
-Equipment/&DLC1_Equipment_Quest_Mask_03_Letter_Title	List od Samko do Cafraina
-Equipment/&DLC1_Equipment_Quest_Mask_03_Letter_Description	Samko Flint poprosiła o zaniesienie tego listu swojemu przyjacielowi Cafrainowi do gospody Wesoły Remorhaz w Caer Hyfryd.
+Equipment/&DLC1_Equipment_Quest_Mask_03_Letter_Title	List od Samko do Cafrain
+Equipment/&DLC1_Equipment_Quest_Mask_03_Letter_Description	Samko Flint poprosiła o zaniesienie tego listu swojej przyjaciółce Cafrain do gospody Wesoły Remorhaz w Caer Hyfryd.
 Equipment/&DLC1_ShamblingMoundHead_Title	Głowa kroczącego kopca
 Equipment/&DLC1_ShamblingMoundHead_Description	Ta drewniana głowa to chyba część kroczącego kopca zabitego niedaleko kwatery Rebelii. Może mieć dla kogoś jakąś wartość.
 Equipment/&DLC1_Equipment_Quest_Forge_04_Letter_Title	List od Teleriena
@@ -2975,7 +2975,7 @@ Equipment/&DLC3_Document_Clue_ElvenSettlements_05_Description	Księga pełna lic
 Equipment/&DLC3_Document_Draconic_Title	Smoczy dziennik
 Equipment/&DLC3_Document_Draconic_Description	Ta księga zawiera mnóstwo tekstów i schematów. Dotyczy chyba Małych Bram Manacalonu, ale wszystko napisano po smoczemu i z terminami technicznymi, których nie rozumiecie. Ktoś z odpowiednią wiedzą, jak Violet Goodcheer, mógłby z niej skorzystać, ale na pewno nie wy.
 Equipment/&DLC3_Gallivan_Clue_Item_05_Title	Ocena oficerów
-Equipment/&DLC3_Gallivan_Clue_Item_05_Description	Odręczne notatki generała Blunta.
+Equipment/&DLC3_Gallivan_Clue_Item_05_Description	Odręczne notatki generał Blunt.
 Equipment/&DLC3_Gallivan_Clue_Item_05_Content	Notatki dla kapitana Ashdowna o podległych mu oficerach.\n  Porucznik Denila Highspirit: wiem, że Einareum na krótko ją uwięziło i przesłuchało, ale została oczyszczona. Myślę, że jest po prostu ambitna i arogancka. Mimo to jest zdolnym i skutecznym żołnierzem. Powinna jednak dowodzić własną kompanią, zamiast przepychać się z rywalami, zwłaszcza gdy ponad wszystko potrzebujemy jedności.\n  Podporucznik Zarmir Ortus jest nieobliczalny. Świetny wojownik, ale nie można na nim polegać. Pije, lubi uciechy i nie jest żołnierzem z serca. Powiedzmy, że dobry na polu bitwy, ale zły na szkoleniu.\n  Lord Synatir jest i miękki, i arogancki. Stopień zawdzięcza zapewne koneksjom.\n  Chorąży Jaden Greyhouse: miękki, myślami jest w domu z narzeczoną, a nie tu, na froncie.\n  Starszy szeregowy Hillsborough: jak dotąd niczym się nie wyróżniła. Miejmy nadzieję, że jest coś warta.
 Equipment/&DLC3_Gallivan_Clue_Item_06_Title	Lista zakupów
 Equipment/&DLC3_Gallivan_Clue_Item_06_Description	Kartka z życzeniami oficerów i komentarzami kwatermistrza.
@@ -3049,9 +3049,9 @@ Equipment/&DLC3_WhiteCity_Lore_IsridLetter_Content01	Drodzy przyjaciele,\n  \n  
 Equipment/&DLC3_WhiteCity_Lore_TrappersFamily_Title	List od Helgi
 Equipment/&DLC3_WhiteCity_Lore_TrappersFamily_Description	Notatka napisana przez Helgę Strongbow.
 Equipment/&DLC3_WhiteCity_Lore_TrappersFamily_Content01	Drodzy przyjaciele,\n  \n  nie wiem, jak wam dziękować za uratowanie mnie i mojego syna przed pewną śmiercią. W każdej chwili opłakuję Snorriego i wiem, że byłby wdzięczny za to, co zrobiliście dla naszej rodziny.\n  Na pewno byście się polubili.\n  \n  Przyjmijcie to proszę w dowód wdzięczności. Wyłowiliśmy to kilka dni temu, ale mam silne przeczucie, że wam przyda się bardziej niż mnie.\n  Oby nasze drogi jeszcze się skrzyżowały.\n  \n  Helga
-Equipment/&DLC3_WhiteCity_Lore_GeneralBlunt_Title	List od generała Blunta
-Equipment/&DLC3_WhiteCity_Lore_GeneralBlunt_Description	Notatka napisana przez generała Blunta.
-Equipment/&DLC3_WhiteCity_Lore_GeneralBlunt_Content01	Raz jeszcze dziękuję za pomoc. Wiedziałem, że mogę wam ufać. Dokonaliście właściwego wyboru. Nasza armia nie może sobie pozwolić na trzymanie zdrajców.\n  \n  Przyjmijcie to w dowód uznania. To część zbroi, którą kilka tygodni temu zdjąłem z ciała gallivańskiego generała, ale nie bardzo wiedziałem, co z nią zrobić.\n  Mam nadzieję, że przyda się wam w misji.\n  \n  Generał Blunt
+Equipment/&DLC3_WhiteCity_Lore_GeneralBlunt_Title	List od generał Blunt
+Equipment/&DLC3_WhiteCity_Lore_GeneralBlunt_Description	Notatka napisana przez generał Blunt.
+Equipment/&DLC3_WhiteCity_Lore_GeneralBlunt_Content01	Raz jeszcze dziękuję za pomoc. Wiedziałam, że mogę wam ufać. Dokonaliście właściwego wyboru. Nasza armia nie może sobie pozwolić na trzymanie zdrajców.\n  \n  Przyjmijcie to w dowód uznania. To część zbroi, którą kilka tygodni temu zdjęłam z ciała gallivańskiego generała, ale nie bardzo wiedziałam, co z nią zrobić.\n  Mam nadzieję, że przyda się wam w misji.\n  \n  Generał Blunt
 Equipment/&DLC3_WhiteCity_Lore_CaptainAshdown_Title	List od kapitana Ashdowna
 Equipment/&DLC3_WhiteCity_Lore_CaptainAshdown_Description	Notatka napisana przez kapitana Ashdowna.
 Equipment/&DLC3_WhiteCity_Lore_CaptainAshdown_Content01	Raz jeszcze dziękuję za pomoc. Wiedziałem, że mogę wam ufać. Dokonaliście właściwego wyboru. Nasza armia naprawdę potrzebowała odnowy, jeśli mamy kiedykolwiek wygrać tę wojnę.\n  \n  Przyjmijcie to w dowód uznania. To część zbroi, którą kilka tygodni temu zdjąłem z ciała gallivańskiego generała, ale nie bardzo wiedziałem, co z nią zrobić.\n  Mam nadzieję, że przyda się wam w misji.\n  \n  Kapitan Ashdown
@@ -3065,7 +3065,7 @@ Equipment/&DLC3_Document_BericLetter_Content02b	Obawiam się, że to może skło
 Equipment/&DLC3_Document_BericLetter_Content03	Drodzy przyjaciele, dostałem wiadomość od komendanta Milesa z Posterunku Highrock. Pisze, że rozpracowaliście soracką siatkę, która łączyła kwatermistrza Zbieraczy imieniem Hector ze szpiegiem wśród jego ludzi.
 Equipment/&DLC3_Document_BericLetter_Content03b	To znaczy, że mimo zmasowanego ataku na Caer Cyflen Sorr-Akkathowie wciąż mają uśpionych agentów w całych Wschodnich Królestwach.
 Equipment/&DLC3_Document_BericLetter_Content03c	Tak trzymajcie. Każda ujawniona operacja to kolejny cios w ich nikczemne plany. \n  Niech was prowadzi Einar!\n  \n  Marszałek Beric Sunblaze
-Equipment/&DLC3_Document_BericLetter_Content04	Drodzy przyjaciele, dotarły do mnie wieści o wydarzeniach na froncie między Gallivanem a Śnieżnym Sojuszem. Poznałem generała Blunta, ale nie kapitana Ashdowna. Przykro mi, że sprawy musiały się tak potoczyć, ale ufam, że dokonaliście właściwego wyboru. Najważniejsze, że zdobyliście poparcie Itainen Vartmerkint.
+Equipment/&DLC3_Document_BericLetter_Content04	Drodzy przyjaciele, dotarły do mnie wieści o wydarzeniach na froncie między Gallivanem a Śnieżnym Sojuszem. Poznałem generał Blunt, ale nie kapitana Ashdowna. Przykro mi, że sprawy musiały się tak potoczyć, ale ufam, że dokonaliście właściwego wyboru. Najważniejsze, że zdobyliście poparcie Itainen Vartmerkint.
 Equipment/&DLC3_Document_BericLetter_Content04b	Cieszą mnie też szkody, jakie wyrządziliście pionkom Sorr-Akkathów w armiach Gallivanu. \n  Wciąż mocno podejrzewamy, że tamtejszą rodzinę królewską podmieniono, i nie wiemy, gdzie więziony jest prawdziwy król, Jornalas IV. \n  Trwajcie w świetle! Marszałek Beric Sunblaze
 Equipment/&DLC3_Document_BericLetter_Content05	Drodzy przyjaciele, słyszałem o waszych przygodach w elfickich osadach Śnieżnego Sojuszu. \n  Znów odkryliście Soraków, którzy przenikali do wpływowych osób i snuli misterne plany, by manipulować naszymi sprzymierzeńcami. \n  Mam nadzieję, że wasze śledztwo w sprawie demonów dobrze się posuwa.
 Equipment/&DLC3_Document_BericLetter_Content05b	My ponieśliśmy na południu porażkę: kompania najemników zaskoczyła nasze wojska. Świadczy to jednak, że Gallivan ma kłopoty ze zbieraniem własnych ludzi. \n  \n  Przegraliśmy bitwę, nie wojnę. Trwajcie w świetle! Marszałek Beric Sunblaze
