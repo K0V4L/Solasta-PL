@@ -1,0 +1,1246 @@
+Screen/&AbilityScoreBonusDescription	Premia do tej cechy wynikająca z dotychczasowych wyborów.
+Screen/&AbilityScoreBonusEditableDescription	Premia do wartości tej cechy. Możesz ją zmienić, wydając pozostałe punkty.
+Screen/&AbilityScoresAssignTitle	Przeciągnij wyniki rzutów na pola cech albo przydziel je automatycznie.
+Screen/&AbilityScoresEditPointsTitle	Zmień wyniki, wydając pozostałe punkty.
+Screen/&AbilityScoresMethodTitle	Wybierz sposób ustalania cech
+Screen/&AbortCreationDescription	Przerywa tworzenie postaci.
+Screen/&AbortLevelUpDescription	Przerywa awans postaci.
+Screen/&AbortTitle	Anuluj
+Screen/&CancelTitle	Anuluj
+Screen/&EditorCaptionCancelButtonTitle	Anuluj
+Screen/&GamepadHintCancel	Anuluj
+Screen/&CaptionAbortTitle	Anuluj
+Screen/&ActiveQuestsFormatPlural	Aktywne zadania drużyny: {0}.
+Screen/&ActiveQuestsFormatSingle	Drużyna ma jedno aktywne zadanie.
+Screen/&AddCharacterDescription	Dodaje postać z listy twoich postaci.
+Screen/&AddCharacterTitle	Dodaj postać
+Screen/&AddNewClassTitle	Dodaj nową klasę
+Screen/&AnswerChoiceTitle	Wybierz odpowiedź
+Screen/&AscendDescription	Podnieś płaszczyznę poziomą o jedno pole.
+Screen/&AttackDamageDescription	Obrażenia zadawane przez ten atak po trafieniu.
+Screen/&AttackDamageTitle	obr.
+Screen/&AttackRollFooterTitle	Atak
+Screen/&AttackToHitDescription	Premia dodawana do rzutów k20 na trafienie tym atakiem.
+Screen/&AttackToHitTitle	do trafienia
+Screen/&AttunableItemsTitle	Przedmioty, do których można się dostroić.
+Screen/&AttunableItemsWarningFormat	{0}: osiągnięto limit dostrojonych przedmiotów ({1}).
+Screen/&AttunementExecutedWarningDescription	Usuń dostrojenie do tego przedmiotu, aby dostroić się do innego.
+Screen/&AttunementExecutedWarningTitle	{0}: osiągnięto limit dostrojeń podczas tego odpoczynku.
+Screen/&AttunementRemoveTitle	Usuń
+Screen/&AvailableSlotsDescription	Liczba czarów tego poziomu, które możesz rzucić. Komórki możesz użyć także do czaru niższego poziomu, co może wzmocnić jego efekt.
+Screen/&AvailableSlotsTitle	Dostępne komórki:
+Screen/&BackgroundFeaturesTitle	Zdolności z przeszłości
+Screen/&BackgroundHeaderTitle	Przeszłość
+Screen/&BackTitle	Wstecz
+Screen/&GamepadHintBack	Wstecz
+Screen/&BattleIntroTitle	Rozpoczyna się walka!
+Screen/&BattleVictoryTitle	Zwycięstwo!
+Screen/&BonusAttackTitle	Dodatkowy atak
+Screen/&CaptionProceedDescription	Wykonaj akcję, chociaż jest niekompletna.
+Screen/&CaptionProceedTitle	Wykonaj
+Screen/&EncounterProceedButtonTitle	Wykonaj
+Screen/&LegalProceedTitle	Wykonaj
+Screen/&CastLightButtonDescription	Rzuć sztuczkę Światło (lub podobną, np. Trzymanie płomienia) na trzymany przedmiot, a jeśli go nie masz, na pancerz.
+Screen/&ChanelDivinityRecoveredDescription	Odnowiono wszystkie użycia Przywołania Boskości.
+Screen/&CharacterInformationTitle	Postać
+Screen/&CharacterInfoTitle	Informacje o postaci
+Screen/&CharacterInspectionModeBattleAvailableTitle	Postać może wykonać jedną darmową akcję lub akcję ekwipunku na rundę walki.
+Screen/&CharacterInspectionModeBattleSpentTitle	Postać wykorzystała darmową akcję lub akcję ekwipunku w tej rundzie walki.
+Screen/&CharacterInspectionModeSelectCarriedItemTitle	Wybierz przedmiot, na który zadziała ten efekt.
+Screen/&CharacterInspectionModeSelectEquipedItemTitle	Wybierz założony przedmiot, na który zadziała ten efekt.
+Screen/&CharacterInspectionModeSelectMagicalUnidentifiedItemTitle	Wybierz niezidentyfikowany magiczny przedmiot.
+Screen/&CharacterInspectionModeSelectSpellbookTitle	Wybierz księgę czarów z odpowiednią liczbą pustych stron (co najmniej {0}).
+Screen/&CharacterInspectionModeSelectWeaponNonMagicalTitle	Wybierz niemagiczną broń, na którą zadziała ten efekt.
+Screen/&CharacterInspectionModeSelectWeaponTitle	Wybierz broń, na którą zadziała ten efekt.
+Screen/&CharacterPersonalityDescriptionTitle	Osobowość postaci decyduje o jej zachowaniu w scenach fabularnych. Niektóre cechy zmieniają kwestie dialogowe, a inne otwierają nowe ścieżki rozmów i sprawiają, że postać odgrywa rolę zgodną ze swoim usposobieniem.
+Screen/&CharacterPersonalityBackgroundAlignementDescription	Podczas tworzenia postaci wybrana przeszłość i charakter dają dostęp do określonych cech osobowości, dzięki którym możesz wpłynąć na zachowanie postaci w scenach fabularnych.
+Screen/&CharactersManagementTitle	Zarządzanie postaciami
+Screen/&ChooseFeatureDescription	Musisz wybrać jedną z opcji.
+Screen/&ChooseFeatureTitle	Wybierz:
+Screen/&ClassDeityDescription	Bóstwo, za którym podąża postać. W niektórych przypadkach wybór jest obowiązkowy.
+Screen/&ClassDeityTitle	Bóstwo
+Screen/&ClassFeaturesTitle	Zdolności klasowe
+Screen/&ClassHeaderTitle	Klasa
+Screen/&ClassHitDiceDescription	Kości rzucane na każdym poziomie, aby określić punkty wytrzymałości, a także odzyskać utracone.
+Screen/&ClassHitDiceTitle	Kości Wytrzymałości
+Screen/&ClassOrMarkerTitle	LUB
+Screen/&ClassSelectionTitle	Wybierz klasę
+Screen/&ClearFiltersTitle	Wyczyść filtry
+Screen/&CloseTitle	Zamknij
+Screen/&CompletedQuestsListTitle	Ukończone zadania
+Screen/&ConfigurationHeaderTitle	Zestawy założonych przedmiotów
+Screen/&ContainerSpaceDescription	Przedmioty zajmują miejsce, a pojemniki (plecaki, sakwy) mieszczą tylko ograniczoną ich ilość.
+Screen/&ContainerWeightDescription	Każdy przedmiot coś waży, a pojemniki wytrzymują tylko określony ciężar.
+Screen/&CraftingAbilityCheckTitle	Test cechy
+Screen/&DialogEditorStateAbilityCheckTitle	Test cechy
+Screen/&CraftingAbortButtonDescription	Przerywa wytwarzanie. Postęp i zużyte składniki przepadają.
+Screen/&CraftingBonusTitle	Premia do wytwarzania: {0}
+Screen/&CraftingDifficultyTitle	Trudność wytwarzania
+Screen/&CraftingEstimatedHoursFormat	Czas potrzebny na wytworzenie przedmiotu (w godzinach): co najmniej {0}.
+Screen/&CraftingIngredientsDescription	Składniki są zużywane w chwili rozpoczęcia wytwarzania.
+Screen/&CraftingIngredientsTitle	Składniki
+Screen/&CraftingInProgressTitle	Rodzaj testu cechy wykonywanego przez postać.
+Screen/&CraftingItemEffectTitle	Właściwości przedmiotu
+Screen/&CraftingNoOptionSelectedTitle	Musisz wybrać jedną z opcji wytwarzania.
+Screen/&CraftingNoSuitableToolTypeDescription	Nikt w drużynie nie ma narzędzi typu: {0}.
+Screen/&CraftingNoSuitableToolTypeTitle	Brak w ekwipunku
+Screen/&CraftingNotProficientDescription	{0} nie ma biegłości w żadnym z następujących: {1}.
+Screen/&CraftingNotProficientTitle	Brak biegłości
+Screen/&CraftingOptionsTitle	Opcje wytwarzania
+Screen/&CraftingRemainingHoursFormat	Czas do ukończenia wytwarzania (w godzinach): co najmniej {0}.
+Screen/&CraftingRemainingSuccessesTitle	Pozostałe udane testy
+Screen/&CraftingRequiredSuccessesDescription	Czas wytwarzania zależy od liczby udanych testów postaci. Testy powtarza się co godzinę aż do ukończenia pracy.
+Screen/&CraftingRequiredSuccessesTitle	Wymagane sukcesy
+Screen/&CraftingStartButtonDescription	Rozpoczyna wytwarzanie i zużywa składniki.
+Screen/&CraftingStartButtonTitle	Rozpocznij wytwarzanie
+Screen/&CraftingTitle	Wytwarzanie
+Screen/&CraftingUnknownRecipeDescription	Nie znasz jeszcze tego sposobu wytwarzania.
+Screen/&CutscenePauseDescription	Wstrzymuje przerywnik filmowy (skrót: Return).
+Screen/&CutscenePlayDescription	Wznawia przerywnik filmowy (skrót: Return).
+Screen/&CutsceneShutdownDescription	Zamyka ten panel i wznawia odtwarzanie.
+Screen/&CutsceneStepbackDescription	Cofa do poprzedniego momentu i wstrzymuje odtwarzanie (skrót: Backspace).
+Screen/&DeathSavesFailuresTitle	Porażki
+Screen/&DeathSavesFormat	{0} umiera i musi wykonać rzut obronny przeciw śmierci.
+Screen/&DeathSavesSuccessesTitle	Sukcesy
+Screen/&DeathSavesTitle	Rzuty obronne przeciw śmierci
+Screen/&DeathTimerFormat	{0} nie żyje, ale drużyna może jeszcze przywrócić tę postać do życia.
+Screen/&DeathTimerReviveOptionsFormat	{0}: sposoby przywrócenia do życia:
+Screen/&DeathTimerUnavailableDescription	(niedostępne)
+Screen/&DeathTimerWithExpirationFormat	{0} nie żyje, ale drużyna może jeszcze przywrócić tę postać do życia.\n{1} wygaśnie po {2} rundach.
+Screen/&DefaultSessionNameFormat	Gra: {0}
+Screen/&DefaultRoomNameFormat	Gra: {0}
+Screen/&DescendDescription	Obniż płaszczyznę poziomą o jedno pole.
+Screen/&DestinyQuestsListTitle	Zadania przeznaczenia
+Screen/&DestinyQuestTypeTitle	Zadanie przeznaczenia
+Screen/&DeviceOverchargeDescription	Dodaj więcej ładunków do tego efektu.
+Screen/&DisabledSlotAutoConfigDescription	To pole jest nieaktywne, bo jego zawartość jest ustalana automatycznie.
+Screen/&DisabledSlotNoneDescription	To pole jest nieaktywne.
+Screen/&DisabledSlotTwoHandedEquipedDescription	To pole jest nieaktywne, bo druga ręka trzyma przedmiot dwuręczny.
+Screen/&DismissCharacterDescription	Usuń tę postać z drużyny.
+Screen/&DismissCharacterTitle	Odpraw
+Screen/&DomainSpellDescription	Ten czar domeny jest zawsze przygotowany. \n Nie wlicza się do limitu przygotowanych czarów.
+Screen/&DomainSpellTitle	Domena
+Screen/&DoneTitle	Gotowe
+Screen/&DropItemDescription	Upuść przedmiot na ziemię.
+Screen/&DropItemTitle	Upuść
+Screen/&DungeonMasterTitle	Mistrz podziemi
+Screen/&EffectFormRollFooterDamageTitle	Obrażenia
+Screen/&EffectFormRollFooterHealingTitle	Leczenie
+Screen/&EncounterAvoidButtonDescription	Całkowicie uniknij walki
+Screen/&EncounterAvoidButtonTitle	Ukryj się
+Screen/&EncounterCombatAwareDescription	W pobliżu są wrogie stworzenia, ale {0} w porę je dostrzega. Co robisz?
+Screen/&EncounterCombatSurprisedDescription	Grupa wrogich stworzeń was zaskoczyła!
+Screen/&EncounterCombatTitle	Spotkanie bojowe
+Screen/&EncounterEventTitle	Wydarzenie
+Screen/&EncounterFightButtonDescription	Rozpoczyna walkę z grupą wrogów.
+Screen/&EncounterFightButtonTitle	Rozpocznij walkę
+Screen/&EncounterHeroStatusAsleepDescription	{0} śpi i nie będzie działać aż do przebudzenia.
+Screen/&EncounterHeroStatusAsleepTitle	Śpi
+Screen/&EncounterHeroStatusAwareDescription	{0} wie o nadchodzących wrogach.
+Screen/&EncounterHeroStatusAwareTitle	Czujność
+Screen/&EncounterHeroStatusDeadDescription	{0} po walce: śmierć.
+Screen/&EncounterHeroStatusDeadTitle	Śmierć
+Screen/&HitDiceItemStatusDeadTitle	Śmierć
+Screen/&EncounterHeroStatusHealthyDescription	{0} po walce: pełnia zdrowia.
+Screen/&EncounterHeroStatusHealthyTitle	Pełnia zdrowia
+Screen/&EncounterHeroStatusSeverelyWoundedDescription	{0} po walce: ciężkie rany.
+Screen/&EncounterHeroStatusSeverelyWoundedTitle	Ciężkie rany
+Screen/&EncounterHeroStatusSpotterDescription	{0} dostrzega nadchodzących wrogów.
+Screen/&EncounterHeroStatusSpotterTitle	Zwiadowca
+Screen/&EncounterHeroStatusSurprisedDescription	{0} daje się zaskoczyć i nie będzie działać w pierwszej rundzie walki.
+Screen/&EncounterHeroStatusSurprisedTitle	Zaskoczenie
+Screen/&EncounterHeroStatusUnconsciousDescription	{0} po walce: utrata przytomności.
+Screen/&EncounterHeroStatusUnconsciousTitle	Nieprzytomność
+Screen/&HitDiceItemStatusUnconsciousTitle	Nieprzytomność
+Screen/&EncounterHeroStatusWoundedDescription	{0} po walce: rany.
+Screen/&EncounterHeroStatusWoundedTitle	Rany
+Screen/&EncounterProceedButtonDescription	Rozpocznij interakcję.
+Screen/&EncounterSurpriseHeaderTitle	Wyniki rzutu na zaskoczenie
+Screen/&EncumbranceHeavyTitle	Ciężkie
+Screen/&EncumbranceLightTitle	Lekkie
+Screen/&EncumbranceNoneTitle	Brak
+Screen/&JournalBestiaryNoneTitle	Brak
+Screen/&RestModuleRecoveredFeaturesNoneTitle	Brak
+Screen/&PreferredCantripNoneTitle	Brak
+Screen/&PasswordNoneTitle	Brak
+Screen/&EncumbranceTitle	Obciążenie
+Screen/&EndTurnDescription	Zakończ turę tej postaci i przejdź do następnego stworzenia.
+Screen/&EndTurnTitle	Zakończ turę
+Screen/&EquipmentConfigurationSetupTitle	Przeciągnij przedmioty poniżej, aby zmienić zestaw.
+Screen/&EquipmentTitle	Wyposażenie
+Screen/&EthnicGroupSelectionTitle	Wybierz rodowód.
+Screen/&ExamineDocumentDescription	Przeczytaj ten dokument.
+Screen/&ExamineDocumentTitle	Czytaj
+Screen/&ExistingClassSelectionTitle	Wybierz klasę, w której postać awansuje.
+Screen/&ExpertiseSuffix	(ekspert)
+Screen/&ExpertSkillTooltipSuffix	Masz ekspertyzę w tej umiejętności (dodajesz premię z biegłości x2).
+Screen/&ExpertToolTypeTooltipSuffix	Masz ekspertyzę w używaniu tych narzędzi (dodajesz premię z biegłości x2).
+Screen/&ExplorationActionsTitle	Akcje postaci
+Screen/&FailedQuestsListTitle	Nieudane zadania
+Screen/&FeatAutoSelectButtonTitle	Wybierz automatycznie
+Screen/&SpellAutoSelectButtonTitle	Wybierz automatycznie
+Screen/&FeatBackButtonTitle	Cofnij o krok
+Screen/&FeatureListingProficienciesTitle	Biegłości
+Screen/&JournalBestiaryProficienciesTitle	Biegłości
+Screen/&ProficienciesTitle	Biegłości
+Screen/&FocusCharacterDescription	Skieruj widok na tę postać.
+Screen/&GameContentButtonDescription	Wyświetl dokument określający, które treści gry pochodzą z SRD, a które są oryginalne.
+Screen/&GameContentButtonTitle	Zawartość gry
+Screen/&GameMenuButtonDescription	Otwiera menu gry.
+Screen/&GameMenuTitle	Menu
+Screen/&GamePausedTitle	Pauza
+Screen/&HitDiceItemStatusFullHPTitle	Pełne PW
+Screen/&HitDiceItemStatusOutofHDTitle	Puste
+Screen/&HitDiceItemStatusRollTitle	Rzuć
+Screen/&RollHitDiceButtonTitle	Rzuć
+Screen/&InBattleDescription	Drużyna toczy właśnie walkę turową.
+Screen/&InBattleTitle	W walce
+Screen/&InspectDescription	Otwiera ekran postaci z ekwipunkiem, informacjami, biegłościami, czarami i wytwarzaniem.
+Screen/&InspectInventoryDescription	Otwórz ekwipunek postaci.
+Screen/&InspectInventoryTitle	Ekwipunek
+Screen/&InventoryTitle	Ekwipunek
+Screen/&InspectionGiveItemToCharacterDescription	Daj ten przedmiot postaci: {0}.
+Screen/&InspectionSelectCharacterDescription	Wybierz tę postać.
+Screen/&InspectTitle	Obejrzyj
+Screen/&InventoryCannotDropQuestItemDescription	Nie możesz wyrzucić przedmiotu związanego z zadaniem.
+Screen/&InventoryCannotLootAllDescription	Część przedmiotów nie mieści się w ekwipunku.
+Screen/&InventoryCannotSellQuestItemDescription	Nie możesz sprzedać przedmiotu związanego z zadaniem.
+Screen/&InventoryDescription	Otwiera ekwipunek postaci, skąd możesz też przejść do informacji, biegłości, czarów i wytwarzania.
+Screen/&InventoryForceEquipDescription	Ten przedmiot uniemożliwia założenie jakiegokolwiek innego.
+Screen/&InventoryMaxWeightCapacityDescription	Nie możesz unieść takiego ciężaru.
+Screen/&InventorySlotAlwaysLockedDescription	To pole jest zablokowane i nie można zmienić jego zawartości.
+Screen/&InventorySlotLockedInBattleDescription	To pole jest zablokowane podczas walki.
+Screen/&JournalAdventureDescription	Wyświetl kronikę przygód ze wszystkimi wydarzeniami kampanii.
+Screen/&JournalAdventureTitle	<#F5B486>K</color>ronika <#F5B486>p</color>rzygód
+Screen/&JournalBattleOutcomeTitle	Zwycięstwo
+Screen/&JournalBattleTitle	Starcie
+Screen/&JournalBattleVersusTitle	VS
+Screen/&JournalBestiaryAttacksTitle	Ataki
+Screen/&JournalBestiaryBackToBestiaryTitle	Wróć do bestiariusza
+Screen/&JournalBestiaryChallengeAndXPFormat	{0} ({1} PD)
+Screen/&JournalBestiaryChallengeDescription	Średni poziom drużyny, dla której jedno takie stworzenie jest wyrównanym wyzwaniem.
+Screen/&JournalBestiaryDescription	Lista wrogów, z którymi możesz się zmierzyć, i zdobyta o nich wiedza.
+Screen/&JournalBestiaryDifficultyTitle	Trudność
+Screen/&JournalBestiaryImmunitiesTitle	Niewrażliwości
+Screen/&JournalBestiaryKnowledgeTitle	Wiedza
+Screen/&JournalBestiaryLanguagesTitle	Języki
+Screen/&ProficiencyToggleLanguageTitle	Języki
+Screen/&JournalBestiaryLootOptionsTitle	Skarby
+Screen/&JournalBestiaryMonsterIndexFormat	Stworzenie {0} z {1}
+Screen/&JournalBestiaryResistancesTitle	Odporności
+Screen/&JournalBestiarySavingThrowsTitle	Rzuty obronne
+Screen/&ProficiencyToggleSavingThrowTitle	Rzuty obronne
+Screen/&JournalBestiarySensesTitle	Zmysły
+Screen/&JournalBestiarySizeTitle	Rozmiar
+Screen/&JournalBestiarySortSizeTitle	Rozmiar
+Screen/&EditorLocationSizeTitle	Rozmiar
+Screen/&JournalBestiarySortAlphabeticalTitle	Alfabetycznie
+Screen/&JournalBestiarySortChallengeRatingTitle	Skala Wyzwania
+Screen/&JournalBestiarySortKnowledgeLevelTitle	Poziom wiedzy
+Screen/&JournalBestiarySortOrderTitle	Kolejność
+Screen/&JournalBestiarySortUpdateDateTitle	Ostatnia zmiana
+Screen/&JournalBestiaryStandardTitle	Standardowo
+Screen/&QuestStepDisplayTypeStandardTitle	Standardowo
+Screen/&JournalBestiaryTitle	<#F5B486>B</color>estiariusz
+Screen/&JournalBestiaryTotalUnlockedTitle	Odblokowane
+Screen/&JournalBestiaryUnknownDescription	Wiesz zbyt mało, aby poznać te informacje.
+Screen/&JournalBestiaryUnknownTitle	Nieznane stworzenie
+Screen/&JournalBestiaryVulnerabilitiesTitle	Podatności
+Screen/&JournalCampaignStartTitle	Przygoda się rozpoczyna!
+Screen/&JournalConversationTitle	Rozmowa:
+Screen/&JournalFactionIntroduction	Podczas przygód spotkasz przedstawicieli różnych frakcji. Dobre stosunki z frakcją mogą przynieść wiele korzyści. Poprawisz je, wykonując dla niej zadania lub wspierając jej interesy.
+Screen/&JournalFactionProminentMembersTitle	Ważni członkowie
+Screen/&JournalFactionStatusDescription	Pokazuje stosunki drużyny z frakcjami Rady Dziedzictwa.
+Screen/&JournalFactionStatusTitle	<#F5B486>F</color>rakcje
+Screen/&JournalNewDayColorTitle	<#F5B486>D</color>zień
+Screen/&JournalNewDayTitle	Dzień
+Screen/&JournalQuestCompletedTitle	Ukończono zadanie:
+Screen/&JournalQuestFailedTitle	Nieudane zadanie:
+Screen/&JournalQuestLogDescription	Lista aktywnych i ukończonych zadań oraz bieżących celów.
+Screen/&JournalQuestLogTitle	<#F5B486>L</color>ista <#F5B486>z</color>adań
+Screen/&JournalQuestStartedTitle	Nowe zadanie:
+Screen/&JournalQuestUpdatedSummaryFormat	{0} (ciąg dalszy)
+Screen/&JournalQuestUpdatedTitle	Postęp zadania:
+Screen/&JournalRelationDecreasedFormat	Pogorszenie stosunków. {1}: {0}.
+Screen/&JournalRelationDecreasedTitle	Stosunki się pogorszyły:
+Screen/&JournalRelationIncreasedFormat	Poprawa stosunków. {1}: {0}.
+Screen/&JournalRelationIncreasedTitle	Stosunki się poprawiły:
+Screen/&JournalRelationStatusChangedFormat	Obecny status: {0}
+Screen/&JournalTimecodeDayFormat	Dzień {0}
+Screen/&JournalTimecodeHourMinuteAMFormat	{0}:{1} AM
+Screen/&JournalTimecodeHourMinutePMFormat	{0}:{1} PM
+Screen/&JournalTitle	Dziennik drużyny
+Screen/&GamepadHintJournal	Dziennik drużyny
+Screen/&JournalTravelContinuedTitle	Podróż (ciąg dalszy)
+Screen/&JournalTravelTitle	Podróż
+Screen/&JournalTutorialDescription	Pozwala przejrzeć informacje z samouczka, które pojawiły się wcześniej w grze.
+Screen/&JournalTutorialForumsAddress	https://forums.solasta-game.com/
+Screen/&JournalTutorialWikiAddress	https://forums.solasta-game.com/
+Screen/&JournalTutorialForumsDescription	Dowiedz się więcej o Solaście na naszym forum.
+Screen/&JournalTutorialForumsTitle	Forum Solasty
+Screen/&JournalTutorialSRDAddress	https://media.wizards.com/2016/downloads/DND/SRD-OGL_V5.1.pdf
+Screen/&JournalTutorialSRDDescription	Przeczytaj o zasadach używanych w grze.
+Screen/&JournalTutorialSRDTitle	System Reference Document
+Screen/&JournalTutorialTitle	<#F5B486>S</color>amouczek
+Screen/&JournalTutorialWikiDescription	Dowiedz się więcej o świecie Solasty z internetowej Wiki.\n [Wkrótce].
+Screen/&JournalTutorialWikiTitle	Wiki Solasty
+Screen/&KnownCantripsTitle	Znane sztuczki
+Screen/&KnownSpellDescription	Ten czar jest znany lub zapisany w księdze czarów.
+Screen/&KnownSpellTitle	Znany
+Screen/&NodeKnowledgeKnownTitle	Znany
+Screen/&LegalAgreeDescription	Klikając „Zgadzam się”, akceptujesz powyższe warunki.
+Screen/&LegalAgreeTitle	Zgadzam się
+Screen/&LegalDisagreeDescription	Klikając „Nie zgadzam się”, odrzucasz powyższe warunki i nie możesz grać w grę.
+Screen/&LegalDisagreeTitle	Nie zgadzam się
+Screen/&LegalProceedDescription	Przejdź do następnego kroku
+Screen/&LevelGainsTitle	Korzyści z awansu
+Screen/&LoadGameDescription	Wybierz i wczytaj zapisaną grę.
+Screen/&LoadGameTitle	Wczytaj grę
+Screen/&LocationIntroductionActiveQuestsFormat	Aktywne zadania: {0}
+Screen/&LocationIntroductionHeaderTitle	Nowa lokacja
+Screen/&LongRestCompleteTitle	Długi odpoczynek zakończony
+Screen/&LongRestDescription	Poświęć co najmniej osiem godzin na jedzenie, picie i sen, by obudzić się w pełni sił.
+Screen/&LongRestTitle	Długi odpoczynek
+Screen/&LootAllDescription	Zabiera z pojemnika wszystko, co zmieści się w ekwipunku bez zwiększenia obciążenia.
+Screen/&LootAllTitle	Zabierz wszystko
+Screen/&MagicalTagDescription	Ten atak jest magiczny i może ranić stworzenia odporne na niemagiczne ataki.
+Screen/&MagicRevealedPluralFormat	{0}: odkryto nowe magiczne przedmioty.
+Screen/&MagicRevealedSingleFormat	{0}: odkryto nowy magiczny przedmiot.
+Screen/&MainAttackTitle	Główny atak
+Screen/&MainQuestsListTitle	Zadania główne
+Screen/&MainQuestTypeTitle	Zadanie główne
+Screen/&MapToggleDescription	Otwórz mapę lokacji.
+Screen/&MerchantDetectMagicDescription	Wykrywa magiczną aurę wszystkich przedmiotów drużyny, ale nie ujawnia ich działania.
+Screen/&MerchantDetectMagicTitle	Wykryj magię
+Screen/&MerchantFactionRelationEffectDescription	Stosunki drużyny z frakcją kupca wpływają na zniżki i narzuty.
+Screen/&MerchantIdentifyDescription	Ujawnia wszystko o wybranym przedmiocie, także to, czy jest magiczny.
+Screen/&MerchantIdentifyTitle	Zidentyfikuj
+Screen/&NewClassSelectionTitle	Albo dodaj tej postaci nową klasę.
+Screen/&NewGameScreenTitle	Nowa gra
+Screen/&NewRecipeTitle	Nowy sposób wytwarzania!
+Screen/&NextClassFeaturesTitle	Następne zdolności klasowe
+Screen/&NextPageTitle	Dalej
+Screen/&NextTutorialStepTitle	Dalej
+Screen/&StageNextButtonTitle	Dalej
+Screen/&NextTutorialStepDescription	Pokaż następny krok samouczka.
+Screen/&NoContainerTitle	Ta postać nie ma plecaka ani innego pojemnika w polu „Plecy”.
+Screen/&NoCraftingOptionsTitle	Drużyna nie zna jeszcze żadnych sposobów wytwarzania.
+Screen/&OpenGamingLicenseButtonDescription	Wyświetl pełny tekst Open Game License i System Reference Document
+Screen/&OpenGamingLicenseButtonTitle	Open Game License
+Screen/&OpentRestButtonDescription	Rozpocznij krótki odpoczynek.
+Screen/&ParticipantNameFormat	Gracz: {0}
+Screen/&ParticipantsTitle	Uczestnicy
+Screen/&PartyJournalButtonDescription	Otwiera dziennik z kroniką przygód, zadaniami, bestiariuszem, stosunkami z frakcjami i innymi informacjami o postępach drużyny.
+Screen/&PartyJournalButtonTitle	Dziennik
+Screen/&PassTitle	Pomiń
+Screen/&PauseDescription	Zatrzymaj upływ czasu.
+Screen/&PauseTitle	Pauza
+Screen/&PersonalityHeaderTitle	Osobowość
+Screen/&PersonalityValueFormat	Wynik osobowości „{0}”: {1}.
+Screen/&PlanarToggleDescription	Włącz lub wyłącz płaszczyznę poziomą przy wyborze celu ruchu.
+Screen/&PlayDescription	Wznów upływ czasu.
+Screen/&PlayTitle	Graj
+Screen/&PoolPointsToSpendPluralTitle	Punkty do przydzielenia: {0}/{1}
+Screen/&PoolPointsToSpendSingleTitle	Punkty do przydzielenia: {0}/{1}
+Screen/&PowerRemainingHealingPoolDescription	Pozostała pula punktów leczenia.
+Screen/&PowerUsedAllDescription	Nie masz więcej użyć tej mocy.
+Screen/&PowerUsedNoneDescription	Ta moc nie została jeszcze użyta.
+Screen/&PowerUsedSomeDescription	Wykorzystane użycia tej mocy: {0}.
+Screen/&PrepareAutoDescription	Automatycznie przygotowuje najbardziej przydatne czary.
+Screen/&PrepareAutoTitle	Przygotuj automatycznie
+Screen/&PrepareClearDescription	Usuwa wszystkie przygotowane czary.
+Screen/&PrepareClearTitle	Wyczyść
+Screen/&ClearElementTitle	Wyczyść
+Screen/&PreparedSpellDescription	Ten czar jest przygotowany i można go rzucić, zużywając komórkę czaru.
+Screen/&PreparedSpellTitle	Przygotowany
+Screen/&PreparePanelDescription	Możesz to zrobić raz na długi odpoczynek.
+Screen/&PreparePanelInstruction	Liczba czarów do przygotowania: {0}.
+Screen/&PreparePanelTitle	Przygotuj czary
+Screen/&PrepareSpellsTitle	Przygotuj czary
+Screen/&PrepareRevertDescription	Przywróć czary przygotowane przed otwarciem tego panelu.
+Screen/&PrepareRevertTitle	Przywróć
+Screen/&PrepareSpellsDescription	Wybierz inny zestaw przygotowanych czarów.
+Screen/&PrepareValidateDescription	Zatwierdź wybrane czary.
+Screen/&PrepareValidateTitle	Zatwierdź
+Screen/&GamepadHintValidate	Zatwierdź
+Screen/&ValidateFlagsTitle	Zatwierdź
+Screen/&PreviousPageTitle	Wstecz
+Screen/&PreviousTutorialStepTitle	Wstecz
+Screen/&StagePreviousButtonTitle	Wstecz
+Screen/&PreviousTutorialStepDescription	Pokaż poprzednie instrukcje samouczka.
+Screen/&ProficiencyArmorCategoryDescription	Masz biegłość w tej kategorii pancerzy i możesz je nosić.
+Screen/&ProficiencyArmorTypeDescription	Masz biegłość w tym rodzaju pancerza i możesz go nosić.
+Screen/&ProficiencyBonusTitle	Premia \n z biegłości
+Screen/&ProficiencyLanguageDescription	Biegle posługujesz się tym językiem.
+Screen/&ProficiencyMarkerDoubleSkillDescription	Masz ekspertyzę (podwójną biegłość) w testach umiejętności {0} ({1}).
+Screen/&ProficiencyMarkerDoubleToolDescription	Masz ekspertyzę (podwójną biegłość) w używaniu tego rodzaju narzędzi.
+Screen/&ProficiencyMarkerSavingThrowDescription	Masz biegłość w rzutach obronnych: {0}.
+Screen/&ProficiencyMarkerSingleSkillDescription	Masz biegłość w testach umiejętności {0} ({1}).
+Screen/&ProficiencyMarkerSingleToolDescription	Masz biegłość w używaniu tego rodzaju narzędzi.
+Screen/&ProficiencyToggleFeatTitle	Atuty
+Screen/&ProficiencyToggleSkillTitle	Umiejętności
+Screen/&ProficiencyToggleToolTitle	Narzędzia
+Screen/&ProficiencyToggleWeaponAndArmorTitle	Broń i pancerz
+Screen/&ProficiencyWeaponCategoryDescription	Masz biegłość w tej kategorii broni i dodajesz premię z biegłości do rzutów na atak.
+Screen/&ProficiencyWeaponTypeDescription	Masz biegłość w tym rodzaju broni i dodajesz premię z biegłości do rzutów na atak.
+Screen/&PurchaseClearAllDescription	Usuń wszystkie kupowane przedmioty.
+Screen/&PurchaseOrderTitle	Kupujesz
+Screen/&QuestChoiceStatusTitle	Wybór:
+Screen/&QuestCompletedDescription	Ukończono zadanie
+Screen/&QuestFailedDescription	Nieudane zadanie
+Screen/&QuestLogTitle	Zadania
+Screen/&CampaignEditorQuestHeaderTitle	Zadania
+Screen/&QuestObjectivesTitle	Cele
+Screen/&QuestOptionalStatusTitle	(opcjonalne)
+Screen/&QuitGameDescription	Zakończ bieżącą grę i wróć do menu głównego.
+Screen/&QuitGameTitle	Zakończ grę
+Screen/&QuitLocationDescription	Opuść bieżącą lokację i wróć do ekranu kampanii.
+Screen/&QuitLocationTitle	Opuść lokację
+Screen/&RaceHeaderTitle	Pochodzenie
+Screen/&RacialFeaturesTitle	Cechy pochodzenia
+Screen/&ReadyCantripAttackDescription	Użyj sztuczki ofensywnej przeciw pierwszemu wrogowi, który wejdzie w zasięg. Ataki z utrudnieniem nie wywołują tej reakcji.
+Screen/&ReadyCantripAttackTitle	Atak sztuczką
+Screen/&ReadyMeleeAttackDescription	Zaatakuj trzymaną bronią pierwszego wroga, który wejdzie w zasięg walki wręcz.
+Screen/&ReadyMeleeAttackTitle	Atak wręcz
+Screen/&ReadyOptionsTitle	Przygotowanie akcji
+Screen/&ReadyRangedAttackDescription	Zaatakuj trzymaną bronią pierwszego wroga, który wejdzie w zasięg. Ataki z utrudnieniem nie wywołują tej reakcji.
+Screen/&ReadyRangedAttackTitle	Atak dystansowy
+Screen/&ReadyToLevelUpLongRestDescription	Ta postać może awansować. Odbądź długi odpoczynek, aby rozpocząć awans.
+Screen/&RemainingPointsFormat	Pozostałe punkty: {0}
+Screen/&RepertoireHeaderFormat	Czary: {0}
+Screen/&RepertoirePreparedSpellsDescription	Liczba przygotowanych czarów z dostępnego limitu.
+Screen/&RepertoirePreparedSpellsTitle	Przygotowane czary
+Screen/&RepertoireSpellsTitle	Czary
+Screen/&RequiredFactionInvalidTitle	Stosunki z frakcją
+Screen/&RequiredFactionStatusFormat	Twój status we frakcji {0}: {1}. Aby kupić ten przedmiot, potrzebujesz statusu: {2}.
+Screen/&RequiresCharacterLevelDescription	Wymagany poziom postaci: {0}
+Screen/&RequiresClassLevelDescription	Wymagany poziom klasy: {0}
+Screen/&RestingTitle	Odpoczynek…
+Screen/&RestModuleHitDiceHeaderTitle	Odzyskiwanie punktów wytrzymałości
+Screen/&RestModuleHitDiceInstructionAfterRestLongRestTitle	Odzyskano wszystkie punkty wytrzymałości i połowę maksymalnej liczby Kości Wytrzymałości.
+Screen/&RestModuleHitDiceInstructionAfterRestShortRestTitle	Użyj Kości Wytrzymałości, aby odzyskać punkty wytrzymałości.
+Screen/&RestModuleHitDiceInstructionBeforeRestLongRestTitle	Po odpoczynku odzyskacie wszystkie punkty wytrzymałości i połowę maksymalnej liczby Kości Wytrzymałości.
+Screen/&RestModuleHitDiceInstructionBeforeRestShortRestTitle	Po odpoczynku użyjcie Kości Wytrzymałości, aby odzyskać brakujące punkty wytrzymałości.
+Screen/&RestModulePostRestActivitiesAfterDescription	Wybierz akcje.
+Screen/&RestModulePostRestActivitiesBeforeDescription	Akcje postaci po zakończeniu odpoczynku.
+Screen/&RestModulePostRestActivitiesHeaderTitle	Akcje po odpoczynku
+Screen/&RestModuleRecoveredFeaturesHeaderTitle	Odzyskiwanie zdolności
+Screen/&RestModuleRecoveredFeaturesInstructionAfterRestTitle	Odzyskano następujące zdolności:
+Screen/&RestModuleRecoveredFeaturesInstructionBeforeRestTitle	Po odpoczynku odzyskacie następujące zdolności:
+Screen/&ResumeDescription	Zamknij ten panel i wróć do gry.
+Screen/&ResumeTitle	Wróć do gry
+Screen/&TravelResumeTitle	Wróć do gry
+Screen/&ReviveCastSpellFormat	Rzuć: {0}
+Screen/&ReviveItemSpellSubtitlePluralFormat	({0}{1}, pozostałe komórki)
+Screen/&ReviveItemSpellSubtitleSingleFormat	({0}{1}, pozostała komórka)
+Screen/&ReviveItemSubtitlePluralFormat	(pozostałe użycia: {0})
+Screen/&ReviveItemSubtitleSingleFormat	(pozostałe użycia: {0})
+Screen/&ReviveUpcastSubtitleDescription	Na wyższym poziomie:
+Screen/&ReviveUsePowerFormat	Użyj: {0}
+Screen/&RitualsListTitle	Rytuały
+Screen/&RitualSpellDescription	Ten rytuał można rzucić bez zużycia komórki czaru, poświęcając na to 10 minut.
+Screen/&RollHitDiceButtonDescription	Rzuca jedną Kością Wytrzymałości i przywraca tyle punktów wytrzymałości, ile wynosi wynik plus premia z Kondycji.
+Screen/&RotateCCWDescription	Obróć widok przeciwnie do ruchu wskazówek zegara.
+Screen/&RotateCWDescription	Obróć widok zgodnie z ruchem wskazówek zegara.
+Screen/&RoundStartTitle	Runda {0}
+Screen/&SaleClearAllDescription	Usuń wszystkie sprzedawane przedmioty.
+Screen/&SaleOrderTitle	Sprzedajesz
+Screen/&SaveGameDescription	Zapisz bieżącą grę.
+Screen/&SaveGameTitle	Zapisz grę
+Screen/&ScoreAutoAssignButtonTitle	Przydziel automatycznie
+Screen/&ScoreMethodFreeEditionDescription	Użyj tej opcji, aby odtworzyć ulubioną postać z gry stołowej. Tylko bez oszukiwania!
+Screen/&ScoreMethodFreeEditionTitle	Dowolny wybór
+Screen/&ScoreMethodPointSystemDescription	Rozdzielasz punkty między cechy. Każda cecha zaczyna od 8. Do wartości 13 każde zwiększenie kosztuje jeden punkt, a zwiększenie do 14 i do 15 (maksimum) po dwa punkty.
+Screen/&ScoreMethodPointSystemTitle	System punktowy
+Screen/&ScoreMethodPredeterminedDescription	Cechy mają ustalone wartości: 15, 14, 13, 12, 10, 8
+Screen/&ScoreMethodPredeterminedTitle	Gotowy zestaw
+Screen/&ScoreMethodRoll4d6Description	Dla każdej z sześciu cech rzuć 4k6 i dodaj trzy najlepsze wyniki.
+Screen/&ScoreMethodRoll4d6Title	Rzut 4k6
+Screen/&ScoreModifierDescription	Premia do akcji i efektów opartych na tej cesze.
+Screen/&ScoreOptimizeForTitle	Optymalizuj dla:
+Screen/&ScoreOptimizeNoneDescription	Nie wybrano klasy do optymalizacji.
+Screen/&ScoreOptimizeNoneTitle	Nie wybrano klasy
+Screen/&ScoreRerollButtonTitle	Rzuć ponownie
+Screen/&ScoreResetButtonTitle	Resetuj
+Screen/&SpellResetButtonTitle	Resetuj
+Screen/&ResetFlagsTitle	Resetuj
+Screen/&ScribeScrollDescription	Przepisz czar do jednej ze swoich ksiąg czarów.
+Screen/&ScribeScrollTitle	Przepisz
+Screen/&SearchByCastingTimeTitle	Czas rzucania
+Screen/&SearchByDamageTypeTitle	Rodzaj obrażeń
+Screen/&SearchByNameTitle	Szukaj według nazwy
+Screen/&SearchBySchoolTitle	Szkoła
+Screen/&SearchByTagsTitle	Właściwości
+Screen/&SecondaryQuestsListTitle	Zadania poboczne
+Screen/&SecondaryQuestTypeTitle	Zadanie poboczne
+Screen/&SelectAllCharactersDescription	Wybierz wszystkie postacie w grupie.
+Screen/&SelectionNoneTitle	Wszystkie
+Screen/&QuestStepNeededParentsAllTitle	Wszystkie
+Screen/&SessionInviteDescription	Zaproś do gry osobę z listy znajomych.
+Screen/&SessionInviteTitle	Zaproś znajomego
+Screen/&GamepadHintInviteFriend	Zaproś znajomego
+Screen/&SessionModePrivateDescription	Gra wieloosobowa niewidoczna dla innych. Możesz jednak zapraszać znajomych.
+Screen/&SessionModePrivateTitle	Prywatna
+Screen/&SessionModePublicDescription	Gra wieloosobowa widoczna dla wszystkich graczy.
+Screen/&SessionModePublicTitle	Publiczna
+Screen/&SessionModeSingleDescription	Tylko dla jednego gracza.
+Screen/&SessionModeSingleTitle	Jeden gracz
+Screen/&SessionModeTitle	Tryb
+Screen/&SessionNameTitle	Nazwa
+Screen/&MonsterSortAlphabeticalTitle	Nazwa
+Screen/&ItemSortAlphabeticalTitle	Nazwa
+Screen/&SessionTitle	Sesja gry
+Screen/&ShortRestCompleteTitle	Krótki odpoczynek zakończony
+Screen/&ShortRestDescription	Zrób godzinną przerwę, aby odzyskać część mocy i punktów wytrzymałości.
+Screen/&ShortRestTitle	Krótki odpoczynek
+Screen/&ShoveModeKnockProneDescription	Przewróć stworzenie.
+Screen/&ShoveModeKnockProneTitle	Przewróć
+Screen/&ShoveModePushAwayDescription	Odepchnij stworzenie w kierunku, w którym patrzysz.
+Screen/&ShoveModePushAwayTitle	Odepchnij
+Screen/&ShoveOptionsTitle	Opcje pchnięcia
+Screen/&SkipButtonDescription	Przejdź do następnego wyboru w rozmowie, jeśli jakiś jest.
+Screen/&SkipButtonTitle	Pomiń
+Screen/&SpellAdvancementCloseDescription	Zamknij wybór poziomu czaru.
+Screen/&SpellAdvancementOpenDescription	Rzuć ten czar, używając komórki wyższego poziomu.
+Screen/&SpellAttackBonusDescription	Premia dodawana do rzutów na atak czarami.
+Screen/&SpellAttackBonusTitle	Premia do ataku czarem
+Screen/&SpellcastingAbilityDescription	Cecha używana do rzucania czarów, określająca ich skuteczność.
+Screen/&SpellcastingAbilityTitle	Cecha bazowa czarów
+Screen/&SpellcastingClassTitle	Klasa rzucająca czary
+Screen/&SpellLevelCantripShortTitle	S
+Screen/&SpellSaveDCDescription	Stopień trudności twoich czarów. Im wyższy ST, tym trudniejszy rzut obronny celu.
+Screen/&SpellSaveDCTitle	ST obrony przed czarami
+Screen/&SpellsGroupCantripsTitle	Bez limitu
+Screen/&SpellsGroupSlotsTitle	Komórki
+Screen/&SpellSlotInfiniteDescription	Czarów tego typu można używać bez ograniczeń.
+Screen/&SpellSlotsRecoveredDescription	Odzyskano wszystkie komórki czarów.
+Screen/&SpellSlotsRecoveredTitle	Komórki czarów
+Screen/&SpellSlotsUsedAllDescription	Wykorzystano wszystkie komórki czarów tego poziomu.
+Screen/&SpellSlotsUsedAllLevelsDescription	Brak wolnych komórek, aby rzucić ten czar.
+Screen/&SpellSlotsUsedNoneDescription	Nie wykorzystano żadnej komórki czaru tego poziomu.
+Screen/&SpellSlotsUsedSomeDescription	Wykorzystane komórki czarów tego poziomu: {0}.
+Screen/&StageFinishButtonCreationDescription	Zakończ tworzenie postaci.
+Screen/&StageFinishButtonLevelUpDescription	Zakończ awans postaci.
+Screen/&StageFinishButtonTitle	Zakończ
+Screen/&DialogEditorStateFinishTitle	Zakończ
+Screen/&StageNextButtonCreationDescription	Przejdź do następnego kroku tworzenia postaci.
+Screen/&StageNextButtonLevelUpDescription	Przejdź do następnego kroku awansu postaci.
+Screen/&StagePreviousButtonCreationDescription	Wróć do poprzedniego kroku tworzenia postaci.
+Screen/&StagePreviousButtonLevelUpDescription	Wróć do poprzedniego kroku awansu postaci.
+Screen/&StartGameButtonDescription	Rozpocznij grę z wybranymi opcjami.
+Screen/&StartGameButtonTitle	Rozpocznij grę
+Screen/&StartLongRestTitle	Rozpocznij długi odpoczynek
+Screen/&StartShortRestTitle	Rozpocznij krótki odpoczynek
+Screen/&SubclassFeaturesTitle	Zdolności
+Screen/&SubclassPreviewFormat	Pokaż podklasy dostępne na poziomie {0}.
+Screen/&SubclassPreviewHeaderFormat	Podklasy dostępne na poziomie {0}.
+Screen/&SubRaceSelectionTitle	Wybierz ród
+Screen/&SubRacialFeaturesTitle	Cechy rodu
+Screen/&SwitchConfiguration0Title	Główny
+Screen/&SwitchConfiguration1Title	Drugi
+Screen/&SwitchConfiguration2Title	Źródło światła
+Screen/&SwitchConfigurationDescription	Zmień zestaw założonych przedmiotów na: {0}.
+Screen/&SwitchConfigurationNoItemFormat	brak przedmiotu
+Screen/&ToolTypeInspectionTitle	Znajomość narzędzi
+Screen/&ToolTypeSelectionTitle	Wybierz narzędzia
+Screen/&TotalBalanceClearAllDescription	Anuluje całą transakcję.
+Screen/&TotalBalanceClearAllTitle	Wyczyść wszystko
+Screen/&TotalBalanceConcludeDescription	Zakończ transakcję i zapłać lub odbierz należną kwotę.
+Screen/&TotalBalanceConcludeTitle	Zatwierdź
+Screen/&TotalBalanceCostTitle	Płacisz:
+Screen/&TotalBalanceGainTitle	Zyskujesz:
+Screen/&TotalBalanceTitle	Razem
+Screen/&TotalCostTitle	Łączny koszt
+Screen/&TotalRevenueTitle	Łączny przychód
+Screen/&TrackedQuestDescription	To zadanie jest śledzone i widoczne na głównym ekranie gry.
+Screen/&TrackQuestDescription	Włącz lub wyłącz śledzenie tego zadania na głównym ekranie.
+Screen/&TrackQuestTitle	Śledź zadanie
+Screen/&TrainedSkillTooltipSuffix	Masz biegłość w tej umiejętności (dodajesz premię z biegłości).
+Screen/&TrainedToolTypeTooltipSuffix	Masz biegłość w używaniu tych narzędzi (dodajesz premię z biegłości).
+Screen/&TravelFatigueDescription	Podróż po mapie świata męczy drużynę. Długi odpoczynek usuwa punkty zmęczenia.
+Screen/&TravelFatigueTitle	Zmęczenie
+Screen/&TravelFoodDescription	Zapas jedzenia drużyny. Na długi odpoczynek każda postać potrzebuje jednej porcji.
+Screen/&TravelFoodMultipleFormat	Porcje: {0}
+Screen/&TravelFoodSingleFormat	{0} porcja
+Screen/&TravelFoodTitle	Jedzenie
+Screen/&TravelInterruptDescription	Przerywa bieżącą podróż.
+Screen/&TravelInterruptTitle	Przerwij
+Screen/&TravelJournalDescription	Otwiera dziennik podróży z wydarzeniami, które miały miejsce w drodze.
+Screen/&TravelJournalTitle	Dziennik podróży
+Screen/&TravelResumeDescription	Wznawia bieżącą podróż.
+Screen/&TreasuryTitle	Osobisty majątek
+Screen/&TutorialTitleFormat	Samouczek: {0}
+Screen/&TutorialUnderstoodDescription	Zamknij ten panel, jeśli wszystko jest jasne.
+Screen/&TutorialUnderstoodTitle	Rozumiem
+Screen/&UnlockedClassFeaturesTitle	Odblokowane zdolności klasowe
+Screen/&UntrackQuestTitle	Przestań śledzić
+Screen/&UsablePowerPermanentTitle	Ta moc działa stale.
+Screen/&UsablePowerPermanentUnlessIncapacitatedTitle	Ta moc działa stale, chyba że stworzenie jest obezwładnione.
+Screen/&UsablePowersTitle	Dostępne \n moce
+Screen/&WorldMapTitle	Mapa świata
+Screen/&ReorderContainerButtonDescription	Uporządkuj zawartość ekwipunku
+Screen/&FastTravelInterruptedDescription	Przerwano podróż
+Screen/&DialogChoiceBackgroundDescription	Przeszłość tej postaci daje dostęp do szczególnej odpowiedzi
+Screen/&GamePausedTopTitle	Gra wstrzymana
+Screen/&GamePausedTopDescription	Naciśnij „Graj” lub spację, aby wznowić.
+Screen/&GameSettingsTitle	Ustawienia gry
+Screen/&GroupLeaderDescription	Już nieużywane
+Screen/&JournalBestiaryChallengeTitle	Wyzwanie
+Screen/&MonsterSortCRTitle	Wyzwanie
+Screen/&InventoryMagicalUnidentifiedDescription	Aby w pełni poznać magiczne właściwości tego przedmiotu, trzeba go zidentyfikować (czarem lub u kupca)
+Screen/&MerchantDetectMagicNothingNewDescription	Nie wykryto nowych magicznych przedmiotów
+Screen/&ReviewGameDescription	Dziękujemy za grę w Solastę! Kliknij tutaj, aby wystawić nam recenzję. Pozdrawiamy serdecznie!
+Screen/&ReviewGameTitle	Oceń grę
+Screen/&DashModeDescriptionMainLabelTitle	Zasięg ruchu jest zwiększony kosztem akcji głównej. Kliknięcie w zwykłym zasięgu nie zużyje sprintu ani akcji głównej.
+Screen/&DashModeDescriptionBonusLabelTitle	Zasięg ruchu jest zwiększony kosztem akcji dodatkowej. Kliknięcie w zwykłym zasięgu nie zużyje sprintu ani akcji dodatkowej.
+Screen/&DashModeTitle	Sprint
+Screen/&DataCorruptionTitle	Błąd: wczytywanie nie powiodło się
+Screen/&DataCorruptionDescription	Nie udało się poprawnie wczytać gry. Sprawdź spójność plików gry.\n Więcej informacji na naszym forum:
+Screen/&AutoLootInstructionDoubleClickDescription	Kliknij dwukrotnie przedmiot, aby go zabrać.
+Screen/&ProximityLootInstructionDescription	Kliknij przedmiot, aby przenieść go do ekwipunku wybranej postaci.
+Screen/&SplitItemTitle	Podziel
+Screen/&SplitItemDescription	Wybierz liczbę sztuk z tego stosu.
+Screen/&PartyTreasuryTitle	Majątek drużyny
+Screen/&ProximityLootHeaderFormat	Przedmioty na ziemi w promieniu (pola): {0}.
+Screen/&ReorderContainerButtonTitle	Uporządkuj
+Screen/&PartyTeleportationDescription	Wybierz miejsce, do którego drużyna natychmiast się teleportuje.
+Screen/&PartyTeleportationTitle	Teleportacja drużyny
+Screen/&TeleportTitle	Teleportuj
+Screen/&NoScavengerBusinessCurrentlyTitle	Brak bieżących interesów ze Zbieraczami.
+Screen/&EnemyTurnTitle	Tura wrogów
+Screen/&BreakFreeModeChoiceTitle	Wybierz sposób uwolnienia:
+Screen/&BreakFreeModeAthleticsFormat	SIŁ (Atletyka) {0}
+Screen/&BreakFreeModeAthleticsDescription	Aby się uwolnić, wykonaj test SIŁ (Atletyka).
+Screen/&BreakFreeModeAcrobaticsFormat	ZRĘ (Akrobatyka) {0}
+Screen/&BreakFreeModeAcrobaticsDescription	Aby się uwolnić, wykonaj test ZRĘ (Akrobatyka).
+Screen/&ColorCalibrationInstructionsDescription	Dostosuj jasność i kontrast tak, aby widać było oba rzędy pięciu symboli, a skrajny lewy był ledwo widoczny.
+Screen/&LegendaryActionTitle	Akcja legendarna
+Screen/&EditorLocationVisualMoodTitle	Nastrój wizualny
+Screen/&JournalBestiaryPowersTitle	Szczególne cechy
+Screen/&CraftDescription	Otwórz ekran wytwarzania.
+Screen/&CraftTitle	Wytwarzaj
+Screen/&AttunementRemoveDescription	Usuń dostrojenie do tego przedmiotu, aby postać mogła dostroić się do innych.
+Screen/&NewQuestContentDescription	Zaktualizowano listę zadań
+Screen/&NewBestiaryContentDescription	Zaktualizowano bestiariusz
+Screen/&InventoryCannotDropPersonalSpellbookDescription	Nie możesz wyrzucić osobistej księgi czarów.
+Screen/&InventoryCannotTransferPersonalSpellbookDescription	Nie możesz przekazać osobistej księgi czarów innej postaci.
+Screen/&InventoryCannotSellPersonalSpellbookDescription	Nie możesz sprzedać osobistej księgi czarów.
+Screen/&PreferredCantripNoneDescription	Nie wybrano sztuczki, więc użyta zostanie pierwsza dostępna sztuczka ofensywna.
+Screen/&PreferredCantripTitle	Preferowana sztuczka
+Screen/&PreferredCantripDescription	Pozwala wybrać preferowaną sztuczkę ofensywną dla przygotowanej akcji. Jeśli w chwili jej użycia sztuczka będzie niedostępna (np. poza zasięgiem), zostanie wybrana inna.
+Screen/&AbortTravelButtonDescription	Zamiast iść do celu podróży, drużyna zatrzyma się w najbliższej lokacji, aby można było wyznaczyć inną trasę.
+Screen/&EditorSaveTitle	Zapisz
+Screen/&EditorUndoTitle	Cofnij
+Screen/&EditorCategoryLocationTitle	Lokacja
+Screen/&CampaignMapEditorLocationNameTitle	Lokacja
+Screen/&EditorCategoryRoomDescription	Dostępne schematy pomieszczeń
+Screen/&EditorCategoryPropDescription	Dostępne schematy dekoracji
+Screen/&EditorCategoryGadgetDescription	Dostępne schematy mechanizmów
+Screen/&EditorLocationTitleTitle	Tytuł
+Screen/&EditorLocationDescriptionTitle	Opis
+Screen/&EditorLocationAuthorTitle	Autor
+Screen/&EditorLocationMinCharLevelTitle	Min. poziom postaci
+Screen/&EditorLocationMaxCharLevelTitle	Maks. poziom postaci
+Screen/&EditorLocationEnvironmentTitle	Otoczenie
+Screen/&EditorLocationSizeSmallTitle	Mały
+Screen/&EditorLocationSizeMediumTitle	Średni
+Screen/&EditorLocationSizeLargeTitle	Duży
+Screen/&EditorLocationMusicTitle	Muzyka w tle
+Screen/&EditorCaptionXTitle	X
+Screen/&EditorXCoordinateTitle	X
+Screen/&EditorCaptionYTitle	Y
+Screen/&EditorYCoordinateTitle	Y
+Screen/&EditorCaptionOrientationTitle	Orientacja
+Screen/&EditorCaptionCancelButtonDescription	Anuluje wybór bieżącego elementu
+Screen/&EditorCaptionMoveButtonTitle	Przesuń
+Screen/&GamepadHintViewPan	Przesuń
+Screen/&EditorCaptionMoveButtonDescription	Przesuwa ten element za pomocą myszy
+Screen/&EditorCaptionRotateButtonTitle	Obróć
+Screen/&EditorCaptionRotateButtonDescription	Obraca wybrany element o 90° zgodnie z ruchem wskazówek zegara
+Screen/&EditorCaptionDeleteButtonTitle	Usuń
+Screen/&EditorCaptionDeleteButtonDescription	Usuwa wybrany element
+Screen/&MonsterSelectionTitle	Wybierz stworzenie
+Screen/&MonsterSortAlphabeticalDescription	Sortuj według nazwy potwora
+Screen/&MonsterSortCRDescription	Sortuj według Skali Wyzwania potwora
+Screen/&ItemSortAlphabeticalDescription	Sortuj według nazwy przedmiotu
+Screen/&ItemSortValueTitle	Koszt
+Screen/&ItemSortValueDescription	Sortuj według ceny przedmiotu
+Screen/&LootPackSelectionTitle	Wybierz zestaw łupów
+Screen/&ItemSelectionTitle	Wybierz przedmiot
+Screen/&TrapEffectSelectionTitle	Wybierz efekt pułapki
+Screen/&LocationSavedDescription	Zapisano zawartość
+Screen/&ClearElementDescription	Usuwa wybrany wpis bazy danych
+Screen/&FeatureUnavailableTitle	Niedostępne, wkrótce
+Screen/&EditorSettingsTitle	Ustawienia
+Screen/&EditorSettingsDescription	Edytuj ustawienia lokacji (nazwę, opis itp.)
+Screen/&EditorSaveDescription	Zapisz tę lokację na dysku ({0})
+Screen/&EditorUndoDescription	Cofnij ostatnią zmianę ({0})
+Screen/&QuestEditorUndoDescription	Cofnij ostatnią zmianę ({0})
+Screen/&DialogEditorUndoDescription	Cofnij ostatnią zmianę ({0})
+Screen/&EditorPrevisTitle	Podgląd
+Screen/&EditorPrevisDescription	Wyświetl podgląd lokacji w osobnym oknie (wkrótce)
+Screen/&MoveShortcutFormat	Przesuń ({0})
+Screen/&RotateShortcutFormat	Obróć ({0})
+Screen/&CopyShortcutFormat	Kopiuj ({0})
+Screen/&DeleteShortcutFormat	Usuń ({0})
+Screen/&EditorLibraryTitle	Biblioteka
+Screen/&EditorCategoryRoomTitle	Pomieszczenia
+Screen/&EditorCategoryPropTitle	Dekoracje
+Screen/&EditorCategoryGadgetTitle	Mechanizmy
+Screen/&EditorCaptionPositionTitle	Pozycja
+Screen/&EditorCaptionCopyButtonTitle	Powiel
+Screen/&EditorCaptionCopyButtonDescription	Powiela wybrany element
+Screen/&BackDungeonMakerTitle	Kreator lochów
+Screen/&BackDungeonMakerDescription	Otwiera kreator lochów, aby wrócić do edycji tej lokacji
+Screen/&EditorLocationSwitchDescription	Przejdź do tej lokacji
+Screen/&EditorLocationAuthorVersionTitle	Wersja
+Screen/&UserLocationsPublishButtonDescription	Opublikuj lokację w Warsztacie Steam
+Screen/&UserLocationsPublishingWorshopLegalLabel	Przesyłając ten element, akceptujesz warunki korzystania z Warsztatu.
+Screen/&UserLocationsPublishingWorshopLegalLinkLabel	Przeczytaj warunki korzystania.
+Screen/&UserLocationsPublishedItemLinkLabel	Zobacz opublikowany element.
+Screen/&UserLocationsPublishHeaderTitle	Opublikuj zawartość
+Screen/&CheatsButtonTitle	Kody
+Screen/&CheatsButtonDescription	Otwiera kody do testowania w kreatorze lochów. {0}
+Screen/&EditorFoldAllButtonTitle	Zwiń wszystko
+Screen/&EditorFoldAllButtonDescription	Zwiń wszystkie foldery tej biblioteki
+Screen/&EditorUnfoldAllButtonTitle	Rozwiń wszystko
+Screen/&EditorUnfoldAllButtonDescription	Rozwiń wszystkie foldery tej biblioteki
+Screen/&EditorCustomDimensionsTitle	Własne wymiary
+Screen/&EditorCustomDimensionsDescription	Ten mechanizm może mieć własne wymiary. Wybierz odpowiednie wartości
+Screen/&EditorCustomDimensionsWidthTitle	Szerokość
+Screen/&EditorCustomDimensionsHeightTitle	Wysokość
+Screen/&KnudgeNorthShortcutFormat	Przesuń na północ ({0})
+Screen/&KnudgeEastShortcutFormat	Przesuń na wschód ({0})
+Screen/&KnudgeSouthShortcutFormat	Przesuń na południe ({0})
+Screen/&KnudgeWestShortcutFormat	Przesuń na zachód ({0})
+Screen/&EditorCaptionPositionFormat	X: {0}, Y: {1}
+Screen/&UserLocationsPublishWaitingLabel	Zostanie opublikowana nowa zawartość.
+Screen/&EditorPlacementInstructionDescription	Ten element można umieścić na polach typu: {0}
+Screen/&EditorPlacementWallTitle	Ściana
+Screen/&EditorPlacementOpeningTitle	Przejście
+Screen/&EditorPlacementGroundLowTitle	Podłoże niskie
+Screen/&EditorPlacementGroundHighTitle	Podłoże wysokie
+Screen/&EditorPlacementGroundTitle	Podłoże
+Screen/&EditorGroundLowSuffix	(niskie)
+Screen/&EditorGroundHighSuffix	(wysokie)
+Screen/&ContentToggleLocationTitle	Lokacje
+Screen/&CampaignEditorLocationHeaderTitle	Lokacje
+Screen/&ContentToggleCampaignTitle	Kampanie
+Screen/&CampaignCreatorTitle	Kreator kampanii
+Screen/&CampaignSettingsTitle	Ustawienia kampanii
+Screen/&CampaignContentTitle	Dołączona zawartość
+Screen/&CampaignContentDescrition	W pliku kampanii zapisana jest następująca zawartość
+Screen/&CampaignEditorItemHeaderTitle	Własne przedmioty
+Screen/&CampaignEditorMonsterHeaderTitle	Własne potwory
+Screen/&CampaignEditorImportContentTitle	Importuj
+Screen/&CampaignEditorImportLocationDescrition	Importuj lokację z ogólnej puli, aby zapisać ją w pliku JSON tej kampanii. Oryginalna lokacja pozostanie bez zmian.
+Screen/&CampaignEditorExportContentTitle	Eksportuj
+Screen/&CampaignEditorExportLocationDescrition	Eksportuj lokację z pliku kampanii do ogólnej puli. Może to nadpisać istniejącą lokację. Autor i wymagane poziomy otrzymają wartości domyślne.
+Screen/&CampaignEditorUpTitle	W górę
+Screen/&CampaignEditorUpDescrition	Przesuń tę zawartość o jeden wiersz w górę
+Screen/&CampaignEditorDownTitle	W dół
+Screen/&CampaignEditorDownDescrition	Przesuń tę zawartość o jeden wiersz w dół
+Screen/&CampaignEditorSetStartTitle	Ustaw start
+Screen/&CampaignEditorSetStartDescrition	Kliknij, aby kampania zaczynała się w tej lokacji (wejście o indeksie 0)
+Screen/&CampaignEditorCampaignStartTitle	Start kampanii
+Screen/&CampaignEditorCampaignStartDescrition	Kampania rozpocznie się w tej lokacji
+Screen/&CampaignMustSaveDescription	Najpierw zapisz kampanię
+Screen/&CampaignReferenceImageTitle	Obraz kampanii
+Screen/&CampaignReferenceImageDescrition	Domyślne tło tej kampanii w grze.
+Screen/&CampaignEditorImportItemDescrition	Importuj przedmiot z ogólnej puli, aby zapisać go w pliku JSON tej kampanii. Oryginalny przedmiot pozostanie bez zmian.
+Screen/&CampaignEditorExportItemDescrition	Eksportuj przedmiot z pliku kampanii do ogólnej puli. Może to nadpisać istniejący przedmiot.
+Screen/&EditorCampaignSaveDescription	Zapisz tę kampanię na dysku ({0})
+Screen/&CampaignEditorImportMonsterDescrition	Importuj potwora z ogólnej puli, aby zapisać go w pliku JSON tej kampanii. Oryginalny potwór pozostanie bez zmian.
+Screen/&CampaignEditorExportMonsterDescrition	Eksportuj asortyment kupca z pliku kampanii do ogólnej puli. Może to nadpisać istniejący asortyment.
+Screen/&NpcSelectionTitle	Wybierz postać niezależną
+Screen/&CampaignEditorNpcHeaderTitle	Własne postacie niezależne
+Screen/&CampaignEditorImportNpcDescrition	Importuj asortyment kupca z ogólnej puli, aby zapisać go w pliku JSON tej kampanii. Oryginalny asortyment pozostanie bez zmian.
+Screen/&MerchantSelectionTitle	Wybierz asortyment kupca
+Screen/&CampaignEditorMerchantInventoryHeaderTitle	Własne asortymenty kupców
+Screen/&EditorPlacementOpeningHighTitle	Przejście wysokie
+Screen/&ConditionSelectionTitle	Wybierz stan
+Screen/&EditorPlacementOpeningLowTitle	Przejście niskie
+Screen/&AddDestinationTitle	Dodaj cel
+Screen/&AddDestinationDescription	Dodaj nową lokację docelową do tego wyjścia
+Screen/&DestinationLocationUpButtonDescription	Przesuń lokację w górę listy
+Screen/&DestinationLocationDownButtonDescription	Przesuń lokację w dół listy
+Screen/&DestinationLocationDeleteButtonDescription	Usuwa lokację z listy
+Screen/&NavigateTitle	Przejdź
+Screen/&DestinationSelectionTitle	Wybór celu podróży
+Screen/&DestinationSelectionDescription	Wybierz, dokąd chcesz się udać
+Screen/&GadgetTagRestrictionFormat	Musisz wybrać mechanizmy typu: {0}
+Screen/&UserLocationsPublishingLabel	Rozpoczęto publikowanie. Proszę czekać.
+Screen/&UserLocationsUpdateWaitingLabel	Istniejąca zawartość zostanie zaktualizowana.
+Screen/&UserLocationsPublishingFailedLabel	Nie udało się opublikować zawartości.
+Screen/&UserLocationsPublishingFailedReasonLabelFormat	Nie udało się opublikować nowej zawartości.\nBłąd {0}.
+Screen/&UserLocationsUpdatingFailedReasonLabelFormat	Nie udało się zaktualizować istniejącej zawartości.\nBłąd {0}.
+Screen/&UserLocationsItemPublishedLabelFormat	Utworzono zawartość w Warsztacie. Trwa aktualizacja. Proszę czekać.
+Screen/&UserLocationsItemUpdatedLabelFormat	Zawartość została opublikowana. Gratulacje!
+Screen/&CampaignEditorQuestsNewTitle	Nowe zadanie
+Screen/&CampaignEditorQuestsNewDescription	Tworzy nowe zadanie w tej kampanii
+Screen/&CampaignEditorQuestsEditDescription	Edytuje wybrane zadanie
+Screen/&CampaignEditorQuestsDeleteDescription	Usuwa wybrane zadanie
+Screen/&QuestSavedDescription	Zapisano zadanie
+Screen/&QuestEditorSettingsDescription	Edytuj ustawienia zadania (tytuł, opis itp.)
+Screen/&QuestEditorSaveDescription	Zapisz to zadanie w kampanii ({0})
+Screen/&EditorQuestCategoryTitle	Kategoria zadania
+Screen/&EditorQuestAutoStartTitle	Autostart
+Screen/&EditorQuestAutoStartDescription	Określa, czy zadanie rozpoczyna się automatycznie wraz z kampanią. Przydatne przy zadaniach ukrytych i fabularnych
+Screen/&HiddenQuestTypeTitle	Ukryte
+Screen/&HiddenQuestTypeDescription	Ten typ zadania jest niewidoczny dla gracza, ale może sterować scenariuszem „za kulisami”
+Screen/&QuestEditorQuestStepTitle	Etap zadania
+Screen/&QuestEditorQuestEndTitle	Koniec zadania
+Screen/&QuestEditorQuestStepDescription	Etap zadania to punkt na ścieżce, którą gracz pokonuje podczas wykonywania zadania
+Screen/&QuestStepDisplayTypeTitle	Wyświetlanie
+Screen/&QuestStepDisplayTypeDescription	Określa, czy ten etap jest wyróżniony w dzienniku drużyny
+Screen/&QuestStepDisplayTypeStandardDescription	Etap jest wyświetlany jako zwykły
+Screen/&QuestStepDisplayTypeChoiceTitle	Wybór
+Screen/&QuestStepDisplayTypeChoiceDescription	Etap jest wyświetlany jako wybór między kilkoma etapami
+Screen/&QuestStepDisplayTypeOptionalTitle	Opcjonalne
+Screen/&QuestStepDisplayTypeOptionalDescription	Etap jest wyświetlany jako opcjonalny
+Screen/&QuestStepNeededParentsTitle	Wymagane poprzedniki
+Screen/&QuestStepNeededParentsDescription	Gdy etap ma kilka poprzedników, określa, które z nich trzeba ukończyć
+Screen/&QuestStepNeededParentsAnyTitle	Dowolny
+Screen/&QuestStepNeededParentsAnyDescription	Ukończenie dowolnego poprzednika rozpoczyna ten etap
+Screen/&QuestStepNeededParentsAllDescription	Rozpoczęcie tego etapu wymaga ukończenia wszystkich poprzedników
+Screen/&QuestEditorQuestStepOutcomesTitle	Wyniki etapu
+Screen/&QuestEditorQuestStepOutcomesDescription	Możliwe sposoby ukończenia lub oblania etapu i przejścia do połączonego etapu
+Screen/&QuestEditorQuestStepAddOutcomeTitle	Dodaj
+Screen/&AddFunctorButtonTitle	Dodaj
+Screen/&QuestEditorQuestStepAddOutcomeDescription	Dodaje do etapu nowy wynik prowadzący do innego etapu
+Screen/&QuestEditorQuestStepDeleteOutcomeDescription	Usuwa ten wynik z etapu zadania
+Screen/&QuestEditorQuestStepOutcomeTypeTitle	Rodzaj wyniku
+Screen/&QuestEditorQuestStepOutcomeTypeDescription	Określa, czy ukończenie tego etapu jest sukcesem
+Screen/&QuestStepOutcomeTypeSuccessTitle	Sukces
+Screen/&AbilityCheckSuccessTitle	Sukces
+Screen/&QuestStepOutcomeTypeFailureTitle	Porażka
+Screen/&AbilityCheckFailureTitle	Porażka
+Screen/&QuestEditorQuestStepValidatorTitle	Warunek
+Screen/&QuestEditorQuestStepValidatorDescription	Określa, w jaki sposób zaliczany jest ten etap, niezależnie od tego, czy jest sukcesem
+Screen/&QuestStepValidatorDelegatedTitle	Zewnętrzny
+Screen/&QuestStepValidatorDelegatedDescription	O zaliczeniu tego etapu decyduje inny element, np. mechanizm obsługi zadań
+Screen/&QuestStepValidatorKillCreaturesTitle	Zabicie stworzeń
+Screen/&QuestStepValidatorKillCreaturesDescription	Drużyna musi zabić X stworzeń określonego typu
+Screen/&QuestStepValidatorOwnItemsTitle	Posiadanie przedmiotów
+Screen/&QuestStepValidatorOwnItemsDescription	Drużyna musi mieć X przedmiotów określonego typu
+Screen/&QuestStepValidatorEnterLocationTitle	Wejście do lokacji
+Screen/&QuestStepValidatorEnterLocationDescription	Drużyna musi wejść do określonej lokacji
+Screen/&QuestStepValidatorLeaveLocationTitle	Opuszczenie lokacji
+Screen/&QuestStepValidatorLeaveLocationDescription	Drużyna musi opuścić określoną lokację
+Screen/&QuestStepValidatorItemEquipedTitle	Założenie przedmiotu
+Screen/&QuestStepValidatorItemEquipedDescription	Jeden z członków drużyny musi założyć określony przedmiot
+Screen/&QuestStepValidatorItemUsedTitle	Użycie przedmiotu
+Screen/&QuestStepValidatorItemUsedDescription	Jeden z członków drużyny musi użyć określonego przedmiotu
+Screen/&QuestStepValidatorRestCompletedTitle	Ukończenie odpoczynku
+Screen/&QuestStepValidatorRestCompletedDescription	Drużyna właśnie ukończyła krótki lub długi odpoczynek
+Screen/&QuestEditorQuestStepOutcomeDescriptionDescription	Opis wyświetlany po osiągnięciu tego wyniku
+Screen/&QuestEditorQuestStepNameTitle	Nazwa etapu
+Screen/&QuestEditorDefaultQuestTitle	Tytuł mojego zadania
+Screen/&QuestEditorDefaultQuestStepTitle	Tytuł etapu mojego zadania
+Screen/&QuestEditorDefaultQuestStepDescription	Opis etapu mojego zadania
+Screen/&QuestEditorDefaultQuestStepOutcomeDescription	Opis wyniku etapu mojego zadania
+Screen/&QuestEditorQuestStartTitle	Początek zadania
+Screen/&QuestEditorDeleteLinkButtonDescription	Kliknij, aby usunąć to połączenie
+Screen/&QuestEditorNewQuestStepTitle	Nowy etap zadania
+Screen/&QuestEditorNewQuestStepDescription	Kliknij, aby dodać nowy etap do zadania
+Screen/&QuestEditorNewQuestEndTitle	Nowy koniec zadania
+Screen/&QuestEditorNewQuestEndDescription	Kliknij, aby dodać zakończenie zamykające ciąg etapów zadania
+Screen/&QuestEditorDeleteQuestStepTitle	Usuń etap zadania
+Screen/&QuestEditorDeleteQuestStepDescription	Kliknij, aby usunąć wybrane etapy zadania
+Screen/&QuestEditorInConnectorTitle	WEJ.
+Screen/&QuestEditorInConnectorDescription	To złącze przyjmuje połączenie z poprzedniego etapu
+Screen/&QuestEditorOutConnectorDescription	Kliknij to złącze, aby poprowadzić połączenie do innego etapu
+Screen/&PasteShortcutFormat	Wklej ({0})
+Screen/&DragSelectFormat	Przytrzymaj lewy przycisk myszy i przeciągnij, aby zaznaczyć etapy zadania
+Screen/&PanViewFormat	Przytrzymaj środkowy lub prawy przycisk myszy i przeciągnij, aby przesunąć widok
+Screen/&QuestEditorCenterViewTitle	Wyśrodkuj widok
+Screen/&CampaignMapEditorCenterViewTitle	Wyśrodkuj widok
+Screen/&QuestEditorCenterViewDescription	Wyśrodkowuje widok na początku zadania
+Screen/&QuestSelectionTitle	Wybierz zadanie
+Screen/&StepStartFunctorsTitle	Funkcje startowe
+Screen/&StepStartFunctorsDescription	Lista funkcji wykonywanych na początku tego etapu zadania
+Screen/&AddFunctorButtonDescription	Dodaj nową funkcję do listy
+Screen/&DeleteFunctorButtonDescription	Usuń tę funkcję z listy
+Screen/&StepOutcomeFunctorsTitle	Funkcje wyniku
+Screen/&StepOutcomeFunctorsDescription	Lista funkcji wykonywanych po osiągnięciu tego wyniku (sukcesu lub porażki)
+Screen/&CampaignEditorVariableHeaderTitle	Zmienne
+Screen/&CampaignEditorVariablesNewTitle	Nowa zmienna
+Screen/&CampaignEditorVariablesNewDescription	Tworzy nową zmienną do przechowywania i przekazywania informacji w tej kampanii
+Screen/&CampaignEditorVariablesEditDescription	Edytuje wybraną zmienną
+Screen/&CampaignEditorVariablesDeleteDescription	Usuwa wybraną zmienną
+Screen/&VariableSavedDescription	Zapisano zmienną
+Screen/&QuestStepValidatorSpellCastTitle	Rzucenie czaru
+Screen/&QuestStepValidatorSpellCastDescription	Rzucono określony czar
+Screen/&QuestStepValidatorAutomaticCompletionTitle	Automatyczne ukończenie
+Screen/&QuestStepValidatorAutomaticCompletionDescription	Ten etap kończy się automatycznie, ewentualnie po pewnym czasie. Przydatne przy ukrytych zadaniach sterujących scenariuszem
+Screen/&QuestStepValidatorVariableChangedTitle	Zmiana zmiennej
+Screen/&QuestStepValidatorVariableChangedDescription	Warunek jest spełniony, gdy zmienna ma określoną wartość
+Screen/&EditorTechnicalInfoTitle	Informacje techniczne
+Screen/&CampaignEditorDialogsHeaderTitle	Dialogi
+Screen/&CampaignEditorDialogHeaderTitle	Dialogi
+Screen/&CampaignEditorDialogsNewTitle	Nowy dialog
+Screen/&CampaignEditorDialogsNewDescription	Utwórz dialog do rozmów z postaciami niezależnymi
+Screen/&CampaignEditorDialogsEditDescription	Edytuj wybrany dialog
+Screen/&CampaignEditorDialogsDeleteDescription	Usuń wybrany dialog
+Screen/&DialogEditorSaveDescription	Zapisz ten dialog w kampanii ({0})
+Screen/&DialogSavedDescription	Zapisano dialog
+Screen/&DialogEditorNewStateTitle	Nowy stan
+Screen/&DialogEditorNewStateDescription	Kliknij, aby dodać nowy stan do dialogu
+Screen/&DialogEditorStateTypeTitle	Typ stanu:
+Screen/&DialogEditorStateTypeDescription	Pozwala wybrać typ stanu dialogu
+Screen/&DialogEditorDeleteStateTitle	Usuń stan
+Screen/&DialogEditorDeleteStateDescription	Kliknij, aby usunąć wybrane stany dialogu
+Screen/&DialogEditorDialogStartTitle	Początek dialogu
+Screen/&DialogEditorSettingsDescription	Edytuj ustawienia dialogu (nazwę wewnętrzną, tytuł itp.)
+Screen/&DialogEditorRoleTitle	Rola:
+Screen/&DialogEditorRoleDescription	W Solaście kwestii nie przypisuje się konkretnej postaci. Zamiast tego postacie otrzymują „role”, a ty określasz, która rola wypowiada daną kwestię. Możesz tworzyć własne role oparte na cechach osobowości, aby postacie mówiły to, co do nich pasuje.
+Screen/&DialogEditorStateFunctorsTitle	Funkcje
+Screen/&DialogEditorStateFunctorsDescription	Lista funkcji wykonywanych podczas tego stanu dialogu
+Screen/&DialogEditorDefaultCharacterSpeechTitle	Witajcie!
+Screen/&DialogEditorDefaultNpcSpeechTitle	Witamy!
+Screen/&DialogEditorDefaultDialogTitle	Mój dialog
+Screen/&DialogEditorStateCharacterSpeechTitle	Kwestia postaci
+Screen/&DialogEditorStateCharacterSpeechDescription	Tekst wypowiada postać gracza mająca określoną rolę
+Screen/&DialogEditorStateNpcSpeechTitle	Kwestia BN-a
+Screen/&DialogEditorStateNpcSpeechDescription	Tekst wypowiada postać niezależna
+Screen/&DialogEditorStateFinishDescription	Kończy dialog
+Screen/&DialogEditorStatePlayerRoleAssignmentTitle	Przydział ról graczy
+Screen/&DialogEditorStatePlayerRoleAssignmentDescription	Pozwala przydzielić role postaciom graczy
+Screen/&DialogEditorStateAnswerChoiceTitle	Wybór odpowiedzi
+Screen/&DialogEditorStateAnswerChoiceDescription	Pozwala wybrać jedną z odpowiedzi, które prowadzą do różnych gałęzi dialogu
+Screen/&DialogEditorStateVariableTestTitle	Test zmiennej
+Screen/&DialogEditorStateVariableTestDescription	Zależnie od wyniku testu prowadzi do jednej z dwóch gałęzi dialogu
+Screen/&DialogEditorStateAbilityCheckDescription	Zależnie od wyniku testu cechy postaci w danej roli prowadzi do jednej z dwóch gałęzi dialogu
+Screen/&DialogEditorRoleStarterTitle	Inicjator
+Screen/&DialogEditorRoleStarterDescription	Gotowa rola postaci gracza, która rozpoczyna rozmowę z postacią niezależną
+Screen/&DialogEditorRolePartnerTitle	Partner
+Screen/&DialogEditorRolePartnerDescription	Gotowa rola postaci gracza, która rozmawia razem z inicjatorem
+Screen/&DialogEditorRoleCommentatorTitle	Komentator
+Screen/&DialogEditorRoleCommentatorDescription	Gotowa rola do komentowania zachowania inicjatora
+Screen/&DialogEditorRoleReactorTitle	Reagujący
+Screen/&DialogEditorRoleReactorDescription	Gotowa rola do reagowania na słowa innej postaci
+Screen/&DialogSelectionTitle	Wybierz dialog
+Screen/&QuestEditorOutConnectorTitle	WYJ.
+Screen/&DragSelectDialogFormat	Przytrzymaj lewy przycisk myszy i przeciągnij, aby zaznaczyć stany dialogu.
+Screen/&DialogEditorStateAnswerChoicesTitle	Odpowiedzi do wyboru
+Screen/&AddAnswerChoiceButtonDescription	Dodaje nową odpowiedź (maksimum: {0}).
+Screen/&DeleteAnswerChoiceButtonDescription	Usuń tę odpowiedź z listy. Musi pozostać co najmniej jedna.
+Screen/&AddPlayerRoleAssignmentButtonDescription	Dodaje nową rolę (maksimum: {0}).
+Screen/&DeletePlayerRoleAssignmentButtonDescription	Usuń tę rolę z listy. Musi pozostać co najmniej jedna.
+Screen/&AddRollFlagButtonDescription	Dodaj nową cechę wymaganą do tej roli. Rolę otrzyma członek drużyny z najwyższym wynikiem w cechach z listy.
+Screen/&PersonalityFlagSelectionTitle	Wybierz cechę osobowości
+Screen/&DialogEditorDefaultNewRoleTitle	MojaRola
+Screen/&DialogFlagPersonalityTitle	Wybiera postacie na podstawie cech osobowości z procesu tworzenia postaci.
+Screen/&DialogFlagBackgroundTitle	Wybiera postacie o określonej przeszłości. Postać MUSI ją mieć, aby otrzymać tę rolę.
+Screen/&DialogFlagDeityTitle	Wybiera kapłanów określonego bóstwa. Postać MUSI je wyznawać, aby otrzymać tę rolę.
+Screen/&DialogFlagAncestryTitle	Wybiera postacie o określonym pochodzeniu. Postać MUSI je mieć, aby otrzymać tę rolę.
+Screen/&DialogFlagSkillTitle	Wybiera postać z najwyższą premią do testu umiejętności (premia z cechy + premia z biegłości).
+Screen/&DialogFlagClassTitle	Wybiera postacie określonej klasy. Postać MUSI do niej należeć, aby otrzymać tę rolę.
+Screen/&DialogCustomPlayerRoleDescription	Ta rola została utworzona w tym dialogu w polu „PlayerRoleAssignment”.
+Screen/&DialogClearPreviousRolesToggleTitle	Usuń poprzednie role
+Screen/&DialogClearPreviousRolesToggleDescription	Usuwa role określone wcześniej w dialogu, w tym cztery domyślne. Pozwala to zmienić role postaci, które już jakąś mają.
+Screen/&UserCampaignExportContentsTitle	Eksportuj zawartość do kampanii
+Screen/&UserCampaignExportContentsDescription	Pozwala wyeksportować zawartość tej kampanii do innej.
+Screen/&UserCampaignImportContentsTitle	Importuj zawartość z kampanii
+Screen/&UserCampaignImportContentsDescription	Pozwala zaimportować zawartość innej kampanii do tej.
+Screen/&CampaignEditorLootPacksHeaderTitle	Zestawy łupów
+Screen/&CampaignEditorLootPacksNewTitle	Nowy zestaw łupów
+Screen/&CampaignEditorLootPacksNewDescription	Tworzy zestaw łupów (przedmioty, ilości i prawdopodobieństwo), który można przypisać potworom lub skrzyniom.
+Screen/&CampaignEditorLootPacksEditDescription	Edytuje wybrany zestaw łupów.
+Screen/&CampaignEditorLootPacksDeleteDescription	Usuwa wybrany zestaw łupów.
+Screen/&DialogMainNpcTitle	Główny BN
+Screen/&DialogMainNpcDescription	Główna postać niezależna tworzona przez mechanizm połączony z tym dialogiem.
+Screen/&DialogAdditionalNpcDescription	Pozwala dodatkowej postaci niezależnej mówić w tej roli, o ile tworzy ją inny mechanizm i jest obecna przed rozpoczęciem dialogu.
+Screen/&AllyChoosingPositionTitleFormat	{0} wybiera pozycję
+Screen/&AllyChoosingTargetTitleFormat	{0} wybiera cel
+Screen/&AllyPlaningAttackTitleFormat	{0} planuje atak
+Screen/&AllyPlaningMagicEffectTitleFormat	{0} planuje efekt magiczny
+Screen/&AllyPlaningReactionTitleFormat	{0} rozważa użycie reakcji
+Screen/&AllyCheckingInventoryTitleFormat	{0} sprawdza ekwipunek
+Screen/&FactionQuestTypeTitle	Zadanie frakcji
+Screen/&FactionQuestTypeDescription	Zadanie zlecone przez określoną frakcję
+Screen/&FactionQuestsListTitle	Zadania frakcji
+Screen/&QuestGiverStepDescription	Postać związana z tym celem zadania
+Screen/&QuestLocationStepDescription	Miejsce (miasto, loch), w którym trzeba wykonać ten cel zadania
+Screen/&MapWaypointNavigateDescription	Przenieś drużynę do tego punktu.
+Screen/&MapWaypointNavigateMultiplayerHostDescription	Przeniesienie drużyny wymaga zgody pozostałych graczy.
+Screen/&MapWaypointNavigateMultiplayerClientDescription	Tylko gospodarz gry może zażądać przeniesienia, za waszą zgodą.
+Screen/&IdentifySpellTitle	Identyfikacja (czar)
+Screen/&IdentifySpellDescription	Zidentyfikuj przedmiot czarem Identyfikacja, zużywając komórkę czaru.
+Screen/&IdentifyRitualTitle	Identyfikacja (rytuał)
+Screen/&IdentifyRitualDescription	Zidentyfikuj przedmiot, rzucając czar jako rytuał bez zużycia komórki czaru.
+Screen/&UnknownFactionProminentMembersDescription	Nieznani
+Screen/&NodeKnowledgeUnknownTitle	Nieznani
+Screen/&EncounterCombatNoSurpriseDescription	Drużyna natknęła się na grupę stworzeń. Walka jest nieunikniona.
+Screen/&EncounterAmbushButtonTitle	Zasadzka
+Screen/&EncounterAmbushButtonDescription	Zaatakuj, korzystając z rundy zaskoczenia.
+Screen/&UnavailableContentPackInSessionDescription	Ta zawartość nie jest dostępna w bieżącej sesji.
+Screen/&MapWaypointNavigateNotInSameSectorDescription	Do tego punktu nie można szybko podróżować z innego sektora.
+Screen/&RevealPasswordDescription	Pokaż hasło
+Screen/&MaskPasswordDescription	Ukryj hasło
+Screen/&CopyPasswordDescription	Kopiuj hasło do schowka
+Screen/&NetworkTooManyPingsTitle	Zbyt wiele znaczników, proszę czekać…
+Screen/&DashModeConfirmTitle	Potwierdź
+Screen/&KickButtonTitle	Wyrzuć graczy
+Screen/&KickButtonDescription	Wyrzuć gracza z sesji
+Screen/&PlacePingDescription	Umieść znacznik na ekranie, aby pokazać innym graczom, co zamierzasz.
+Screen/&AutoRegionTitle	Auto
+Screen/&RepertoireKnownSpellsTitle	Znane czary
+Screen/&MetamagicOptionsTitle	Wybierz opcję metamagii
+Screen/&MetamagicIgnoreTitle	Ignoruj
+Screen/&MetamagicIgnoreDescription	Pomiń opcje metamagii i rzuć czar
+Screen/&ProficiencyToggleMetamagicTitle	Metamagia
+Screen/&ProficiencyMetamagicDescription	Metamagia pozwala naginać rzucane czary
+Screen/&OathSpellTitle	Przysięga
+Screen/&OathSpellDescription	Ten czar przysięgi jest zawsze przygotowany i nie wlicza się do limitu przygotowanych czarów.
+Screen/&TraditionSpellTitle	Tradycja
+Screen/&TraditionSpellDescription	Ten czar tradycji jest zawsze przygotowany i nie wlicza się do limitu przygotowanych czarów.
+Screen/&OriginSpellTitle	Rodowód
+Screen/&OriginSpellDescription	Ten czar rodowodu jest zawsze znany i nie wlicza się do limitu znanych czarów.
+Screen/&IronManModeTitle	Tryb człowieka z żelaza
+Screen/&IronManSaveCosmeticName	Kampania człowieka z żelaza
+Screen/&UnavailableContentPackDescription	Nie posiadasz tej zawartości. Przejdź do strony sklepu.
+Screen/&MetamagicSelectionDescription	Możesz wydać punkty zaklinania, aby użyć opcji metamagii
+Screen/&ConvertTitle	Zamień
+Screen/&ConvertCreateTitle	Tworzysz:
+Screen/&ConvertSpendTitle	Wydajesz:
+Screen/&PowerRemainingSlotsDescription	Pozostałe komórki mocy
+Screen/&NewContendersTitle	Nowi uczestnicy walki
+Screen/&ShapeSelectionDescription	Wybierz postać, w którą chcesz się przemienić:
+Screen/&ClassLevelFormat	Poziom {0}
+Screen/&ClassLevelDescription	Poziom klasy wymagany do tej opcji.
+Screen/&CircleSpellTitle	Krąg
+Screen/&CircleSpellDescription	Ten czar kręgu jest zawsze przygotowany. \n Nie wlicza się do limitu przygotowanych czarów.
+Screen/&CharacterInspectionModeSelectWieldedClubOrQuarterstaffTitle	Wybierz trzymaną pałkę lub drąg, na które zadziała ten efekt.
+Screen/&InventoryCannotSellConjuredItemDescription	Nie możesz sprzedać wyczarowanego przedmiotu.
+Screen/&InsufficientRevenue	Za mało
+Screen/&SkipIntroTitle	Pomiń wprowadzenie
+Screen/&SkipIntroDescription	Pomiń filmy wprowadzające i cztery samouczki, aby od razu zacząć główną przygodę.
+Screen/&AttacksNumberDescription	Liczba ataków tego typu wykonywanych przez stworzenie w każdej turze.
+Screen/&DataOrModCorruptionDescription	Nie udało się uruchomić Solasty z powodu uszkodzonych danych lub modyfikacji. Odinstaluj wszystkie modyfikacje i uruchom grę ponownie.
+Screen/&AllyTurnTitleFormat	Tura postaci: {0}
+Screen/&ChooseFromMultipleEntrancesTitle	Wiele wejść
+Screen/&ChooseFromMultipleEntrancesDescription	Wybierz, którym wejściem wejdzie drużyna.
+Screen/&HostIsAnsweringChoiceTitle	{0} wybiera odpowiedź
+Screen/&LeaveGameSessionTitle	Opuść grę
+Screen/&LeaveGameSessionDescription	Opuść sesję gry sieciowej.
+Screen/&AttractStartMouseKeyboardTitle	Naciśnij dowolny klawisz, aby rozpocząć
+Screen/&AttractStartGamepadTitle	Naciśnij <sprite index={0}>, aby rozpocząć
+Screen/&GamepadHintNavigate	Przeglądaj
+Screen/&GamepadHintSubmit	Wybierz
+Screen/&GamepadHintVerticalScroll	Przewijaj
+Screen/&GamepadHintInventoryShortcuts	Skróty ekwipunku
+Screen/&GamepadHintInspect	Obejrzyj postać
+Screen/&GamepadHintShowInteractions	Pokaż interakcje
+Screen/&GamepadHintSelectCharacter	Postacie
+Screen/&GamepadHintSelectOption	Szybki dostęp
+Screen/&GamepadHintCursorMode	Tryb kursora
+Screen/&GamepadHintUpcast	Wyższy poziom
+Screen/&GamepadHintOvercharge	Przeładuj
+Screen/&GamepadHintBlueprintMap	Mapa
+Screen/&GamepadHintViewRotate	Kamera
+Screen/&GamepadHintViewZoom	Przybliżenie
+Screen/&GamepadHintViewInteract	Użyj
+Screen/&GamepadHintItemMenu	Menu przedmiotu
+Screen/&GamepadHintRotateCharacter	Obróć postać
+Screen/&GamepadHintPreviousCharacter	Poprzednia postać
+Screen/&GamepadHintNextCharacter	Następna postać
+Screen/&GamepadHintIncreaseSpellSlot	Wyższa komórka czaru
+Screen/&GamepadHintDecreaseSpellSlot	Niższa komórka czaru
+Screen/&GamepadHintMoveCursor	Przesuń kursor
+Screen/&GamepadHintScrollConsole	Przewijaj konsolę
+Screen/&GamepadHintFastForward	Przyspiesz
+Screen/&GamepadHintEngageDetail	Szczegółowy opis
+Screen/&GamepadHintGameMenu	Menu gry
+Screen/&GamepadHintSelectAction	Wybierz akcję
+Screen/&GamepadHintPlanarToggle	Tryb płaszczyzny
+Screen/&GamepadHintPassTurn	Pomiń turę
+Screen/&GamepadHintTabLeft	Lewa karta
+Screen/&GamepadHintTabRight	Prawa karta
+Screen/&GamepadHintGamepadSelector	Zmień ustawienie
+Screen/&GamepadHintAction2	Zmień/wymaż
+Screen/&GamepadHintAction3	Akcja specjalna
+Screen/&SkipLineTitle	Pomiń kwestię
+Screen/&SkipSequenceTitle	Pomiń scenę
+Screen/&GamepadOptionInspectTitle	Obejrzyj\n  postać
+Screen/&GamepadOptionJournalTitle	Dziennik \n  drużyny
+Screen/&GamepadOptionShortRestTitle	Krótki\n  odpoczynek
+Screen/&GamepadOptionBlueprintMapTitle	Mapa\n  lokacji
+Screen/&QuickSaveGameTitle	Szybki zapis
+Screen/&QuickSaveGameDescription	Zapisuje bieżącą grę pod automatycznie utworzoną nazwą
+Screen/&QuickLoadGameTitle	Szybkie wczytanie
+Screen/&QuickLoadGameDescription	Wczytuje najnowszy szybki zapis
+Screen/&EditFlagsGamepadTitle	Edytuj
+Screen/&RandomFlagsGamepadTitle	Losowo
+Screen/&GamepadHintCycleTarget	Wybierz cel
+Screen/&GiveItemTitle	Przekaż przedmiot
+Screen/&GiveItemDescription	Przekaż ten przedmiot innemu członkowi drużyny.
+Screen/&GamepadHintSwitchCharacter	Zmień postać
+Screen/&GamepadHintCycleLocation	Wybierz cel podróży
+Screen/&GamepadHintCycleMapItem	Wybierz element mapy
+Screen/&PactTomeExtraSpellTitle	Księga
+Screen/&PactTomeRitualExtraSpellTitle	Księga
+Screen/&PactTomeExtraSpellDescription	Ten czar pochodzi z Paktu Księgi i zalicza się do znanych
+Screen/&PactTomeRitualExtraSpellDescription	Ten rytuał pochodzi z Paktu Księgi i można go używać tylko jako rytuału
+Screen/&MysticArcanumExtraSpellTitle	Mistyczny
+Screen/&MysticArcanumExtraSpellDescription	Ten czar pochodzi z Mistycznego Arkanum i można go użyć raz na długi odpoczynek bez zużycia komórki czaru.
+Screen/&SpellsGroupMysticArcanumTitle	Mistyczne Arkanum
+Screen/&SpellsGroupMysticArcanumAvailableDescription	Możesz rzucić ten czar Mistycznego Arkanum raz na długi odpoczynek.
+Screen/&SpellsGroupMysticArcanumUsedDescription	To Mistyczne Arkanum zostało wykorzystane i będzie dostępne dopiero po długim odpoczynku.
+Screen/&LearnRitualTitle	Naucz się czaru
+Screen/&LearnRitualDescription	Naucz się rzucać ten czar wyłącznie jako rytuał. Zwój zostanie zniszczony.
+Screen/&ProficiencyToggleInvocationTitle	Inwokacje
+Screen/&BardicInspirationDieDescription	Twoja kość Inspiracji Barda to {0}, pozostałe użycia: {1}.
+Screen/&BonusCantripsExtraSpellTitle	Premia
+Screen/&BonusCantripsExtraSpellDescription	Ta dodatkowa sztuczka nie wlicza się do limitu znanych sztuczek.
+Screen/&MagicalSecretsExtraSpellTitle	Sekret
+Screen/&MagicalSecretsExtraSpellDescription	Ten czar pochodzi z Magicznych Sekretów.
+Screen/&FlurryOfBlowsModeSelectionDescription	Wybierz technikę otwartej dłoni dla następnej Nawałnicy ciosów:
+Screen/&CollegeSpellTitle	Kolegium
+Screen/&CollegeSpellDescription	Ten czar pochodzi z twojego kolegium bardów i zalicza się do znanych.
+Screen/&UniqueLevelSlotsTitle	Komórki czarów Czarownika
+Screen/&UniqueLevelSlotsDescription	Czarownik używa komórek do rzucania czarów poziomu I i wyższych. Wszystkie czary korzystają ze wspólnej puli. Gdy Czarownik zyskuje dostęp do nowych poziomów czarów, komórki stają się silniejsze, a czary niższych poziomów są rzucane na nowym poziomie.\n  Czary poziomu 6 i wyższych pochodzą z Mistycznego Arkanum.
+Screen/&GamepadHintMultiplayerPing	Pauza (solo)/znacznik (wieloosobowa)
+Screen/&MarkDeityTitle	Oznacz symbolem bóstwa
+Screen/&MarkDeityDescription	Namaluj lub wyrzeźb na tym przedmiocie symbol swojego bóstwa. Zastąpi on komponenty materialne czarów, a przy czarach z komponentem somatycznym i materialnym zniesie wymóg wolnej ręki.
+Screen/&InvocationActiveTitle	aktywna premia
+Screen/&InvocationInactiveTitle	nieaktywne
+Screen/&StopLightButtonDescription	Zakończ działanie sztuczki Światło (lub podobnej, np. Trzymania płomienia).
+Screen/&KiPointsRecoveredDescription	Odnowiono wszystkie punkty Ki.
+Screen/&SorceryPointsRecoveredDescription	Odnowiono wszystkie punkty zaklinania.
+Screen/&RagePointsRecoveredDescription	Odnowiono wszystkie użycia Szału.
+Screen/&ContainerLootHeaderFormat	Łupy: {0}
+Screen/&GamepadHintClearAll	Wyczyść wszystko
+Screen/&CaptionAbortDescription	Anuluj tę akcję.
+Screen/&CraftingAbortButtonTitle	Przerwij wytwarzanie
+Screen/&AbortTravelButtonTitle	Zakończ podróż w następnej lokacji
+Screen/&ArcaneProfessorExtraSpellTitle	Wtajemniczenie
+Screen/&ArcaneProfessorExtraSpellDescription	Dodatkowa sztuczka Profesora Wiedzy Tajemnej.
+Screen/&EndGameSaveCosmeticName	Kampania końcowa
+Screen/&JournalInvestigationTitle	<#F5B486>Ś</color>ledztwa
+Screen/&JournalInvestigationDescription	Lista aktywnych i zakończonych śledztw.
+Screen/&OngoingInvestigationsListTitle	Bieżące śledztwa
+Screen/&CompletedInvestigationsListTitle	Zakończone śledztwa
+Screen/&InvestigationSuspectsTitle	Podejrzani
+Screen/&InvestigationSuspectCluesTitle	Znalezione poszlaki
+Screen/&InvestigationCharacterHasSuspectSuspicionDescriptionFormat	{0}: osoba podejrzana.
+Screen/&InvestigationCharacterHasInnocentSuspicionDescriptionFormat	{0}: osoba niewinna.
+Screen/&InvestigationCharacterHasTraitorSuspicionDescriptionFormat	{0}: zdrajca.
+Screen/&InvestigationCharacterHasNotBeenTalkedToDescriptionFormat	Nie przeprowadzono jeszcze rozmowy. Osoba: {0}.
+Screen/&InvestigationCharacterHasBeenTalkedToDescriptionFormat	Przeprowadzono rozmowę. Osoba: {0}.
+Screen/&InvestigationCharacterHasNotBeenPickpocketedDescriptionFormat	Nie przeszukano jeszcze kieszeni. Osoba: {0}.
+Screen/&InvestigationCharacterHasBeenPickpocketedDescriptionFormat	Przeszukano kieszenie. Osoba: {0}.
+Screen/&CompletedInvestigationResolvedTitleFormat	{0} - rozwiązane
+Screen/&CompletedInvestigationDiscontinuedTitleFormat	{0} - przerwane
+Screen/&QuestGoToInvestigationTitle	Przejdź do powiązanego śledztwa
+Screen/&ShowSelectedCharacterOnMapTitle	Pokaż podejrzanego na mapie
+Screen/&InvestigationClueShapechangerTitle	Zmiennokształtny
+Screen/&InvestigationClueShapechangerDescription	Ta podejrzana osoba jest zmiennokształtna.
+Screen/&InvestigationClueNondetectionTitle	Niewykrywalność
+Screen/&InvestigationClueNondetectionDescription	Tę podejrzaną osobę ukrywa niewykrywalność.
+Screen/&CampaignMapToggleTitle	Mapa kampanii
+Screen/&CampaignMapToggleDescription	Włącz tę opcję, aby używać w kampanii mapy świata i podróży drużyny.
+Screen/&CampaignMapEditTitle	Edytuj mapę świata
+Screen/&CampaignMapEditDescription	Kliknij, aby otworzyć mapę świata tej kampanii.
+Screen/&CampaignMapPlaytestDescription	Kliknij, aby rozpocząć kampanię od razu na mapie świata.
+Screen/&CampaignMapPreviousDescription	Wybierz poprzedni element.
+Screen/&CampaignMapNextDescription	Wybierz następny element.
+Screen/&CampaignMapEditorCenterViewDescription	Przenieś widok na środek mapy i całkowicie go oddal.
+Screen/&CampaignMapEditorNewNodeTitle	Nowy węzeł
+Screen/&CampaignMapEditorNewNodeDescription	Tworzy na mapie świata nowy węzeł kampanii i włącza tryb umieszczania.
+Screen/&CampaignMapEditorNewSegmentTitle	Nowy odcinek
+Screen/&CampaignMapEditorNewSegmentDescription	Tworzy na mapie świata nowy odcinek i włącza wybór pierwszego węzła końcowego.
+Screen/&CampaignMapEditorDeleteSelectionTitle	Usuń zaznaczone
+Screen/&CampaignMapEditorDeleteSelectionDescription	Usuwa wybrany element. Usunięcie węzła może też usunąć połączone odcinki.
+Screen/&CampaignMapEditorSelectedNodeTitle	ID wybranego węzła: {0}
+Screen/&CampaignMapEditorLocationNameDescription	Lokacja z tej kampanii przypisana do węzła. Podróż do niego pozwala wejść do lokacji. Bez przypisanej lokacji węzeł jest tylko punktem pośrednim.
+Screen/&CampaignMapEditorEntranceIndexTitle	Indeks wejścia
+Screen/&CampaignMapEditorEntranceIndexDescription	Indeks wejścia określa, którędy drużyna wejdzie do lokacji z mapy świata.
+Screen/&CampaignMapEditorOverrideTitleTitle	Zmienić tytuł?
+Screen/&CampaignMapEditorOverrideTitleDescription	Jeśli ta sama lokacja ma używać różnych węzłów mapy, włącz tę opcję, aby zmienić tytuł i opis widoczne dla tego węzła.
+Screen/&CampaignMapEditorOverriddenTitleTitle	Zmieniony tytuł
+Screen/&CampaignMapEditorOverriddenTitleDescription	Tytuł węzła wyświetlany zamiast tytułu lokacji.
+Screen/&CampaignMapEditorOverriddenDescriptionTitle	Zmieniony opis
+Screen/&CampaignMapEditorOverriddenDescriptionDescription	Opis węzła wyświetlany zamiast opisu lokacji.
+Screen/&CampaignMapEditorUnchartedTitleTitle	Tytuł nieodkrytego miejsca
+Screen/&CampaignMapEditorUnchartedTitleDescription	Tytuł węzła na mapie kampanii, gdy jest widoczny, ale nieodkryty.
+Screen/&CampaignMapEditorUnchartedDescriptionTitle	Opis nieodkrytego miejsca
+Screen/&CampaignMapEditorUnchartedDescriptionDescription	Opis węzła na mapie kampanii, gdy jest widoczny, ale nieodkryty
+Screen/&CampaignMapEditorLocationTypeTitle	Typ lokacji
+Screen/&CampaignMapEditorLocationTypeDescription	Pozwala wybrać ikonę lub żeton węzła połączonego z lokacją.
+Screen/&CampaignMapEditorCampaignNodeTypeTitle	Typ węzła kampanii
+Screen/&CampaignMapEditorCampaignNodeTypeDescription	Typ żetonu 3D oznaczającego na mapie świata lokację połączoną z węzłem.
+Screen/&CampaignMapEditorPreviousNodeTypeDescription	Wybierz poprzedni typ węzła z listy.
+Screen/&CampaignMapEditorNextNodeTypeDescription	Wybierz następny typ węzła z listy.
+Screen/&CampaignMapEditorNodeKnowledgeTitle	Znajomość węzła
+Screen/&CampaignMapEditorNodeKnowledgeDescription	Określa początkową znajomość węzła.
+Screen/&CampaignMapEditorSelectedSegmentTitle	Wybrany odcinek: od {0} do {1}
+Screen/&CampaignMapEditorFreeNodeFormat	Węzeł {0}
+Screen/&CampaignMapEditorDistanceTitle	Odległość
+Screen/&CampaignMapEditorDistanceDescription	Odległość w milach, od której zależy czas pokonania odcinka.
+Screen/&CampaignMapEditorBiomeTitle	Biom
+Screen/&CampaignMapEditorBiomeDescription	Typ biomu na tym odcinku mapy. Wpływa na zbieranie i losowe spotkania.
+Screen/&CampaignMapEditorChallengeMinTitle	Min. wyzwanie
+Screen/&CampaignMapEditorChallengeMinDescription	Najniższa Skala Wyzwania losowych spotkań na tej trasie.
+Screen/&CampaignMapEditorChallengeMaxTitle	Maks. wyzwanie
+Screen/&CampaignMapEditorChallengeMaxDescription	Najwyższa Skala Wyzwania losowych spotkań na tej trasie.
+Screen/&CampaignMapEditorFoodHarvestDCTitle	ST zbierania jedzenia
+Screen/&CampaignMapEditorFoodHarvestDCDescription	Stopień trudności zebrania jedzenia na tym odcinku.
+Screen/&CampaignMapEditorIngredientHarvestDCTitle	ST zbierania składników
+Screen/&CampaignMapEditorIngredientHarvestDCDescription	Stopień trudności zebrania składników na tym odcinku.
+Screen/&NodeKnowledgeUnknownDescription	Lokacja jest niewidoczna na mapie kampanii, dopóki nie ujawni jej odpowiednia funkcja.
+Screen/&NodeKnowledgeUnchartedTitle	Nieodkryte
+Screen/&NodeKnowledgeUnchartedDescription	Lokacja jest widoczna, ale zamiast prawdziwego tytułu i opisu ma wersje dla miejsc nieodkrytych.
+Screen/&NodeKnowledgeKnownDescription	Lokacja jest w pełni znana i widoczna.
+Screen/&RecipeSelectionTitle	Wybierz sposób wytwarzania
+Screen/&StageContinueButtonTitle	Następny poziom
+Screen/&StageContinueButtonLevelUpDescription	Kontynuuj awans na następny poziom.
+Screen/&InvestigationCharacterHasMediumSuspicionDescriptionFormat	Brakująca kwestia: nie powinna pojawić się w grze
+Screen/&CharacterReadyTitle	Gotowość
+Screen/&ForceLevelUpTitle	Awansuj swoje postacie
+Screen/&ForceLevelUpWaitingForCharactersTitle	Awansuj swoje postacie
+Screen/&StartAfterForceLevelUpTitle	Start
+Screen/&StartAfterForceLevelUpTooltip	Przed rozpoczęciem wszystkie postacie muszą awansować.
+Screen/&CharacterWillBeLeveledUpTooltip	Ta postać awansuje na początku kampanii.
+Screen/&CharacterLevelingUpInProgressTitle	W toku
+Screen/&ForceLevelUpWaitingForHostTitle	Oczekiwanie na gospodarza gry
+Screen/&CampaignEditorBiomeHeaderTitle	Biomy
+Screen/&CampaignEditorBiomesNewTitle	Nowy biom
+Screen/&CampaignEditorBiomesNewDescription	Utwórz nowy biom do przypisania odcinkom mapy świata.
+Screen/&CampaignEditorBiomesEditDescription	Edytuj zawartość wybranego biomu.
+Screen/&CampaignEditorBiomesDeleteDescription	Usuwa wybrany biom z bieżącej kampanii.
+Screen/&TerrainTypeSelectionTitle	Wybierz typ terenu
+Screen/&EncounterTableSelectionTitle	Wybierz tabelę spotkań
+Screen/&TreasureTableSelectionTitle	Wybierz tabelę skarbów
+Screen/&EncounterSelectionTitle	Wybierz spotkanie
+Screen/&EncounterLocationSelectionTitle	Wybierz miejsce spotkania
+Screen/&CampaignEditorEncounterTableHeaderTitle	Tabele spotkań
+Screen/&CampaignEditorEncounterTablesNewTitle	Nowa tab. spotkań
+Screen/&CampaignEditorEncounterTablesNewDescription	Utwórz nową tabelę spotkań do przypisania biomom mapy świata.
+Screen/&CampaignEditorEncounterTablesEditDescription	Edytuj zawartość wybranej tabeli spotkań.
+Screen/&CampaignEditorEncounterTablesDeleteDescription	Usuwa wybraną tabelę spotkań z bieżącej kampanii.
+Screen/&CampaignEditorEncounterHeaderTitle	Spotkania
+Screen/&CampaignEditorEncountersNewTitle	Nowe spotkanie
+Screen/&CampaignEditorEncountersNewDescription	Utwórz nowe spotkanie do przypisania tabelom spotkań mapy świata. Tego samego spotkania można użyć w różnych tabelach.
+Screen/&CampaignEditorEncountersEditDescription	Edytuj zawartość wybranego spotkania.
+Screen/&CampaignEditorEncountersDeleteDescription	Usuwa wybrane spotkanie z bieżącej kampanii.
+Screen/&CampaignCreateNewTitle	Utwórz…
+Screen/&CampaignCreateNewDescription	Kliknij ten przycisk lub naciśnij Ctrl-N, aby utworzyć nową zawartość kampanii.
+Screen/&CampaignMapEditorCampaignStartTitle	Start drużyny
+Screen/&CampaignMapEditorCampaignStartDescription	Określa ten węzeł jako domyślną pozycję drużyny, jeśli lokacja startowa kampanii nie jest przypisana do żadnego węzła na mapie.
+Screen/&CampaignMapEditorCampaignStartSetTitle	Ustaw
+Screen/&CampaignMapEditorCampaignStartSetDescription	Kliknij, aby drużyna zaczynała w tym węźle mapy kampanii.
+Screen/&DataPrivacyTitle	Prywatność danych
+Screen/&DataPrivacyDescription	Tactical Adventures zbiera wyłącznie dane dotyczące gry, bez danych wrażliwych. Możesz zrezygnować w każdej chwili.
+Screen/&OptOutWarningIrreversibleDescription	Uwaga: tej operacji nie można cofnąć!
+Screen/&OptOutWarningAlreadyOptedOutDescription	Rezygnacja została już zgłoszona.
+Screen/&DataPrivacyRefuseConsent	Nie wysyłaj danych
+Screen/&DataPrivacyGiveConsent	Zgadzam się wysyłać dane
+Screen/&DataPrivacyOptOut	Zrezygnuj
+Screen/&DataPrivacyDefaultOptOutDescription	Domyślnie Tactical Adventures nie zbiera żadnych danych. Możesz pomóc nam ulepszać grę, wysyłając dane dotyczące rozgrywki (nigdy nie zbieramy danych wrażliwych). Możesz zrezygnować w każdej chwili.
+Screen/&MonsterOrNpcSelectionDescription	Wybierz potwora lub postać niezależną.
+Screen/&MonsterOrNpcSelectionTitle	Wybierz potwora lub postać niezależną.
+Screen/&AttunementSameCopyWarningTitle	{0} nie może dostroić się do więcej niż jednego egzemplarza tego samego przedmiotu
+Screen/&InventoryItemHasAlreadyBeenLootedDescription	Ten przedmiot został już zabrany.
+Screen/&AncestrySpellsRecoveredTitle	Komórki czarów z pochodzenia
+Screen/&LanguageSelectionTitle	Wybierz język

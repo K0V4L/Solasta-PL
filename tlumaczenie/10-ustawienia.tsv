@@ -1,0 +1,432 @@
+Setting/&ApplyDescription	Zastosuj wybrane zmiany.
+Setting/&ApplyNoChangeDescription	Ustawienia nie zostały zmienione.
+Setting/&ApplyTitle	Zastosuj
+Setting/&AutosaveCountDescription	Liczba przechowywanych autozapisów.
+Setting/&AutosaveCountTitle	Liczba autozapisów
+Setting/&CameraModeDescription	Wybierz tryb kamery podczas eksploracji.
+Setting/&CameraModeElasticDescription	Kamera może oddalić się od drużyny, ale po kilku sekundach automatycznie do niej wraca.
+Setting/&CameraModeElasticTitle	Sprężysta
+Setting/&CameraModeFollowDescription	Kamera jest stale skierowana na drużynę.
+Setting/&CameraModeFollowTitle	Podążająca
+Setting/&CameraModeFreeDescription	Możesz dowolnie przesuwać kamerę poza obszarem mgły.
+Setting/&CameraModeFreeTitle	Swobodna
+Setting/&CameraModeTitle	Tryb kamery
+Setting/&ConfineCursorToWindowDescription	Po włączeniu kursor nie może opuścić okna gry, chyba że wybrany zostanie inny ekran.
+Setting/&ConfineCursorToWindowTitle	Zatrzymaj kursor w oknie
+Setting/&ContextualCameraFrequencyLevelDescription	Określ, jak często zbliżenia kamery pokazują ważne akcje.
+Setting/&ContextualCameraFrequencyLevelTitle	Częstość zbliżeń kamery
+Setting/&DamageAcidStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamageBludgeoningStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamageColdStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamageFireStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamageForceStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamageLightningStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamageNecroticStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamagePiercingStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamagePoisonStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamagePsychicStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamageRadiantStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamageSlashingStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamageThunderStyleDescription	Styl kości używanych przy tym typie obrażeń.
+Setting/&DamageAcidStyleTitle	Kości obrażeń od kwasu
+Setting/&DamageBludgeoningStyleTitle	Kości obrażeń obuchowych
+Setting/&DamageColdStyleTitle	Kości obrażeń od zimna
+Setting/&DamageFireStyleTitle	Kości obrażeń od ognia
+Setting/&DamageForceStyleTitle	Kości obrażeń od mocy
+Setting/&DamageLightningStyleTitle	Kości obrażeń od elektryczności
+Setting/&DamageNecroticStyleTitle	Kości obrażeń nekrotycznych
+Setting/&DamagePiercingStyleTitle	Kości obrażeń kłutych
+Setting/&DamagePoisonStyleTitle	Kości obrażeń od trucizny
+Setting/&DamagePsychicStyleTitle	Kości obrażeń psychicznych
+Setting/&DamageRadiantStyleTitle	Kości obrażeń świetlistych
+Setting/&DamageSlashingStyleTitle	Kości obrażeń ciętych
+Setting/&DamageThunderStyleTitle	Kości obrażeń od dźwięku
+Setting/&DisplayBanterTextAboveCharactersDescription	Pokazuje lub ukrywa pogawędki nad postaciami w grze.
+Setting/&DisplayBanterTextAboveCharactersTitle	Pogawędki nad postaciami
+Setting/&DisplayTutorialDescription	Pokazuje lub ukrywa okna samouczka podczas gry.
+Setting/&DisplayTutorialTitle	Pokazuj samouczek
+Setting/&EffectsVolumeDescription	Zmień głośność efektów dźwiękowych.
+Setting/&EffectsVolumeTitle	Głośność efektów
+Setting/&FocusCameraOnBattleActionsDescription	Po włączeniu kamera automatycznie pokazuje ważne wydarzenia w walce, takie jak ataki czy rzucanie czarów.
+Setting/&FocusCameraOnBattleActionsTitle	Kamera na akcje bojowe
+Setting/&FramerateDescription	Częstotliwość odświeżania obrazu gry.
+Setting/&FramerateTitle	Liczba klatek
+Setting/&FullscreenDescription	Wyświetlaj grę na pełnym ekranie lub w oknie.
+Setting/&FullscreenTitle	Pełny ekran
+Setting/&GroupedMonsterInitiativesDescription	Podczas rzutu na inicjatywę wszystkie potwory tego samego typu mają ten sam wynik.
+Setting/&GroupedMonsterInitiativesTitle	Wspólna inicjatywa potworów
+Setting/&HealingStyleDescription	Styl kości używanych przy leczeniu.
+Setting/&HealingStyleTitle	Kości leczenia
+Setting/&MainTitle	Ustawienia
+Setting/&MasterEnabledDescription	Włącza lub wyłącza cały dźwięk.
+Setting/&MasterEnabledTitle	Dźwięk włączony
+Setting/&MasterVolumeDescription	Ogólna głośność dźwięku.
+Setting/&MasterVolumeTitle	Głośność główna
+Setting/&MoveWithRightClickDescription	Przemieszczaj postacie, używaj obiektów i atakuj wrogów.
+Setting/&MoveWithRightClickTitle	Ruch/akcja prawym przyciskiem
+Setting/&MusicVolumeDescription	Zmień głośność muzyki w tle.
+Setting/&MusicVolumeTitle	Głośność muzyki
+Setting/&OnlyShowNPCIconOnHoverDescription	Ikony postaci niezależnych (kupiec, zleceniodawca itp.) pojawiają się tylko po najechaniu na nie kursorem.
+Setting/&OnlyShowNPCIconOnHoverTitle	Ikony BN-ów tylko po najechaniu
+Setting/&OrbitalCameraCorrectionDescription	Kamera unosi się przy granicach poziomu.
+Setting/&OrbitalCameraCorrectionTitle	Korekta kamery orbitalnej
+Setting/&PartyReactionTrapDetectedDescription	Określ reakcję drużyny na wykrycie pułapki.
+Setting/&PartyReactionTrapDetectedNoReactionDescription	Drużyna kontynuuje bieżące działania.
+Setting/&PartyReactionTrapDetectedNoReactionTitle	Brak reakcji
+Setting/&PartyReactionTrapDetectedStopMovementDescription	Drużyna zatrzymuje się.
+Setting/&PartyReactionTrapDetectedStopMovementTitle	Zatrzymanie
+Setting/&PartyReactionTrapDetectedTitle	Reakcja na wykrycie pułapki
+Setting/&PrepareSpellsLongRestDescription	Zmiana przygotowanych czarów postaci wymaga długiego odpoczynku.
+Setting/&PrepareSpellsLongRestTitle	Przygotowanie czarów a długi odpoczynek
+Setting/&QualityLevelDescription	Jakość grafiki. Wysoka jakość wymaga mocniejszej karty graficznej.
+Setting/&QualityLevelHighDescription	Dobra dla mocnych komputerów
+Setting/&QualityLevelHighTitle	Wysoka
+Setting/&ShadowQualityHighTitle	Wysoka
+Setting/&ShadowDistanceHighTitle	Wysoka
+Setting/&VolumetricLightingQualityHighTitle	Wysoka
+Setting/&QualityLevelLowDescription	Dobra dla słabszych komputerów
+Setting/&QualityLevelLowTitle	Niska
+Setting/&ShadowQualityLowTitle	Niska
+Setting/&ShadowDistanceLowTitle	Niska
+Setting/&VolumetricLightingQualityLowTitle	Niska
+Setting/&QualityLevelMediumDescription	Dobra dla średniej klasy komputerów
+Setting/&QualityLevelMediumTitle	Średnia
+Setting/&ShadowQualityMediumTitle	Średnia
+Setting/&ShadowDistanceMediumTitle	Średnia
+Setting/&VolumetricLightingQualityMediumTitle	Średnia
+Setting/&QualityLevelTitle	Poziom jakości
+Setting/&QualityLevelUltraDescription	Tylko dla najmocniejszych komputerów
+Setting/&QualityLevelUltraTitle	Ultra
+Setting/&ShadowDistanceUltraTitle	Ultra
+Setting/&QualityLevelVery HighDescription	Dobra dla bardzo mocnych komputerów
+Setting/&QualityLevelVery HighTitle	Bardzo wysoka
+Setting/&ShadowQualityVeryHighTitle	Bardzo wysoka
+Setting/&ShadowDistanceVeryHighTitle	Bardzo wysoka
+Setting/&QualityLevelVery LowDescription	Działa na najsłabszych komputerach
+Setting/&QualityLevelVery LowTitle	Bardzo niska
+Setting/&QuicksaveCountDescription	Liczba przechowywanych szybkich zapisów.
+Setting/&QuicksaveCountTitle	Liczba szybkich zapisów
+Setting/&ReactionTimerDescription	Ta opcja ogranicza czas na decyzję o użyciu reakcji.
+Setting/&ReactionTimerTitle	Limit czasu reakcji
+Setting/&ResolutionDescription	Rozdzielczość ekranu gry.
+Setting/&ResolutionTitle	Rozdzielczość
+Setting/&RollAbilityCheckDieDescription	Pokazuj lub ukrywaj kość podczas testów cech w eksploracji i walce.
+Setting/&RollAbilityCheckDieTitle	Kość testu cechy
+Setting/&RollAttackDieDescription	Pokazuj lub ukrywaj kość podczas rzutów na atak.
+Setting/&RollAttackDieTitle	Kość ataku
+Setting/&RollDamageDiceDescription	Pokazuj lub ukrywaj kości, gdy atak zadaje obrażenia.
+Setting/&RollDamageDiceTitle	Kości obrażeń
+Setting/&RollDialogsDieDescription	Pokazuj lub ukrywaj kość podczas testów cech w rozmowach.
+Setting/&RollDialogsDieTitle	Kość w rozmowach
+Setting/&RollDieAlwaysDescription	Zawsze rzucaj kością.
+Setting/&RollDieAlwaysTitle	Zawsze
+Setting/&RollDieHeroOnlyDescription	Rzucaj kością tylko dla bohaterów.
+Setting/&RollDieHeroOnlyTitle	Tylko bohaterowie
+Setting/&RollDieNeverDescription	Nigdy nie rzucaj kością.
+Setting/&RollDieNeverTitle	Nigdy
+Setting/&RollHealingDiceDescription	Pokazuj lub ukrywaj kości, gdy czar lub moc leczy obrażenia.
+Setting/&RollHealingDiceTitle	Kości leczenia
+Setting/&RollInitiativeDieDescription	Pokazuj lub ukrywaj kość podczas rzutów na inicjatywę.
+Setting/&RollInitiativeDieTitle	Kość inicjatywy
+Setting/&RollSavingThrowDieDescription	Pokazuj lub ukrywaj kość podczas rzutów obronnych.
+Setting/&RollSavingThrowDieTitle	Kość rzutu obronnego
+Setting/&ShowHelmetInPortraitDescription	Pokazuje lub ukrywa hełmy na portretach postaci.
+Setting/&ShowHelmetInPortraitTitle	Hełm na portrecie
+Setting/&TargetFramerateDescription	Pozwala ograniczyć liczbę klatek na sekundę, aby zmniejszyć obciążenie i nagrzewanie komputera.
+Setting/&TargetFramerateTitle	Limit klatek
+Setting/&TextLanguagedeDescription	Deutsch
+Setting/&TextLanguagedeTitle	Deutsch
+Setting/&TextLanguageenDescription	English
+Setting/&TextLanguageenTitle	English
+Setting/&TextLanguagefrDescription	Français
+Setting/&TextLanguagefrTitle	Français
+Setting/&TimeDisplayMode24Description	Czas jest pokazywany w formacie 24-godzinnym.
+Setting/&TimeDisplayMode24Title	24 godziny
+Setting/&TimeDisplayModeAMPMDescription	Czas jest pokazywany w formacie AM/PM.
+Setting/&TimeDisplayModeAMPMTitle	AM/PM
+Setting/&TimeDisplayModeDescription	Zmienia sposób wyświetlania czasu w grze (AM/PM lub 24 godziny).
+Setting/&TimeDisplayModeTitle	Format czasu
+Setting/&ToggleAudioDescription	Kliknij, aby zmienić ustawienia dźwięku i muzyki.
+Setting/&ToggleAudioTitle	Dźwięk
+Setting/&ToggleDiceDescription	Kliknij, aby zmienić ustawienia wyświetlania kości.
+Setting/&ToggleDiceTitle	Kości
+Setting/&ToggleGameDescription	Kliknij, aby zmienić ustawienia rozgrywki.
+Setting/&ToggleGameTitle	Gra
+Setting/&ToggleGraphicsDescription	Kliknij, aby zmienić ustawienia grafiki i ekranu.
+Setting/&ToggleGraphicsTitle	Grafika
+Setting/&ToggleGuiDescription	Kliknij, aby zmienić ustawienia interfejsu.
+Setting/&ToggleGuiTitle	Interfejs
+Setting/&VoicesVolumeDescription	Zmień głośność głosów.
+Setting/&VoicesVolumeTitle	Głośność głosów
+Setting/&VSyncDescription	Ustawia synchronizację pionową z ekranem.
+Setting/&VSyncDoubleDescription	Obraz jest odświeżany z połową częstotliwości ekranu. Przydatne przy monitorach o wysokiej częstotliwości (120 Hz).
+Setting/&VSyncDoubleTitle	Podwójna
+Setting/&VSyncNoneDescription	Obraz nie jest synchronizowany z ekranem, więc liczba klatek jest nieograniczona.
+Setting/&VSyncNoneTitle	Brak
+Setting/&AntiAliasingNoneTitle	Brak
+Setting/&VSyncSingleDescription	Obraz jest synchronizowany z częstotliwością ekranu lub jej całkowitym dzielnikiem (np. 30, 20, 15).
+Setting/&VSyncSingleTitle	Pojedyncza
+Setting/&VSyncTitle	Synchronizacja pionowa
+Setting/&FullScreenModeTitle	Tryb pełnoekranowy
+Setting/&FullScreenModeDescription	Określa typ okna aplikacji.
+Setting/&FullScreenModeExclusiveFullScreenTitle	Wyłączny pełny ekran
+Setting/&FullScreenModeExclusiveFullScreenDescription	Gra zmienia rozdzielczość monitora i korzysta z niego na wyłączność.
+Setting/&FullScreenModeFullScreenWindowTitle	Okno pełnoekranowe
+Setting/&FullScreenModeFullScreenWindowDescription	Gra działa w oknie zajmującym cały ekran, w rozdzielczości pulpitu. Inne wybrane rozdzielczości są do niego skalowane.
+Setting/&FullScreenModeMaximizedWindowTitle	Okno zmaksymalizowane
+Setting/&FullScreenModeMaximizedWindowDescription	Gra tworzy zmaksymalizowane okno.
+Setting/&FullScreenModeWindowedTitle	W oknie
+Setting/&FullScreenModeWindowedDescription	Gra działa w zwykłym oknie.
+Setting/&CustomQualityTitle	Własna jakość
+Setting/&CustomQualityDescription	Pozwala zmienić domyślne parametry jakości.
+Setting/&ShadowQualityTitle	Jakość cieni
+Setting/&ShadowQualityDescription	Wybierz rozdzielczość cieni. Im wyższa, tym większe obciążenie komputera.
+Setting/&ShadowQualityLowDescription	Niska rozdzielczość cieni.
+Setting/&ShadowQualityMediumDescription	Średnia rozdzielczość cieni.
+Setting/&ShadowQualityHighDescription	Wysoka rozdzielczość cieni.
+Setting/&ShadowQualityVeryHighDescription	Bardzo wysoka rozdzielczość cieni.
+Setting/&ShadowDistanceTitle	Zasięg cieni
+Setting/&ShadowDistanceDescription	Określ największą odległość od kamery, w której widać cienie. Dalsze cienie nie są rysowane.
+Setting/&ShadowDistanceLowDescription	Mały zasięg cieni.
+Setting/&ShadowDistanceMediumDescription	Średni zasięg cieni.
+Setting/&ShadowDistanceHighDescription	Duży zasięg cieni.
+Setting/&ShadowDistanceVeryHighDescription	Bardzo duży zasięg cieni.
+Setting/&ShadowDistanceUltraDescription	Maksymalny zasięg cieni.
+Setting/&TextureQualityTitle	Jakość tekstur
+Setting/&TextureQualityDescription	Wybierz rozdzielczość tekstur. Niższa mniej obciąża komputer.
+Setting/&TextureQualityQuarterResTitle	Bardzo niska rozdzielczość
+Setting/&TextureQualityQuarterResDescription	Używaj tekstur o bardzo niskiej rozdzielczości.
+Setting/&TextureQualityHalfResTitle	Niska rozdzielczość
+Setting/&TextureQualityHalfResDescription	Używaj tekstur o niskiej rozdzielczości.
+Setting/&TextureQualityFullResTitle	Oryginalna rozdzielczość
+Setting/&TextureQualityFullResDescription	Używaj tekstur o oryginalnej rozdzielczości.
+Setting/&VolumetricLightingQualityTitle	Jakość oświetlenia wolumetrycznego
+Setting/&VolumetricLightingQualityDescription	Wybierz rozdzielczość efektów oświetlenia wolumetrycznego. Możesz je też wyłączyć. Przy niższej jakości niektóre efekty są niedostępne. Wyższa jakość poprawia obraz, ale bardziej obciąża komputer.
+Setting/&VolumetricLightingQualityDisabledTitle	Wyłączone
+Setting/&ClothesSimulationQualityDisabledTitle	Wyłączone
+Setting/&VerbalComponentDisabledTitle	Wyłączone
+Setting/&SomaticComponentDisabledTitle	Wyłączone
+Setting/&MaterialComponentDisabledTitle	Wyłączone
+Setting/&FSRDisabledTitle	Wyłączone
+Setting/&VolumetricLightingQualityDisabledDescription	Całkowicie wyłącz oświetlenie wolumetryczne.
+Setting/&VolumetricLightingQualityLowDescription	Niska rozdzielczość, większość efektów oświetlenia wolumetrycznego wyłączona.
+Setting/&VolumetricLightingQualityMediumDescription	Średnia rozdzielczość, część efektów oświetlenia wolumetrycznego wyłączona.
+Setting/&VolumetricLightingQualityHighDescription	Wysoka rozdzielczość, wszystkie efekty oświetlenia wolumetrycznego włączone.
+Setting/&ClothesSimulationQualityTitle	Jakość symulacji ubrań
+Setting/&ClothesSimulationQualityDescription	Wybierz jakość symulacji fizyki ubrań. Możesz ją też wyłączyć. Wyższa jakość obejmuje więcej postaci na ekranie, ale bardziej obciąża komputer.
+Setting/&ClothesSimulationQualityDisabledDescription	Całkowicie wyłącz symulację ubrań.
+Setting/&ClothesSimulationQualityImportantTitle	Tylko ważne postacie
+Setting/&ClothesSimulationQualityImportantDescription	Włącz symulację ubrań tylko dla głównych postaci.
+Setting/&DepthOfFieldTitle	Głębia ostrości
+Setting/&DepthOfFieldDescription	Włącz lub wyłącz efekt imitujący ostrość obiektywu.
+Setting/&AmbientOcclusionTitle	Okluzja otoczenia
+Setting/&AmbientOcclusionDescription	Włącz lub wyłącz okluzję otoczenia. Ten pełnoekranowy efekt przyciemnia zagięcia, otwory, przecięcia i powierzchnie znajdujące się blisko siebie.
+Setting/&AntiAliasingTitle	Wygładzanie krawędzi
+Setting/&AntiAliasingDescription	Wybierz sposób wygładzania krawędzi. Możesz też wyłączyć ten efekt.
+Setting/&AntiAliasingNoneDescription	Całkowicie wyłącz wygładzanie krawędzi.
+Setting/&AntiAliasingFastApproximateAntialiasingTitle	FXAA
+Setting/&AntiAliasingFastApproximateAntialiasingDescription	Szybkie wygładzanie krawędzi (FXAA) obciąża komputer najmniej i jest zalecane dla słabszych maszyn.
+Setting/&AntiAliasingTemporalAntialiasingTitle	TAA
+Setting/&AntiAliasingTemporalAntialiasingDescription	Czasowe wygładzanie krawędzi (TAA) to bardziej zaawansowana technika. Znacznie lepiej wygładza krawędzie w ruchu, ale obciąża komputer bardziej niż FXAA.
+Setting/&BrightnessTitle	Jasność
+Setting/&BrightnessDescription	Dostosuj jasność gry do swojego ekranu.
+Setting/&ContrastTitle	Kontrast
+Setting/&ContrastDescription	Dostosuj kontrast gry do swojego ekranu.
+Setting/&DiceVisibilityTitle	Widoczność kości
+Setting/&DiceStyleTitle	Styl kości
+Setting/&PartyD20StyleDescription	Styl kości k20 drużyny
+Setting/&PartyD20StyleTitle	k20 drużyny
+Setting/&PartySecondaryD20StyleDescription	Styl drugiej kości drużyny przy rzucie z ułatwieniem lub utrudnieniem
+Setting/&PartySecondaryD20StyleTitle	Druga k20 drużyny (ułatw./utrudn.)
+Setting/&EnemyD20StyleDescription	Styl kości k20 wrogów
+Setting/&EnemyD20StyleTitle	k20 wrogów
+Setting/&EnemySecondaryD20StyleDescription	Styl drugiej kości wrogów przy rzucie z ułatwieniem lub utrudnieniem
+Setting/&EnemySecondaryD20StyleTitle	Druga k20 wrogów (ułatw./utrudn.)
+Setting/&ToggleKeyboardDescription	Pozwala zmienić klawisze przypisane do poleceń gry
+Setting/&ToggleKeyboardTitle	Klawiatura
+Setting/&GeneralHeaderTitle	Ogólne
+Setting/&CancelTitle	Anuluj
+Setting/&PlayPauseTitle	Graj/pauza/przyspiesz turę
+Setting/&QuickSaveTitle	Szybki zapis
+Setting/&QuickLoadTitle	Szybkie wczytanie
+Setting/&ToggleMapTitle	Pokaż/ukryj mapę
+Setting/&PartyJournalTitle	Dziennik drużyny
+Setting/&BestiaryTitle	Bestiariusz
+Setting/&ShowDetailedInformationTitle	Podświetl elementy interaktywne
+Setting/&CharacterControlHeaderTitle	Sterowanie postacią
+Setting/&InspectCharacterTitle	Obejrzyj postać
+Setting/&CastSpellTitle	Rzuć czar
+Setting/&EndTurnTitle	Zakończ turę
+Setting/&SelectNextCharacterTitle	Wybierz następną postać
+Setting/&SelectAllCharactersTitle	Wybierz wszystkie postacie
+Setting/&SelectCharacter1Title	Wybierz postać 1
+Setting/&SelectCharacter2Title	Wybierz postać 2
+Setting/&SelectCharacter3Title	Wybierz postać 3
+Setting/&SelectCharacter4Title	Wybierz postać 4
+Setting/&EnablePlanarTargettingDescription	Pozwala ograniczyć wybór celu do płaszczyzny poziomej zamiast pełnego 3D.
+Setting/&EnablePlanarTargettingTitle	Celowanie w płaszczyźnie
+Setting/&CameraControlHeaderTitle	Sterowanie kamerą
+Setting/&LeftTitle	W lewo
+Setting/&RightTitle	W prawo
+Setting/&ForwardTitle	Do przodu
+Setting/&BackwardTitle	Do tyłu
+Setting/&RotateCCWTitle	Obróć przeciwnie do zegara
+Setting/&RotateCWTitle	Obróć zgodnie z zegarem
+Setting/&HeldZoomTitle	Przytrzymaj, by przybliżyć postać
+Setting/&ZoomInTitle	Przybliż
+Setting/&ZoomOutTitle	Oddal
+Setting/&KeyMappingUnboundTitle	Nieprzypisane
+Setting/&KeyMappingImmutableDescription	Tego klawisza nie można zmienić.
+Setting/&InputKeyTitle	Naciśnij klawisz
+Setting/&DefaultDescription	Przywraca domyślne wartości w tej kategorii ustawień
+Setting/&DefaultTitle	Domyślne
+Setting/&PreserveRandomSeedDescription	Zachowuje stan losowania po wczytaniu gry, dzięki czemu wyniki walki będą takie same. Rzuty w rozmowach są zawsze losowane na nowo, nawet gdy ta opcja jest włączona.
+Setting/&PreserveRandomSeedTitle	Zachowaj stan losowania
+Setting/&ClothesSimulationQualityAlwaysTitle	Do ustalenia
+Setting/&RefreshRateDescription	Częstotliwość odświeżania (Hz) wybranej rozdzielczości
+Setting/&RefreshRateTitle	Częstotliwość odświeżania
+Setting/&DisplayHeaderTitle	Ekran
+Setting/&GameplayHeaderTitle	Rozgrywka
+Setting/&CameraHeaderTitle	Kamera
+Setting/&SpellComponentsHeaderTitle	Komponenty czarów
+Setting/&VerbalComponentDescription	Określa wymagania dla czarów z komponentem werbalnym.
+Setting/&VerbalComponentTitle	Komponenty werbalne
+Setting/&VerbalComponentDisabledDescription	Bohaterowie nie muszą móc mówić, aby rzucać czary z komponentem werbalnym.
+Setting/&VerbalComponentFullDescription	Bohaterowie muszą móc mówić, aby rzucać czary z komponentem werbalnym.
+Setting/&VerbalComponentFullTitle	Pełne
+Setting/&SomaticComponentFullTitle	Pełne
+Setting/&MaterialComponentFullTitle	Pełne
+Setting/&SomaticComponentDescription	Określa wymagania dla czarów z komponentem somatycznym.
+Setting/&SomaticComponentTitle	Komponenty somatyczne
+Setting/&SomaticComponentDisabledDescription	Bohaterowie nie potrzebują wolnej ręki, aby rzucać czary z komponentem somatycznym.
+Setting/&MaterialComponentDescription	Określa wymagania dla czarów z komponentem materialnym.
+Setting/&MaterialComponentTitle	Komponenty materialne
+Setting/&MaterialComponentDisabledDescription	Komponenty materialne nie są wymagane.
+Setting/&MaterialComponentBasicDescription	Czary z komponentem materialnym wymagają fokusu magicznego lub sakwy z komponentami.
+Setting/&MaterialComponentBasicTitle	Podstawowe
+Setting/&MaterialComponentFullDescription	Czary ze zwykłym komponentem materialnym wymagają fokusu magicznego lub sakwy z komponentami. Czary wymagające konkretnego komponentu wymagają właśnie jego.
+Setting/&OtherHeaderTitle	Inne
+Setting/&DifficultySettingsHeaderTitle	Poziom trudności: można go zmienić w trakcie gry
+Setting/&DifficultyPresetTitle	Poziom trudności
+Setting/&DifficultyPresetDescription	Wybierz jeden z gotowych poziomów trudności.
+Setting/&DifficultyPresetPreset1Title	Tryb fabularny
+Setting/&DifficultyPresetPreset1Description	Dla osób, które wolą skupić się na fabule. Eksploracja i walka są uproszczone.
+Setting/&DifficultyPresetPreset2Title	Tryb odkrywcy
+Setting/&DifficultyPresetPreset2Description	Dla osób, które nie znają taktycznych gier RPG lub tych zasad.
+Setting/&DifficultyPresetPreset3Title	Tryb autentyczny
+Setting/&DifficultyPresetPreset3Description	Dla osób, które chcą grać na prawdziwych zasadach stołowych.
+Setting/&DifficultyPresetPreset4Title	Tryb zbieracza
+Setting/&DifficultyPresetPreset4Description	Dla osób gotowych na trudniejsze wyzwanie.
+Setting/&DifficultyPresetPreset5Title	Tryb kataklizmu
+Setting/&DifficultyPresetPreset5Description	Dla osób, które chcą rzucić wyzwanie losowi. Będzie bolało. Bardzo.
+Setting/&CustomDifficultyTitle	Własny poziom trudności
+Setting/&CustomDifficultyDescription	Pozwala samodzielnie wybrać ustawienia.
+Setting/&BattleSettingsHeaderTitle	Walka
+Setting/&DamageTakenAllyMultiplierTitle	Otrzymywane obrażenia
+Setting/&DamageTakenAllyMultiplierDescription	Zmienia obrażenia otrzymywane przez bohaterów i kluczowe postacie niezależne.
+Setting/&DisableEnemyCritsTitle	Wyłącz trafienia krytyczne wrogów
+Setting/&DisableEnemyCritsDescription	Trafienia krytyczne wrogów zadają zwykłe obrażenia.
+Setting/&AiUsesPowerfulMovesMoreOftenTitle	Groźniejsza SI
+Setting/&AiUsesPowerfulMovesMoreOftenDescription	Potwory częściej używają potężnych ataków (np. czarów obszarowych) i spychają postacie w przepaść.
+Setting/&AiTargetsHelplessCharactersTitle	Bezlitosna SI
+Setting/&AiTargetsHelplessCharactersDescription	Potwory atakują nieprzytomne i umierające postacie, aby je dobić.
+Setting/&EnemyHpMultiplierTitle	Mnożnik zdrowia wrogów
+Setting/&EnemyHpMultiplierDescription	Mnoży punkty wytrzymałości wrogów przez wybraną wartość.
+Setting/&SavingThrowAllyModifierTitle	Rzuty obronne sojuszników
+Setting/&SavingThrowAllyModifierDescription	Wszystkie rzuty obronne przyjaznych postaci otrzymują ten modyfikator.
+Setting/&SavingThrowEnemyModifierTitle	Rzuty obronne wrogów
+Setting/&SavingThrowEnemyModifierDescription	Wszystkie rzuty obronne wrogów otrzymują ten modyfikator.
+Setting/&AttackRollAllyModifierTitle	Rzuty na atak sojuszników
+Setting/&AttackRollAllyModifierDescription	Wszystkie rzuty na atak przyjaznych postaci otrzymują ten modyfikator.
+Setting/&AttackRollEnemyModifierTitle	Rzuty na atak wrogów
+Setting/&AttackRollEnemyModifierDescription	Wszystkie rzuty na atak wrogów otrzymują ten modyfikator.
+Setting/&AbilityCheckAllyModifierTitle	Testy cech sojuszników
+Setting/&AbilityCheckAllyModifierDescription	Wszystkie testy cech przyjaznych postaci otrzymują ten modyfikator.
+Setting/&AbilityCheckEnemyModifierTitle	Testy cech wrogów
+Setting/&AbilityCheckEnemyModifierDescription	Wszystkie testy cech wrogów otrzymują ten modyfikator.
+Setting/&AutoreviveTitle	Automatyczne ożywianie
+Setting/&AutoreviveDescription	Postacie są automatycznie ożywiane po walce, jeśli przeżyła choć jedna z nich.
+Setting/&HeatlhAndRestSettingsHeaderTitle	Zdrowie i odpoczynek
+Setting/&CompanionsRestTitle	Odpoczynek towarzyszy
+Setting/&CompanionsRestDescription	Kluczowe postacie niezależne i towarzysze w pełni zdrowieją podczas krótkiego odpoczynku.
+Setting/&NoFoodNeededTitle	Jedzenie niepotrzebne
+Setting/&NoFoodNeededDescription	Postacie mogą odbyć długi odpoczynek nawet bez jedzenia.
+Setting/&MaxHpOnHitDiceTitle	Maksymalne leczenie z Kości Wytrzymałości
+Setting/&MaxHpOnHitDiceDescription	Kość Wytrzymałości użyta podczas krótkiego odpoczynku przywraca maksymalną liczbę punktów.
+Setting/&MaxHpOnLevelUpTitle	Maksymalne zdrowie przy awansie
+Setting/&MaxHpOnLevelUpDescription	Przy awansie zdrowie postaci rośnie o maksymalną wartość.
+Setting/&InventorySettingsHeaderTitle	Ekwipunek
+Setting/&EncumbranceRuleTypeTitle	Zasady obciążenia
+Setting/&EncumbranceRuleTypeDescription	Wybierz zasady obciążenia używane w grze.
+Setting/&EncumbranceRuleTypeDefaultTitle	Stołowe
+Setting/&EncumbranceRuleTypeDefaultDescription	Postacie mogą nieść do 15x SIŁ.
+Setting/&EncumbranceRuleTypeVariantTitle	Solasta (wariant)
+Setting/&EncumbranceRuleTypeVariantDescription	Postacie mogą nieść do 15x SIŁ, ale są obciążone powyżej 5x SIŁ i mocno obciążone powyżej 10x SIŁ.
+Setting/&EncumbranceRuleTypeEasyTitle	Uproszczone
+Setting/&EncumbranceRuleTypeEasyDescription	Postacie mogą nieść do 150x SIŁ.
+Setting/&SpellcastingSettingsHeaderTitle	Rzucanie czarów
+Setting/&NeverLoseConcentrationOnSpellsTitle	Nigdy nie trać koncentracji
+Setting/&NeverLoseConcentrationOnSpellsDescription	Postać skoncentrowana na czarze nie musi wykonywać rzutu obronnego na Kondycję po otrzymaniu obrażeń.
+Setting/&ScrollsCanBeUsedByAnyCharacterTitle	Uniwersalne zwoje
+Setting/&ScrollsCanBeUsedByAnyCharacterDescription	Każda postać może użyć zwoju, nawet jeśli czaru nie ma na jej liście.
+Setting/&RandomnessSettingsHeaderTitle	Rzuty kośćmi
+Setting/&RandomnessModeTitle	Tryb losowania
+Setting/&RandomnessModeDescription	Wybierz sposób losowania wyników rzutów kośćmi.
+Setting/&RandomnessModeTrueRandomTitle	Pełna losowość
+Setting/&RandomnessModeTrueRandomDescription	Twoje szczęście zależy od bogów kości.
+Setting/&RandomnessModeNiceDiceTitle	Karmiczne kości
+Setting/&RandomnessModeNiceDiceDescription	Słabe rzuty zwiększają szansę gracza na dobry wynik.
+Setting/&ForceCritEveryFewRollsTitle	Gwarantowany krytyk
+Setting/&ForceCritEveryFewRollsDescription	Gwarantuje graczowi trafienie krytyczne co najmniej raz na 15 rzutów.
+Setting/&StorySettingsHeaderTitle	Fabuła
+Setting/&ForceSuccessOnDialogRollsTitle	Zawsze udane testy w rozmowach
+Setting/&ForceSuccessOnDialogRollsDescription	Każdy test umiejętności w rozmowie kończy się sukcesem.
+Setting/&AlwaysDisplayDialogChancesTitle	Zawsze pokazuj szanse w rozmowach
+Setting/&AlwaysDisplayDialogChancesDescription	Szansa powodzenia testu jest widoczna zawsze, a nie tylko po udanym teście Intuicji.
+Setting/&UnlockAllBestiaryContentTitle	Pełny bestiariusz
+Setting/&UnlockAllBestiaryContentDescription	Bestiariusz pokazuje wszystkie informacje o stworzeniach. Nie zastępuje to testów Przetrwania w zdolnościach takich jak Ulubiony wróg Łowcy.
+Setting/&DisableRandomEncountersTitle	Wyłącz losowe spotkania
+Setting/&DisableRandomEncountersDescription	Usuwa wszystkie losowe spotkania podczas podróży po mapie świata, poza fabularnymi.
+Setting/&ExplorationSettingsHeaderTitle	Eksploracja
+Setting/&AuthorizeRetryOnGadgetsTitle	Powtarzanie testów eksploracji
+Setting/&AuthorizeRetryOnGadgetsDescription	Pozwala ponownie otwierać zamek lub rozbrajać pułapkę po nieudanej próbie tej samej postaci.
+Setting/&AutoDetectTrapsTitle	Automatyczne wykrywanie pułapek
+Setting/&AutoDetectTrapsDescription	Pobliskie pułapki są wykrywane automatycznie, nawet jeśli zwykle wymagałoby to testu.
+Setting/&ForceCraftingRollSuccessTitle	Zawsze udane wytwarzanie
+Setting/&ForceCraftingRollSuccessDescription	Każdy rzut na wytwarzanie automatycznie kończy się sukcesem.
+Setting/&NoToolRequirementTitle	Narzędzia niepotrzebne
+Setting/&NoToolRequirementDescription	Postacie mogą wytwarzać przedmioty oraz otwierać skrzynie i drzwi bez narzędzi.
+Setting/&SomaticComponentFullDescription	Postacie muszą mieć wolną rękę.
+Setting/&QualityHeaderTitle	Jakość
+Setting/&FSRQualityTitle	Jakość
+Setting/&ColorCalibrationHeaderTitle	Kalibracja kolorów
+Setting/&FasterTravelOnWorldMapTitle	Szybsza podróż po mapie świata
+Setting/&FasterTravelOnWorldMapDescription	Zwiększa prędkość podróży po mapie świata.
+Setting/&ScrollSensitivityDescription	Określa prędkość przewijania kółkiem myszy.
+Setting/&ScrollSensitivityTitle	Czułość przewijania
+Setting/&ShadowsTitle	Cienie
+Setting/&ShadowsDescription	Włącz lub wyłącz cienie.
+Setting/&SubtitlesHeaderTitle	Napisy
+Setting/&SubtitlesEnabledDescription	Włącz lub wyłącz napisy w przerywnikach filmowych.
+Setting/&SubtitlesEnabledTitle	Włączone
+Setting/&SubtitlesDisplaySpeakerNameDescription	Pokazuj imię mówiącej postaci w przerywnikach filmowych.
+Setting/&SubtitlesDisplaySpeakerNameTitle	Pokazuj imię mówiącego
+Setting/&SubtitlesBlackBackgroundDescription	Pokazuj czarne tło pod napisami.
+Setting/&SubtitlesBlackBackgroundTitle	Czarne tło
+Setting/&AllowAttuningUnknownItemsTitle	Uproszczona identyfikacja i dostrojenie
+Setting/&AllowAttuningUnknownItemsDescription	Wszystkie przedmioty w ekwipunku są automatycznie zidentyfikowane i zawsze można się do nich dostroić. Zmiana jest odwracalna: po wyłączeniu opcji niezidentyfikowane przedmioty znów będą nieznane.
+Setting/&MoveCameraWithScreenBordersTitle	Przesuwanie kamery krawędziami ekranu
+Setting/&SpellbookPagesConstraintTitle	Limit stron księgi czarów
+Setting/&SpellbookPagesConstraintDescription	Po włączeniu księga czarów mieści tylko tyle czarów, na ile pozwala liczba stron (zwykle 100). Każdy zapisany czar, z awansu lub ze zwoju, zajmuje tyle stron, ile wynosi jego poziom. Przed końcem kampanii Czarodziej może potrzebować kolejnej księgi, a bez niej nie będzie mógł awansować.
+Setting/&FadingFogOfWarTitle	Animowana mgła wojny
+Setting/&VocalSpellIncantationTitle	Włącz głosowe inkantacje czarów z komponentem werbalnym.
+Setting/&FSRTitle	AMD FidelityFX Super Resolution
+Setting/&FSRDescription	Zwiększa wydajność karty graficznej przez czasowe skalowanie obrazu. Możesz wybrać bardzo wysoką jakość z niewielkim zyskiem albo tryb wydajności z wyraźniej poszarpanymi krawędziami.
+Setting/&FSRDisabledDescription	Używaj natywnej rozdzielczości (100%).
+Setting/&FSRUltraQualityTitle	Ultra jakość
+Setting/&FSRUltraQualityDescription	Używaj rozdzielczości bliskiej natywnej (77%).
+Setting/&FSRQualityDescription	Używaj niższej rozdzielczości (67%).
+Setting/&FSRBalancedTitle	Zrównoważony
+Setting/&FSRBalancedDescription	Używaj jeszcze niższej rozdzielczości (59%).
+Setting/&FSRPerformanceTitle	Wydajność
+Setting/&FSRPerformanceDescription	Używaj bardzo niskiej rozdzielczości (50%).
