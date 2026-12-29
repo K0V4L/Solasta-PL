@@ -25,7 +25,7 @@ NPC/&NPC_BanditTitle	Bandyta
 NPC/&NPC_BericSunblazeTitle	Marszałek Beric Sunblaze
 NPC/&NPC_BerylStonebeardTitle	Beryl Stonebeard
 NPC/&NPC_BradfordRavensworthTitle	Bradford Ravensworth
-NPC/&NPC_CeiwadSilverflowerTitle	Księżniczka Ceiwad Silverflower
+NPC/&NPC_CeiwadSilverflowerTitle	Księżna Ceiwad Silverflower
 NPC/&NPC_CitizenTitle	Mieszkaniec
 NPC/&DLC3_NPC_WhiteCity_Citizen_Title	Mieszkaniec
 NPC/&NPC_CityGuardTitle	Strażnik miejski
@@ -494,7 +494,7 @@ Quest/&Quest_Background_Aristocrat_Title	Dziedzictwo nieufności
 Quest/&Quest_Background_Lawkeeper_Close1_Outcome1Description	Odkrywacie, że kapral Dann potajemnie spotyka się z ukochaną osobą. Sprawa zamknięta.
 Quest/&Quest_Background_Lawkeeper_Close1Description	Idźcie za kapralem Dannem i sprawdźcie, dokąd chodzi.
 Quest/&Quest_Background_Lawkeeper_Close1Title	Idźcie za kapralem Dannem
-Quest/&Quest_Background_Lawkeeper_Close2_Outcome1Description	Przyłapujecie Gartha, który chyba kradnie skrzynię, ale okazuje się, że wykonuje specjalne zadanie dla samej księżniczki. Sprawa zamknięta.
+Quest/&Quest_Background_Lawkeeper_Close2_Outcome1Description	Przyłapujecie Gartha, który chyba kradnie skrzynię, ale okazuje się, że wykonuje specjalne zadanie dla samej księżnej. Sprawa zamknięta.
 Quest/&Quest_Background_Lawkeeper_Close2Description	Znajdźcie Gartha na posterunku przy bramie Dziedzińca Słonecznego Blasku. Obserwujcie go i dowiedzcie się, co knuje.
 Quest/&Quest_Background_Lawkeeper_Close2Title	Idźcie na Dziedziniec Słonecznego Blasku
 Quest/&Quest_Background_Lawkeeper_Close3_Outcome1Description	Okazuje się, że Tradtsson po prostu handluje elfickim alkoholem i nie chce, by dowiedzieli się koledzy z ambasady. Nic nielegalnego. Sprawa zamknięta.
@@ -1156,7 +1156,7 @@ NPC/&NPC_Coparann_Archivist_Title	Archiwista
 NPC/&NPC_Arrok_Title	Arrok
 Quest/&Caer_Cyflen_Quest_Council03_03_Visit_The_ResidenceTitle	Odwiedźcie rezydencję
 Quest/&Caer_Cyflen_Quest_Council03_03_Visit_The_ResidenceDescription	Idźcie na Dziedziniec Słonecznego Blasku, porozmawiajcie z kamerdynerem Ravensworthem i zajmijcie pokoje w rezydencji.
-Quest/&Caer_Cyflen_Quest_Council03_03_Visit_The_Residence_Outcome1Description	Odwiedzacie rezydencję, w której przyjmuje się gości księżniczki. To wielki zaszczyt. Możecie tam odtąd nocować i codziennie znajdziecie tam świeże jedzenie.
+Quest/&Caer_Cyflen_Quest_Council03_03_Visit_The_Residence_Outcome1Description	Odwiedzacie rezydencję, w której przyjmuje się gości księżnej. To wielki zaszczyt. Możecie tam odtąd nocować i codziennie znajdziecie tam świeże jedzenie.
 Quest/&Caer_Cyflen_Quest_Council03_04_FindOtherGemsTitle	Znajdźcie pozostałe klejnoty
 Quest/&Caer_Cyflen_Quest_Council03_04_FindOtherGemsDescription	Idźcie tropem klejnotów.
 Quest/&Caer_Cyflen_Quest_Council03_04_FindOtherGems_Outcome1Description	Jesteście teraz starszymi wysłannikami Rady Dziedzictwa. Wszyscy liczą, że znajdziecie brakujące klejnoty Korony Magistra. Sama Korona podpowiada wam, gdzie ich szukać. Idźcie tym tropem i skompletujcie Koronę!
@@ -1458,7 +1458,7 @@ Quest/&Caer_Cyflen_Quest_Council04_18_FindTheCrown_Outcome1Description	Odkrywaci
 Quest/&Caer_Cyflen_Quest_Council04_19_FightInfiltratorsTitle	Powstrzymajcie szpiegów
 Quest/&Caer_Cyflen_Quest_Council04_19_FightInfiltratorsDescription	Znaleźliście szpiegów! Próbują uciec z Koroną przez Wielką Bramę! Powstrzymajcie ich za wszelką cenę!
 Quest/&Caer_Cyflen_Quest_Council04_19_FightInfiltrators_Outcome1Description	Nie zdążyliście powstrzymać szpiegów! Uciekli z Koroną!
-Quest/&Caer_Cyflen_Quest_Council04_20_TakeLongRestDescription	To niesamowite odkrycie. Księżniczka Ceiwad Silverflower to smoczyca w przebraniu! Tak jak mistrzowie z Arcaneum Manacalonu, ukrywa swoją moc pod postacią elfki. Pomogła wam zabić pozostałych szpiegów i zleciła powstrzymanie planów Soraków. Odbądźcie długi odpoczynek w bańce zatrzymanego czasu, a potem użyjcie Wielkiej Bramy, by przenieść się do Aer Elai, serca Jałowych Ziem, dotrzeć do Szczeliny i zapobiec drugiemu Kataklizmowi.
+Quest/&Caer_Cyflen_Quest_Council04_20_TakeLongRestDescription	To niesamowite odkrycie. Księżna Ceiwad Silverflower to smoczyca w przebraniu! Tak jak mistrzowie z Arcaneum Manacalonu, ukrywa swoją moc pod postacią elfki. Pomogła wam zabić pozostałych szpiegów i zleciła powstrzymanie planów Soraków. Odbądźcie długi odpoczynek w bańce zatrzymanego czasu, a potem użyjcie Wielkiej Bramy, by przenieść się do Aer Elai, serca Jałowych Ziem, dotrzeć do Szczeliny i zapobiec drugiemu Kataklizmowi.
 Quest/&Caer_Cyflen_Quest_Council04_20_TakeLongRest_Outcome1Description	Po długim odpoczynku jesteście gotowi wkroczyć do serca Jałowych Ziem.
 Quest/&Caer_Cyflen_Quest_Council04_21_UseTheMajorGateTitle	Użyjcie Wielkiej Bramy
 Quest/&DLC1_Secondary_Quest_Forge_08_STEP_01Title	Użyjcie Wielkiej Bramy
