@@ -21,6 +21,7 @@ TU = Path(__file__).resolve().parent
 ZNACZNIK = b"SOLASTA-PL\0\0"
 KOPIA = ".oryginal"
 JEZYK = "Portuguese"
+NAZWA_JEZYKA = "Setting/&TextLanguagept-BR"
 OGONKI = str.maketrans("ąćęłńóśźżĄĆĘŁŃÓŚŹŻ", "acelnoszzACELNOSZZ")
 STEAM = "~/Library/Application Support/Steam/steamapps/common"
 
@@ -163,6 +164,10 @@ def wstaw_polski(b, bez_ogonkow=False):
             tekst = tlum.pop(klucz)
             if bez_ogonkow:
                 tekst = tekst.translate(OGONKI)
+            if klucz.startswith(NAZWA_JEZYKA):
+                # Lista języków jest wyświetlana w bieżącym języku gry,
+                # więc nazwa "Polski" musi być w każdym z nich.
+                jezyki[:] = [tekst.encode()] * len(jezyki)
             jezyki[cel] = tekst.encode()
             ile += 1
         else:
