@@ -1,0 +1,1971 @@
+Action/&ActionDisarmDescription	Kliknij, aby rozbroić tę pułapkę.
+Action/&ActionManipulateDescription	Kliknij, aby użyć tego obiektu.
+Action/&ActionObserveDescription	Kliknij, aby zbadać ten obiekt.
+Action/&ActionStatusAvailableDescription	Tej akcji można użyć w turze postaci.
+Action/&ActionStatusCannotPerformDescription	To stworzenie nie może wykonać takiej akcji.
+Action/&ActionStatusEngagedDescription	Akcja w toku. Do jej zakończenia nie można użyć innych akcji tego samego typu (głównej, dodatkowej itd.).
+Action/&ActionStatusIrrelevantDescription	Ta akcja nic tu nie da. Spróbuj czegoś innego.
+Action/&ActionStatusNoLongerAvailableDescription	Akcja niedostępna: wybrano inną akcję tego samego typu (główną, dodatkową itd.).
+Action/&ActionStatusOutOfUsesDescription	Akcja niedostępna: brak użyć lub amunicji.
+Action/&ActionStatusSpentDescription	Akcja została już użyta w tej turze.
+Action/&ActionStatusUnavailableDescription	Akcja niedostępna w tej turze.
+Action/&ActionTypeBonusAvailableMultipleDescription	Ta akcja dodatkowa jest dostępna!
+Action/&ActionTypeBonusAvailableSingleDescription	Twoja akcja dodatkowa jest dostępna!
+Action/&ActionTypeBonusDescription	Akcję dodatkową dają specjalne moce i czary oraz broń trzymana w drugiej ręce.
+Action/&ActionTypeBonusTitle	Dodatkowa
+Action/&ActionTypeBonusUnavailableMultipleDescription	Ta akcja dodatkowa została wykorzystana.
+Action/&ActionTypeBonusUnavailableSingleDescription	Twoja akcja dodatkowa została wykorzystana.
+Action/&ActionTypeFreeOnceAvailableMultipleDescription	Ta darmowa akcja jest dostępna!
+Action/&ActionTypeFreeOnceAvailableSingleDescription	Twoja darmowa akcja jest dostępna!
+Action/&ActionTypeFreeOnceDescription	W swojej turze możesz wykonać pewne darmowe akcje, np. schować broń lub upuścić przedmiot.
+Action/&ActionTypeFreeOnceTitle	Darmowa
+Action/&ActionTypeFreeOnceUnavailableMultipleDescription	Ta darmowa akcja została wykorzystana.
+Action/&ActionTypeFreeOnceUnavailableSingleDescription	Twoja darmowa akcja została wykorzystana.
+Action/&ActionTypeMainAvailableMultipleDescription	Ta akcja główna jest dostępna!
+Action/&ActionTypeMainAvailableSingleDescription	Twoja akcja główna jest dostępna!
+Action/&ActionTypeMainDescription	Akcja główna to najważniejsza rzecz, którą robisz w swojej turze, np. ruch, atak, rzucenie czaru lub użycie zdolności.
+Action/&ActionTypeMainTitle	Akcje główne
+Action/&ActionTypeMainUnavailableMultipleDescription	Ta akcja główna została wykorzystana.
+Action/&ActionTypeMainUnavailableSingleDescription	Twoja akcja główna została wykorzystana.
+Action/&ActionTypeMoveDescription	Akcja ruchu zwykle polega na wydaniu punktów szybkości na przemieszczenie się. Skoki i wspinaczka wymagają testów cech.
+Action/&ActionTypeMoveTitle	Ruch
+Action/&MoveTitle	Ruch
+Action/&ActionTypeOtherDescription	Inne akcje są darmowe lub kosztują punkty ruchu.
+Action/&ActionTypeOtherTitle	Inne
+Action/&ActionTypeReactionAvailableMultipleDescription	Ta reakcja jest dostępna!
+Action/&ActionTypeReactionAvailableSingleDescription	Twoja reakcja jest dostępna!
+Action/&ActionTypeReactionDescription	Pewne okoliczności pozwalają na reakcję, np. atak okazyjny.
+Action/&ActionTypeReactionTitle	Reakcja
+Action/&ActionTypeReactionUnavailableMultipleDescription	Ta reakcja została wykorzystana.
+Action/&ActionTypeReactionUnavailableSingleDescription	Twoja reakcja została wykorzystana.
+Action/&ActionUnlockDescription	Kliknij, aby otworzyć ten obiekt.
+Action/&AssignTargetDescription	Możesz wybrać nowy cel dla: {0}.
+Action/&AssignTargetTitle	Cel
+Action/&AttackCoverFullDescription	Cel ma pełną osłonę za przeszkodą.
+Action/&AttackCoverHalfDescription	Cel ma osłonę w połowie ({0} KP).
+Action/&AttackCoverThreeQuartersDescription	Cel ma osłonę w trzech czwartych ({0} KP).
+Action/&AttackDescription	Zaatakuj wroga tą bronią: {0} ({1} do trafienia)\n {2}
+Action/&AttackExecuteAdvantageDescription	Zaatakuj cel z ułatwieniem!
+Action/&AttackExecuteDescription	Zaatakuj cel!
+Action/&AttackExecuteDisadvantageDescription	Zaatakuj cel z utrudnieniem.
+Action/&AttackIterativeDescription	Liczba ataków w twojej turze: {0}. Możesz przeplatać je ruchem.
+Action/&AttackTitle	Atak
+Action/&BlockAttackDescription	Utrudnij wrogowi atak na pobliskiego sojusznika.
+Action/&BlockAttackTitle	Zablokuj atak
+Action/&CastDescription	Wybierz i rzuć czar.
+Action/&CastRitualDescription	Rzuć czar jako rytuał (trwa 10 minut, nie zużywa komórki czaru).
+Action/&CastRitualTitle	Rytuał
+Action/&CastSpellHigherSlotAddDiceTile	Dodatkowe kości efektu: {0}.
+Action/&CastSpellHigherSlotAddDieTile	Dodatkowa kość efektu: {0}.
+Action/&CastSpellHigherSlotAddHPTile	Dodatkowe punkty wytrzymałości: {0}.
+Action/&CastSpellHigherSlotAddItemBonusTile	Zwiększa premię przedmiotu o {0}.
+Action/&CastSpellHigherSlotAddSpellLevelPluralTile	Dodatkowe poziomy czaru: {0}.
+Action/&CastSpellHigherSlotAddSpellLevelSingleTile	Dodatkowy poziom czaru: {0}.
+Action/&CastSpellHigherSlotAddSummonPluralTile	Dodatkowe wyczarowane stworzenia: {0}.
+Action/&CastSpellHigherSlotAddSummonSingleTile	Dodatkowe wyczarowane stworzenie: {0}.
+Action/&CastSpellHigherSlotAddTargetCellsTile	Dodatkowe pola: {0}.
+Action/&CastSpellHigherSlotAddTargetPluralTile	Dodatkowe cele: {0}.
+Action/&CastSpellHigherSlotAddTargetSingleTile	Dodatkowy cel: {0}.
+Action/&CastSpellHigherSlotAddTempHPTile	Dodatkowe tymczasowe punkty wytrzymałości: {0}.
+Action/&CastSpellHigherSlotTile	Rzuć czar, używając komórki poziomu {0}.
+Action/&CastTitle	Rzuć czar
+Action/&CautiousDescription	Włącz lub wyłącz tryb ostrożny. Ostrożna postać lepiej się skrada i łatwiej zauważa ukryte przedmioty i stworzenia.
+Action/&CautiousTitle	Ostrożnie
+Action/&ClimbDescription	Wspinaj się w górę lub w dół. Śliska pionowa powierzchnia wymaga też udanego testu Siły (Atletyka).
+Action/&ClimbTitle	Wspinaczka
+Action/&CunningActionDescription	Od 2. poziomu bystrość i zwinność pozwalają ci szybko się poruszać i działać. W każdej swojej turze walki możesz użyć akcji dodatkowej na Sprint lub Odwrót.
+Action/&CunningActionTitle	Sprytna akcja
+Action/&DashDescription	Sprint daje dodatkowy ruch w bieżącej turze, równy twojej szybkości po uwzględnieniu modyfikatorów.
+Action/&DashTitle	Sprint
+Action/&DisengageDescription	Po użyciu Odwrotu twój ruch nie prowokuje ataków okazyjnych do końca tury.
+Action/&DisengageTitle	Odwrót
+Action/&DodgeDescription	Wykonując Unik, skupiasz się wyłącznie na unikaniu ataków. Do początku twojej następnej tury ataki przeciwko tobie mają utrudnienie, jeśli widzisz atakującego, a rzuty obronne na Zręczność wykonujesz z ułatwieniem.
+Action/&DodgeTitle	Unik
+Action/&DropProneDescription	Możesz paść na ziemię bez zużycia szybkości. Aby się poruszać na leżąco, musisz się czołgać lub użyć magii, np. teleportacji. Czołganie kosztuje dwa razy więcej ruchu, a w trudnym terenie trzy razy więcej. Zyskujesz stan Powalony: ataki wręcz przeciwko tobie mają ułatwienie, ataki dystansowe utrudnienie, a twoje własne ataki mają utrudnienie.
+Action/&DropProneTitle	Padnij
+Action/&EnemyCreatureTitle	Wrogie stworzenie
+Action/&EnemyTargetHeaderTitle	{0} (wróg)
+Action/&EquipDescription	Załóż lub zdejmij przedmiot.
+Action/&EquipTitle	Załóż
+Action/&ExtinguishDescription	Ugaś płonący na tobie ogień.
+Action/&ExtinguishTitle	Ugaś
+Action/&FriendlyCreatureTitle	Przyjazne stworzenie
+Action/&FriendlyTargetHeaderTitle	{0} (sojusznik)
+Action/&HideDescription	Próbując się ukryć, wykonujesz test Zręczności (Skradanie). Po sukcesie ataki przeciwko tobie mają utrudnienie, a twoje ataki ułatwienie. Efekt trwa, dopóki nikt cię nie wykryje. Nie możesz się ukryć, gdy wróg cię widzi.
+Action/&HideTitle	Ukryj się
+Action/&InventoryDescription	Zarządzaj ekwipunkiem postaci.
+Action/&InventoryTitle	Ekwipunek
+Action/&JumpDescription	Wykonaj krótki lub długi skok.
+Action/&JumpTitle	Skok
+Action/&LevitateDescription	Przemieszczaj postać w górę i w dół.
+Action/&LevitateTitle	Lewitacja
+Action/&MoveDescription	Przemieść się w stronę celu na odległość do swojej szybkości. Ruch możesz dzielić między inne akcje.
+Action/&NeutralCreatureTitle	Neutralne stworzenie
+Action/&NeutralTargetHeaderTitle	{0} (neutralny)
+Action/&PickUpDescription	Podnieś przedmiot leżący pod postacią.
+Action/&PickUpTitle	Podnieś
+Action/&PowerDescription	Użyj mocy lub specjalnej zdolności.
+Action/&PowerTitle	Użyj mocy
+Action/&ReadyDescription	Odłóż atak na późniejszy moment tury.
+Action/&ReadyTitle	Przygotuj
+Action/&ShoveDescription	Użyj Siły, aby odepchnąć stworzenie o jedno pole lub je przewrócić. Cel musi być w zasięgu i najwyżej o jeden rozmiar większy od ciebie.
+Action/&ShoveTitle	Pchnij
+Action/&SpellCoverHalfDescription	Cel ma osłonę w połowie ({0} do rzutu obronnego).
+Action/&SpellCoverThreeQuartersDescription	Cel ma osłonę w trzech czwartych ({0} do rzutu obronnego).
+Action/&SpellExecuteDescription	Wybierz ten cel dla swojego czaru.
+Action/&StandUpDescription	Wstanie zużywa ruch równy połowie szybkości. Nie możesz wstać, jeśli masz za mało ruchu lub twoja szybkość wynosi 0.
+Action/&StandUpTitle	Wstań
+Action/&UseFunctionAdditionalChargePlural	Rzuć czar, zużywając dodatkowe ładunki przedmiotu: {0}.
+Action/&UseFunctionAdditionalChargeSingle	Rzuć czar, zużywając dodatkowy ładunek przedmiotu.
+Action/&UseItemDescription	Użyj specjalnych funkcji urządzenia lub magicznego przedmiotu.
+Action/&UseItemTitle	Użyj przedmiotu
+Action/&VampiricTouchDescription	Wykonaj atak wręcz czarem, zadając 3k6 obrażeń nekrotycznych. Odzyskujesz punkty wytrzymałości równe połowie zadanych obrażeń.
+Action/&VampiricTouchTitle	Wampiryczny dotyk
+Attribute/&ArmorClassDescription	Klasa Pancerza (KP) określa, jak dobrze stworzenie unika trafień w walce.
+Attribute/&ArmorClassTitle	KP
+Attribute/&AttacksNumberDescription	Liczba ataków, które postać może wykonać w turze.
+Attribute/&AttacksNumberTitle	Ataki
+Attribute/&ChannelDivinityNumberDescription	Liczba użyć Przywołania Boskości między odpoczynkami.
+Attribute/&ChannelDivinityNumberTitle	Użycia Przywołania Boskości
+Attribute/&CharacterLevelDescription	Łączny poziom doświadczenia postaci, suma poziomów wszystkich klas.
+Attribute/&CriticalThresholdDescription	Najniższy wynik 1k20, który daje trafienie krytyczne.
+Attribute/&CriticalThresholdTitle	Próg krytyczny
+Attribute/&ExperienceDescription	Obecna liczba punktów doświadczenia postaci. Do następnego poziomu potrzeba: {0} PD
+Attribute/&ExperienceTitle	Doświadczenie
+Attribute/&HealingPoolDescription	Pula punktów leczenia do kurowania ran lub usuwania dolegliwości.
+Attribute/&HealingPoolTitle	Pula leczenia
+Attribute/&HitDiceDescription	Liczba Kości Wytrzymałości zdobytych dzięki poziomom klasy. Można ich użyć do odzyskania zdrowia podczas odpoczynku.
+Attribute/&HitDiceTitle	Kości Wytrzymałości
+Attribute/&HitPointBonusPerLevelDescription	Dodatkowe punkty wytrzymałości zyskiwane na każdym poziomie oprócz Kości Wytrzymałości.
+Attribute/&HitPointBonusPerLevelTitle	Premia do punktów wytrzymałości na poziom
+Attribute/&HitPointsDescription	Liczba punktów wytrzymałości, po których utracie stworzenie traci przytomność lub ginie.
+Attribute/&HitPointsTitle	PW
+Attribute/&InitiativeDescription	Inicjatywa określa kolejność tur stworzeń w walce.
+Attribute/&InitiativeTitle	Inic.
+Attribute/&MovePointsDescription	Liczba pól, które stworzenie może pokonać w rundzie walki.
+Attribute/&MovePointsMaxFormat	z {0}
+Attribute/&MovePointsTitle	Ruch
+Attribute/&ProficiencyBonusDescription	Premię z biegłości dodajesz do rzutów, w których masz biegłość: ataków bronią, testów umiejętności i narzędzi, rzutów obronnych oraz ataków czarami, a także do stopnia trudności obrony przed twoimi czarami. Premia rośnie na poziomach 5, 9, 13 i 17, odzwierciedlając coraz większe doświadczenie postaci.
+Attribute/&ProficiencyBonusTitle	Biegł.
+Attribute/&SpeedDescription	Liczba pól, które postać może pokonać w turze.
+Attribute/&SpeedTitle	Szybkość
+Attribute/&SpeedUnitBurrowFormat	kopanie {0} {1}
+Attribute/&SpeedUnitClimbFormat	wspinaczka {0} {1}
+Attribute/&SpeedUnitFlyFormat	latanie {0} {1}
+Attribute/&SpeedUnitIncorporealFormat	bezcielesność {0} {1}
+Attribute/&SpeedUnitSwimFormat	pływanie {0} {1}
+Attribute/&TagBackgroundCantripTitle	Sztuczka z przeszłości
+Attribute/&TagBackgroundExpertiseTitle	Ekspertyza z przeszłości
+Attribute/&TagBackgroundFeatTitle	Atuty z przeszłości
+Attribute/&TagBackgroundLanguageTitle	Języki z przeszłości
+Attribute/&TagBackgroundSkillTitle	Umiejętności z przeszłości
+Attribute/&TagBackgroundSpellTitle	Czary z przeszłości
+Attribute/&TagBackgroundToolTypeTitle	Narzędzia z przeszłości
+Attribute/&TagClassCantripTitle	Sztuczki klasowe
+Attribute/&TagClassExpertiseTitle	Ekspertyza klasowa
+Attribute/&TagClassFeatTitle	Atuty klasowe
+Attribute/&TagClassLanguageTitle	Język klasowy
+Attribute/&TagClassSkillTitle	Umiejętności klasowe
+Attribute/&TagClassSpellTitle	Czary klasowe
+Attribute/&TagClassToolTypeTitle	Narzędzia klasowe
+Attribute/&TagRaceCantripTitle	Sztuczki z pochodzenia
+Attribute/&TagRaceExpertiseTitle	Ekspertyza z pochodzenia
+Attribute/&TagRaceFeatTitle	Atuty z pochodzenia
+Attribute/&TagRaceLanguageTitle	Języki z pochodzenia
+Attribute/&TagRaceSkillTitle	Umiejętności z pochodzenia
+Attribute/&TagRaceSpellTitle	Czary z pochodzenia
+Attribute/&TagRaceToolTypeTitle	Narzędzia z pochodzenia
+Attribute/&TagSubclassCantripTitle	Sztuczki podklasy
+Attribute/&TagSubclassExpertiseTitle	Ekspertyza podklasy
+Attribute/&TagSubclassFeatTitle	Atuty podklasy
+Attribute/&TagSubclassLanguageTitle	Język podklasy
+Attribute/&TagSubclassSkillTitle	Umiejętności podklasy
+Attribute/&TagSubclassSpellTitle	Czary podklasy
+Attribute/&TagSubclassToolTypeTitle	Narzędzia podklasy
+Caption/&JumpFromCaption	Wybierz miejsce, z którego skaczesz.
+Caption/&JumpToCaption	Wybierz miejsce, na które skaczesz.
+Caption/&LandingPositionCaption	Wybierz miejsce, na które się wspinasz.
+Caption/&LevitateDestinationCaption	Wybierz, dokąd ma lewitować cel.
+Caption/&OutOfRangeCaption	Jesteś poza zasięgiem!
+Caption/&ProxyActionTitle	Sterowanie efektem magicznym
+Caption/&ProxyAttackCaption	Wybierz cel ataku efektem magicznym.
+Caption/&ProxyMoveAndAttackCaption	Wybierz, dokąd przesunąć efekt magiczny, lub cel ataku.
+Caption/&ProxyMoveCaption	Wybierz, dokąd przesunąć efekt magiczny.
+Caption/&SelectPositionMultipleCaption	Wybierz pozycje: {0}
+Caption/&SelectPositionSingleCaption	Wybierz pozycję
+Caption/&ShapeConeDirectionCaption	Wybierz kierunek stożka efektu.
+Caption/&ShapeCubePositionCaption	Wybierz położenie sześcianu efektu.
+Caption/&ShapeCylinderPositionCaption	Wybierz położenie walca efektu.
+Caption/&ShapeLineDirectionCaption	Wybierz kierunek linii efektu.
+Caption/&ShapeSpherePositionCaption	Wybierz położenie kuli efektu.
+Caption/&ShapeWallLineExtremityCaption	Wybierz koniec ściany efektu.
+Caption/&ShapeWallLineInvalid	Tutaj nie można umieścić linii efektu.
+Caption/&ShapeWallLineOriginCaption	Wybierz początek ściany efektu.
+Caption/&ShapeWallLineOutOfLengthCaption	Linia efektu jest zbyt długa!
+Caption/&ShapeWallRingPositionCaption	Wybierz położenie kręgu efektu.
+Caption/&ShoveSelectDestinationCaption	Odepchnąć stworzenie czy je przewrócić?
+Caption/&ShoveSelectTargetCaption	Wybierz cel pchnięcia.
+Caption/&ShoveTargetCannotPushAwayCaption	Za mało miejsca, by odepchnąć cel.
+Caption/&ShoveTargetImmuneCaption	Celu nie można pchnąć.
+Caption/&ShoveTargetOutOfReachCaption	Cel jest poza zasięgiem.
+Caption/&ShoveTargetProneCaption	Nie można pchnąć powalonego celu!
+Caption/&ShoveTargetTooBigCaption	Cel jest zbyt duży, by to stworzenie mogło go pchnąć
+Caption/&TargetAwakenDescription	Obudź tę śpiącą postać.
+Caption/&TargetFilteringAllyCreature	Sojusznik
+Caption/&TargetFilteringCreature	Stworzenie
+Caption/&TargetFilteringEffectProxy	Efekt magiczny
+Caption/&TargetFilteringEnemyCreature	Wróg
+Caption/&TargetFilteringGadget	Obiekt
+Caption/&TargetMultipleCaption	Wybierz cele: {1} ({0}).\n \n <#B0B0B0>Każdy cel można wybrać wiele razy.</color>
+Caption/&TargetMultipleUniqueCaption	Wybierz cele: {1} ({0}).\n <#B0B0B0>Każdy cel można wybrać tylko raz.</color>
+Caption/&TargetProximityMultipleCaption	<#B0B0B0>Największa odległość między celami (pola): {0}.</color>
+Caption/&TargetProximitySingleCaption	<#B0B0B0>Cele muszą znajdować się obok siebie.</color>
+Caption/&TargetRequiredConditionCaption	<#B0B0B0>Wymagany stan celu: „{0}”.</color>
+Caption/&TargetRequiredCreatureTypeCaption	<#B0B0B0>Wymagany rodzaj celu: {0}
+Caption/&TargetRequiredUnarmoredCaption	<#B0B0B0>Cele muszą być bez pancerza.
+Caption/&TargetShareUniqueCaption	Wybierz dowolną liczbę celów ({0}), między które rozdzielisz efekt ({1}).\n \n <#B0B0B0>Każdy cel można wybrać tylko raz.</color>
+Caption/&TargetSingleCaption	Wybierz cel ({0}).
+Class/&ClericDescription	Kapłani służą wybranemu bóstwu. W zamian za wiarę i służbę otrzymują cudowne moce, pod warunkiem że przestrzegają boskich nakazów i odprawiają obrzędy swojej religii.
+Class/&FighterDescription	Wojownicy są wyszkoleni w sztukach walki. Władają większością broni, ale często wybierają specjalizację. Wszyscy mogą używać pancerzy, tarcz i broni dystansowej.
+Class/&PaladinDescription	Paladyni to elitarni wojownicy, którzy złożyli nierozerwalne święte przysięgi, by walczyć ze złem. Oprócz oręża i pancerza władają boskimi mocami i czarami kapłańskimi.
+Class/&RangerDescription	Łowcy przemierzają dzikie krainy Solasty. Są mistrzami przetrwania, zaciekłymi wojownikami i cichymi myśliwymi. Świetnie tropią i strzelają z łuku, a przy tym potrafią rzucać czary.
+Class/&RogueDescription	Łotrzy są przede wszystkim wszechstronni. Dzięki wrodzonym talentom opanowują różne umiejętności i znajdują własny sposób na życie. Słyną z zaradności, sprytu i zabójczych ataków z zaskoczenia.
+Class/&WizardDescription	Czarodzieje poświęcają życie badaniu magii i poznają coraz potężniejsze, cudowne czary. Choć w walce wręcz są słabi, magiczne zdolności czynią z nich groźnych przeciwników.
+Feedback/&AbilityCheckConsoleAnyAdvantageLine	{0}: test cechy {1} przeciw ST {2}, rzut {3} {4}, {5}
+Feedback/&AbilityCheckConsoleAnyAdvantageNoModifierLine	{0}: test cechy {1} przeciw ST {2}, rzut {3} {4}
+Feedback/&AbilityCheckConsoleLine	{0}: test cechy {1} przeciw ST {2}, rzut {3} = {4}
+Feedback/&AbilityCheckConsoleNoModifierLine	{0}: test cechy {1} przeciw ST {2}, rzut {3}
+Feedback/&AbilityCheckFailedFormat	Porażka
+Feedback/&AbilityCheckFailureNarrationLine	Test {0}: porażka!
+Feedback/&AbilityCheckFailureOutcome	{0} (porażka)
+Feedback/&SaveFailureOutcome	{0} (porażka)
+Feedback/&AbilityCheckSuccessNarrationLine	Test {0}: sukces!
+Feedback/&AbilityCheckSuccessOutcome	{0} (sukces)
+Feedback/&SaveSuccessOutcome	{0} (sukces)
+Feedback/&ActivatePowerLine	{0} aktywuje moc {1}
+Feedback/&ActivatePowerWithChanelDivinityLine	{0} przywołuje boskość, by aktywować {1}
+Feedback/&ActivatePowerWithSpellSlotLine	{0} aktywuje {1}, zużywając komórkę czaru poziomu {2}
+Feedback/&AdditionalDamageArcaneFuryFormat	Magiczna furia!
+Feedback/&AdditionalDamageArcaneFuryLine	{0} zadaje więcej obrażeń dzięki Magicznej furii, cel: {1} (+{2})
+Feedback/&AdditionalDamageBestowCurseFormat	Atak na przeklęty cel!
+Feedback/&AdditionalDamageBestowCurseLine	{0} zadaje więcej obrażeń przeklętemu celowi: {1} (+{2})
+Feedback/&AdditionalDamageBrandingSmiteFormat	Piętnujące ugodzenie!
+Feedback/&AdditionalDamageBrandingSmiteLine	{0} zadaje więcej obrażeń Piętnującym ugodzeniem, cel: {1} (+{2})
+Feedback/&AdditionalDamageColossusSlayerFormat	Zabójca kolosów!
+Feedback/&AdditionalDamageColossusSlayerLine	{0} zadaje więcej obrażeń rannemu celowi: {1} (+{2})
+Feedback/&AdditionalDamageDarkSlayerFormat	Mroczny pogromca!
+Feedback/&AdditionalDamageDarkSlayerLine	{0} zadaje więcej obrażeń stworzeniom z doskonałym widzeniem w ciemności: {1} (+{2})
+Feedback/&AdditionalDamageDecisiveStrikeFormat	Decydujący cios!
+Feedback/&AdditionalDamageDecisiveStrikeLine	{0} zadaje cios, cel: {1} (+{2})
+Feedback/&AdditionalDamageDivineFavorFormat	Boska łaska!
+Feedback/&AdditionalDamageDivineFavorLine	{0} zadaje więcej obrażeń dzięki Boskiej łasce, cel: {1} (+{2})
+Feedback/&AdditionalDamageDivineSmiteFormat	Ugodzenie!
+Feedback/&AdditionalDamageDivineSmiteLine	{0} zadaje Boskie ugodzenie, cel: {1} (+{2})
+Feedback/&AdditionalDamageFavoredEnemyFormat	Ulubiony wróg!
+Feedback/&AdditionalDamageFavoredEnemyLine	{0} zadaje więcej obrażeń Ulubionemu wrogowi: {1} (+{2})
+Feedback/&AdditionalDamageHuntersMarkFormat	Znak łowcy!
+Feedback/&AdditionalDamageHuntersMarkLine	{0} zadaje więcej obrażeń oznaczonemu celowi: {1} (+{2})
+Feedback/&AdditionalDamagePredatorFormat	Drapieżnik!
+Feedback/&AdditionalDamagePredatorLine	{0} zadaje więcej obrażeń z wyższej pozycji, cel: {1} (+{2})
+Feedback/&AdditionalDamageSmiteTheHiddenDarkvisionFormat	Plaga ukrytych (widzenie w ciemności)!
+Feedback/&AdditionalDamageSmiteTheHiddenDarkvisionLine	{0} zadaje więcej obrażeń Plagą ukrytych (widzenie w ciemności), cel: {1} (+{2}).
+Feedback/&AdditionalDamageSmiteTheHiddenShapechangerFormat	Plaga ukrytych!
+Feedback/&AdditionalDamageSmiteTheHiddenShapechangerLine	{0} zadaje więcej obrażeń Plagą ukrytych (zmiennokształtny), cel: {1} (+{2})
+Feedback/&AdditionalDamageSneakAttackFormat	Atak z zaskoczenia!
+Feedback/&AdditionalDamageSneakAttackLine	{0} wykonuje atak z zaskoczenia, cel: {1} (+{2})
+Feedback/&AdditionalDamageStrikeOblivionFormat	Cios zapomnienia!
+Feedback/&AdditionalDamageStrikeOblivionLine	{0} zadaje więcej obrażeń Ciosem zapomnienia, cel: {1} (+{2})
+Feedback/&AdvantageRollDescription	Rzut z ułatwieniem oznacza rzut dwiema k20 i zachowanie lepszego wyniku.
+Feedback/&AdvantageRollOutcome	z ułatwieniem
+Feedback/&AlreadySuccessfulCaptionFormat	Już się udało
+Feedback/&AttackConsoleLine	{0} atakuje {1}, używa: {2}, rzut {3} = {4}
+Feedback/&AttackConsoleLineAnyAdvantage	{0} atakuje {1}, używa: {2}, rzut{3} {4} = {5}
+Feedback/&AttackConsoleLineAnyAdvantageNoModifier	{0} atakuje {1}, używa: {2}, rzut{3} {4}
+Feedback/&AttackConsoleLineAutomaticHit	{0} atakuje {1}, używa: {2}, automatyczne trafienie
+Feedback/&AttackConsoleLineNoModifier	{0} atakuje {1}, używa: {2}, rzut {3}
+Feedback/&AttackFailureFormat	Chybienie ({0})
+Feedback/&AttackFailureOutcome	{0} (chybienie)
+Feedback/&AttackOfOpportunityFormat	Atak okazyjny
+Feedback/&AttackOfOpportunityLine	{0} wykonuje atak okazyjny, cel: {1}
+Feedback/&AttackSuccessFormat	Trafienie ({0})
+Feedback/&AttackSuccessOutcome	{0} (trafienie)
+Feedback/&BrightLightCaption	Jasne światło
+Feedback/&BrightLightDescription	Stworzenie znajduje się w jasnym świetle.
+Feedback/&CannotHealFormat	Leczenie niemożliwe!
+Feedback/&CannotReceiveAnyHealingLine	{0} nie może otrzymać leczenia
+Feedback/&CheckFailureCaption	Porażka
+Feedback/&ContestFailure	Porażka
+Feedback/&RollCheckFailureTitle	Porażka
+Feedback/&CheckSuccessCaption	Sukces
+Feedback/&ContestSuccess	Sukces
+Feedback/&RollCheckSuccessTitle	Sukces
+Feedback/&ConcentrationCheckRolledAnyAdvantageLine	{0}: utrzymanie koncentracji {1} przeciw ST {2}, rzut {3} = {4}
+Feedback/&ConcentrationCheckRolledAnyAdvantageNoModifierLine	{0}: utrzymanie koncentracji {1} przeciw ST {2}, rzut {3}
+Feedback/&ConcentrationCheckRolledLine	{0}: utrzymanie koncentracji przeciw ST {1}, rzut {2} = {3}
+Feedback/&ConcentrationCheckRolledNoModifierLine	{0}: utrzymanie koncentracji przeciw ST {1}, rzut {2}
+Feedback/&ConcentrationLostLine	{0} traci koncentrację, czar: {1}
+Feedback/&ConditionAddedHasLine	{0} zyskuje stan: {1}
+Feedback/&ConditionAddedLine	{0} zyskuje stan: {1}
+Feedback/&ConditionRemovedHasLine	{0} traci stan: {1}
+Feedback/&ConditionRemovedLine	{0} traci stan: {1}
+Feedback/&ContestCheckConsoleBothAdvantageLine	{0} rywalizuje z {1}, {2} przeciw {3}, rzut {4} {5} przeciw {6} {7} {8}
+Feedback/&ContestCheckConsoleLine	{0} rywalizuje z {1}, {2} przeciw {3}, rzut {4} przeciw {5} {6}
+Feedback/&ContestCheckConsoleMainAdvantageLine	{0} rywalizuje z {1}, {2} przeciw {3}, rzut {4} {5} przeciw {6} {7}
+Feedback/&ContestCheckConsoleOpponentAdvantageLine	{0} rywalizuje z {1}, {2} przeciw {3}, rzut {4} przeciw {5} {6} {7}
+Feedback/&ConversationClickTitle	Czytaj
+Feedback/&ConversationRecordedLine	Zapisano rozmowę {0} {1}
+Feedback/&CoverFullCaption	niewidoczny
+Feedback/&CoverHalfCaption	osłona 1/2
+Feedback/&CoverThreeQuarterCaption	osłona 3/4
+Feedback/&CriticalAbilityCheckFailureOutcome	{0} (KRYTYCZNA PORAŻKA)
+Feedback/&CriticalAbilityCheckOutcome	{0} (KRYTYCZNY SUKCES)
+Feedback/&CriticalAttackFailureOutcome	{0} (KRYTYCZNE CHYBIENIE)
+Feedback/&CriticalAttackFormat	Atak krytyczny!
+Feedback/&CriticalAttackOutcome	{0} (TRAFIENIE KRYTYCZNE)
+Feedback/&CriticalFailureFormat	Krytyczna porażka!
+Feedback/&DarknessCaption	Magiczna ciemność
+Feedback/&DarknessDescription	Stworzenie znajduje się w magicznej ciemności.
+Feedback/&DeadlyFallLine	{0} ginie w wyniku upadku.
+Feedback/&DeathSaveAnyAdvantageConsoleLine	{0}: rzut obronny przeciw śmierci {1}: {2}
+Feedback/&DeathSaveConsoleLine	{0}: rzut obronny przeciw śmierci: {1}
+Feedback/&DeathSaveCriticalFailureFormat	{0} Krytyczna porażka
+Feedback/&DeathSaveCriticalFailureLine	Porażki w rzutach przeciw śmierci: {0}, postać: {1}
+Feedback/&DeathSaveCriticalSuccessFormat	{0} Krytyczny sukces
+Feedback/&DeathSaveCriticalSuccessLine	{0} odzyskuje 1 punkt wytrzymałości, a stan postaci się stabilizuje.
+Feedback/&DeathSaveFailureFormat	{0} Porażka
+Feedback/&DeathSaveFailuresAddedLine	Porażka w rzucie przeciw śmierci: {0}, postać: {1}
+Feedback/&DeathSaveRegainLifeLine	{0}: {1} odzyskuje życie, punkty wytrzymałości: {2}
+Feedback/&DeathSaveSuccessAddedLine	Sukces w rzucie przeciw śmierci: {0}, postać: {1}
+Feedback/&DeathSaveSuccessFormat	{0} Sukces
+Feedback/&DetectedDefeatFormat	Wykryto was! Następnym razem użyjcie trybu ostrożnego.
+Feedback/&DeviceAutoIdentifiedLine	Dzięki większej wiedzy o takich przedmiotach {0} identyfikuje: {1}
+Feedback/&DimLightCaption	Słabe światło
+Feedback/&DisadvantageRollDescription	Rzut z utrudnieniem oznacza rzut dwiema k20 i zachowanie gorszego wyniku.
+Feedback/&DisadvantageRollOutcome	z utrudnieniem
+Feedback/&ExperienceGainedFormat	+{0} PD
+Feedback/&ExperienceGainedLine	{0} zdobywa {1} PD
+Feedback/&FragileGroundDetectedFormat	Wykryto kruche podłoże
+Feedback/&FragileGroundTrigerredFormat	Kruche podłoże zarwane
+Feedback/&GameAutoSavedLine	Gra zapisana automatycznie
+Feedback/&GameQuickSavedLine	Szybki zapis wykonany
+Feedback/&GameSavedLine	Gra zapisana
+Feedback/&HiddenObjectRevealedFormat	Odkryto obiekt
+Feedback/&HiddenObjectRevealedLine	{0} odkrywa ukryty obiekt
+Feedback/&ImmuneToConditionFormat	Niewrażliwość: {0}
+Feedback/&ImmuneToDamageFormat	Niewrażliwość: {0}
+Feedback/&ImmuneToSpellFormat	Niewrażliwość: {0}
+Feedback/&ImmuneToDamageLine	{0} ma niewrażliwość na obrażenia: {1}
+Feedback/&ImmuneToSpellLine	{0} ma niewrażliwość na czar {1}
+Feedback/&InflictedDamageLine	{0} otrzymuje obrażenia: {1}
+Feedback/&InitiativeCaption	Inicjatywa
+Feedback/&InitiativeConsoleLine	{0}: rzut na inicjatywę: {1} = {2}
+Feedback/&InitiativeConsoleLineAdvantage	{0}: rzut na inicjatywę{1}: {2} = {3}
+Feedback/&InitiativeFormat	Inicjatywa {0}
+Feedback/&InsightAutomaticFailureLine	{0} automatycznie oblewa test Intuicji (Mądrość): szanse w rozmowie są ukryte.
+Feedback/&InsightAutomaticSuccessLine	{0} automatycznie zdaje test Intuicji (Mądrość): szanse w rozmowie są widoczne.
+Feedback/&InsightCriticalFailureLine	{0}: krytyczna porażka w teście Intuicji (Mądrość): szanse w rozmowie są ukryte.
+Feedback/&InsightCriticalSuccessLine	{0}: krytyczny sukces w teście Intuicji (Mądrość): szanse w rozmowie są widoczne.
+Feedback/&InsightFailureLine	{0} oblewa test Intuicji (Mądrość): szanse w rozmowie są ukryte.
+Feedback/&InsightSuccessLine	{0} zdaje test Intuicji (Mądrość): szanse w rozmowie są widoczne.
+Feedback/&ItemConsumedCaption	Zużyto: {0}
+Feedback/&ItemConsumedLine	{0} całkowicie zużywa przedmiot: {1}
+Feedback/&ItemGainedLine	{0} zdobywa przedmiot: {1}
+Feedback/&ItemSpellCastLine	i rzuca czar {0}
+Feedback/&ItemUsedLastChargeDestroyLine	Zużyto ostatni ładunek: {0} ulega zniszczeniu
+Feedback/&ItemUsedLastChargeRollDestroyLine	Zużyto ostatni ładunek, rzut k20: {1}. {0} ulega zniszczeniu
+Feedback/&ItemUsedLastChargeRollNotDestroyLine	Zużyto ostatni ładunek, rzut k20: {1}. {0} pozostaje w całości
+Feedback/&ItemUsedLine	{0} używa przedmiotu {1}
+Feedback/&ItemUsedSpellCastLine	{0} używa przedmiotu {1} i rzuca czar {2}
+Feedback/&LongRestCompletedLine	Zakończono długi odpoczynek. Zużyte porcje jedzenia: {0}
+Feedback/&MagicalHitPointsPoolRolledLine	{0}: rzut na pulę punktów wytrzymałości: {1}, czar: {2}
+Feedback/&NeedFlamingTagFormat	Potrzebny płonący przedmiot
+Feedback/&ObservationFailedFormat	Obserwacja nieudana
+Feedback/&ObservationSuccessfulFormat	Obserwacja udana
+Feedback/&OutOfAttackUsesLine	{0} nie ma już amunicji lub użyć: „{1}”
+Feedback/&OverConcentrationUsedLine	{0} otrzymuje {1} obrażeń, ale nie musi rzucać na koncentrację, powód: {2}
+Feedback/&PathFailedFormat	Brak drogi do celu!
+Feedback/&PreventedFromActingCaption	Nie może działać!
+Feedback/&PreventedFromActingHasLine	{0} nie może działać w tej turze, stan: {1}
+Feedback/&PreventedFromActingLine	{0} nie może działać w tej turze, stan: {1}
+Feedback/&ReadiedActionTriggeredCaptionFormat	Wykonano przygotowaną akcję
+Feedback/&ReceivedHealingFullLine	{0} ma już pełne zdrowie
+Feedback/&ReceivedHealingFromInflictedDamageFullLine	{0} odzyskuje życie dzięki zadanym obrażeniom
+Feedback/&ReceivedHealingFromInflictedDamageHalfLine	{0} odzyskuje życie równe połowie zadanych obrażeń
+Feedback/&ReceivedHealingLine	{0} odzyskuje punkty wytrzymałości: {1}
+Feedback/&ReceivedTemporaryHitPointsFailureLine	{0} nie może otrzymać tymczasowych punktów wytrzymałości
+Feedback/&ReceivedTemporaryHitPointsSuccessLine	{0} ma teraz tymczasowe punkty wytrzymałości: {1}
+Feedback/&RitualCastLine	{0} rzuca czar {1} jako rytuał
+Feedback/&RollAttackCriticalFailureTitle	Krytyczne chybienie
+Feedback/&RollAttackCriticalSuccessTitle	Trafienie krytyczne
+Feedback/&RollAttackFailureTitle	Chybienie
+Feedback/&RollAttackSuccessTitle	Trafienie
+Feedback/&RollCheckCriticalFailureTitle	Krytyczna porażka
+Feedback/&RollCheckCriticalSuccessTitle	Krytyczny sukces
+Feedback/&SaveCaptionFormat	Obrona: {0}
+Feedback/&SaveConsoleAnyAdvantageLine	{0}: rzut obronny {1} przeciw {2} (ST {3}), rzut {4} {5} = {6}
+Feedback/&SaveConsoleAnyAdvantageNoModifierLine	{0}: rzut obronny {1} przeciw {2} (ST {3}), rzut {4} {5}
+Feedback/&SaveConsoleLine	{0}: rzut obronny {1} przeciw {2} (ST {3}), rzut {4} = {5}
+Feedback/&SaveConsoleNoModifierLine	{0}: rzut obronny {1} przeciw {2} (ST {3}), rzut {4}
+Feedback/&SaveSuccessFormat	Obrona udana
+Feedback/&ShortRestCompletedLine	Zakończono krótki odpoczynek.
+Feedback/&SleightOfHandDetectedCaptionFormat	Wykryto!
+Feedback/&SleightOfHandDetectedLine	{0} próbuje kraść, ale {1} to zauważa
+Feedback/&SleightOfHandNotEnoughRoomCaptionFormat	Ekwipunek pełny.
+Feedback/&SleightOfHandNotEnoughRoomLine	{0} ma za mało miejsca w ekwipunku, by okraść postać: {1}
+Feedback/&SleightOfHandNothingToStealCaptionFormat	Nie ma czego ukraść.
+Feedback/&SleightOfHandNothingToStealLine	{0} nie może ukraść nic więcej, ofiara: {1}
+Feedback/&SleightOfHandSuccessCaptionFormat	Sukces!
+Feedback/&PowerFailureCheckedSuccessFormat	Sukces!
+Feedback/&SleightOfHandSuccessLine	Udana Zręczna dłoń!
+Feedback/&SpellcastingFailedCaption	Czar nieudany!
+Feedback/&SpellcastingFailedLine	{0} próbuje rzucić czar {1}, ale bez skutku
+Feedback/&SpellCastLine	{0} rzuca czar {1}
+Feedback/&SpellCastSuperiorSlotLine	{0} rzuca {1}, używając komórki poziomu {2}
+Feedback/&SpellCounteredFailLine	{0} nie powstrzymuje czaru {2}, który rzuca {1}
+Feedback/&SpellCounteredSuccessLine	{0} powstrzymuje czar {2}, który rzuca {1}
+Feedback/&SpellCounterFailFormat	Kontrowanie nieudane!
+Feedback/&SpellCounterSuccessFormat	Kontra!
+Feedback/&SpellDissipatedFailureLine	{0} nie rozprasza efektu czaru {1}
+Feedback/&SpellDissipatedFormat	Rozproszono!
+Feedback/&SpellDissipatedOnTargetFailureLine	{0} nie rozprasza efektu czaru {1}, cel: {2}
+Feedback/&SpellDissipatedOnTargetSuccessLine	{0} rozprasza efekt czaru {1}, cel: {2}
+Feedback/&SpellDissipatedSuccessLine	{0} rozprasza efekt czaru {1}
+Feedback/&SpellScribedLine	{0} próbuje przepisać czar {1} do księgi czarów {2}
+Feedback/&SpellSlotsRecoveredLine	{0} odzyskuje komórki czarów: {1}
+Feedback/&SuccessOddsLine	Szansa powodzenia: {0}
+Feedback/&TrackDetectedFormat	Zauważono ślady
+Feedback/&TrapDetectedFormat	Wykryto pułapkę
+Feedback/&TrapDisarmedFormat	Rozbrojono pułapkę
+Feedback/&TrapDisarmFailedFormat	Rozbrojenie nieudane
+Feedback/&TrapTriggeredFormat	Uruchomiono pułapkę
+Message/&AbortCreationDescription	Czy chcesz przerwać tworzenie postaci?
+Message/&AbortCreationTitle	Przerwanie tworzenia postaci
+Message/&AbortLevelUpDescription	Czy na pewno chcesz przerwać awans postaci?
+Message/&AbortLevelUpTitle	Przerwanie awansu postaci
+Message/&AttunementLostDescription	Utracono dostrojenie do przedmiotu „{0}”.
+Message/&AttunementLostTitle	Utrata dostrojenia
+Message/&AttunementRemovalDescription	Czy na pewno chcesz usunąć dostrojenie do tego przedmiotu?
+Message/&AttunementRemovalTitle	Usuwanie dostrojenia
+Message/&AttunementReplacementDescription	Z tym przedmiotem jest obecnie dostrojona postać: {0}. Czy na pewno chcesz ją zmienić na: {1}?
+Message/&AttunementReplacementTitle	Zmiana dostrojenia
+Message/&CannotLoad	Teraz nie można wczytać gry
+Message/&CannotSave	Teraz nie można zapisać gry
+Message/&CharacterDeletionDescription	Czy na pewno chcesz usunąć tę postać? Tej operacji nie można cofnąć.
+Message/&CharacterDeletionTitle	Usuwanie postaci
+Message/&ConcentrationLossDescription	Rzucenie czaru {0} przerwie koncentrację na czarze {1}. Czy na pewno chcesz kontynuować?
+Message/&ConcentrationLossTitle	Utrata koncentracji
+Message/&FastTravelConfirmationDescription	Czy na pewno chcesz szybko przejść do tego miejsca? (Czas odpowiednio przyspieszy)
+Message/&FastTravelConfirmationTitle	Szybka podróż
+Message/&FastTravelErrorTitle	Szybka podróż
+Message/&FastTravelErrorPathNotFoundDescription	Nie można tam szybko dotrzeć, bo droga jest zablokowana.
+Message/&FastTravelExitLocationDescription	Czy na pewno chcesz szybko przejść do tego wyjścia i opuścić obszar? (Czas odpowiednio przyspieszy)
+Message/&FastTravelExitLocationTitle	Szybka podróż i opuszczenie obszaru
+Message/&IdentificationCancelledTitle	Identyfikacja przedmiotu została przerwana.
+Message/&IncompletePreparationDescription	Nie wszystkie możliwe czary zostały przygotowane. Czy na pewno chcesz kontynuować?
+Message/&IncompletePreparationTitle	Niepełne przygotowanie czarów
+Message/&ItemsOnGroundDescription	Po opuszczeniu tego ekranu przedmioty leżące na ziemi przepadną. Czy na pewno chcesz kontynuować?
+Message/&ItemsOnGroundTitle	Utrata przedmiotów
+Message/&LegalDisagreeAndQuitDescription	Ponieważ nie zaakceptowano warunków, gra zostanie zamknięta.
+Message/&LegalDisagreeAndQuitTitle	Zamykanie gry
+Message/&MessageCancelTitle	Anuluj
+Message/&MessageNoTitle	Nie
+Message/&MessageOkTitle	OK
+Message/&MessageYesTitle	Tak
+Message/&PartyLosesGoldPieces	Drużyna traci sztuki złota: {0}
+Message/&QuitLocationDescription	Za chwilę opuścisz ten obszar. Kontynuować?
+Message/&QuitLocationTitle	Opuszczanie obszaru
+Message/&ResumeCampDescription	Czy chcesz wrócić do obozowania?
+Message/&ResumeCampTitle	Powrót do obozu
+Message/&ResumeRestDescription	Czy chcesz kontynuować długi odpoczynek?
+Message/&ResumeRestTitle	Wznowienie długiego odpoczynku
+Message/&SavedGameDeleteDescription	Czy na pewno chcesz trwale usunąć zapis gry „{0}”?
+Message/&SavedGameDeleteTitle	Usuwanie zapisu gry
+Message/&SavedGameOverwriteDescription	Czy na pewno chcesz zastąpić zapis „{0}” obecnym stanem gry?
+Message/&SavedGameOverwriteTitle	Nadpisywanie zapisu gry
+Message/&ScrollScribeDestructionDescription	Przepisanie czaru do wybranej księgi zniszczy zwój. Czy na pewno chcesz kontynuować?
+Message/&ScrollScribeDestructionTitle	Przepisywanie zwoju
+Message/&SessionCancelDescription	Czy na pewno chcesz przerwać przygotowania do nowej przygody?
+Message/&SessionCancelTitle	Rezygnacja z przygody
+Message/&SettingConfirmSettingsDescription	Czy na pewno chcesz zachować zmienione ustawienia?
+Message/&SettingConfirmSettingsTitle	Potwierdzenie ustawień
+Message/&SettingExitWithoutApplyDescription	Czy na pewno chcesz zamknąć ten panel i odrzucić wszystkie zmiany?
+Message/&SettingExitWithoutApplyTitle	Odrzucanie zmian
+Message/&SkipLevelUpFormat	Awans postaci {0} nie został ukończony. Czy na pewno chcesz wyjść?
+Message/&SkipLevelUpTitle	Pomijanie awansu postaci
+Reaction/&AlterAttackSpellDescription	{0} atakuje, cel: {1}! Możesz rzucić {2}, aby zablokować atak.
+Reaction/&AlterAttackSpellReactDescription	Rzuć {0} i zablokuj atak.
+Reaction/&AlterAttackSpellReactTitle	Rzuć czar
+Reaction/&CastFallPreventionSpellReactTitle	Rzuć czar
+Reaction/&CastImmunityToSpellReactTitle	Rzuć czar
+Reaction/&AlterAttackSpellTitle	Zapobiegnij atakowi.
+Reaction/&AlterAttackPowerTitle	Zapobiegnij atakowi.
+Reaction/&BlockAttackDescription	{0} atakuje, cel: {1}! Możesz zareagować i utrudnić wrogowi atak.
+Reaction/&BlockAttackReactDescription	Zablokuj atakującego i daj mu utrudnienie. Zużywa reakcję do twojej następnej tury.
+Reaction/&BlockAttackReactTitle	Zablokuj
+Reaction/&AlterAttackPowerReactTitle	Zablokuj
+Reaction/&BlockAttackTitle	Atak na sojusznika
+Reaction/&CastFallPreventionSpellDescriptionPlural	Zagrożenie groźnym upadkiem: {0}! Możesz rzucić {1}, aby zapobiec obrażeniom.
+Reaction/&CastFallPreventionSpellDescriptionSingle	Zagrożenie groźnym upadkiem: {0}! Możesz rzucić {1}, aby zapobiec obrażeniom.
+Reaction/&CastFallPreventionSpellReactDescription	Rzuć czar {0} i zapobiegnij obrażeniom od upadku.
+Reaction/&CastFallPreventionSpellTitle	Bolesny upadek
+Reaction/&CastImmunityToSpellDescription	{0} rzuca {3}, cel: {1}! Możesz rzucić {2}, aby powstrzymać czar.
+Reaction/&CastImmunityToSpellReactDescription	Rzuć {0} i powstrzymaj atak czarem.
+Reaction/&CastImmunityToSpellTitle	Nadchodzi atak czarem
+Reaction/&ChooseAReactionTitle	Wybierz reakcję
+Reaction/&ChooseAnOptionTitle	Wybierz opcję
+Reaction/&CounterAttackWithPowerDescription	{0} trafia, cel: {1}! Możesz odpowiedzieć atakiem: {2}.
+Reaction/&CounterAttackWithPowerReactDescription	Użyj {0} i oddaj cios.
+Reaction/&CounterAttackWithPowerReactTitle	Uderz
+Reaction/&SpendPowerPowerDomainBattleDecisiveStrikeReactTitle	Uderz
+Reaction/&SpendPowerPowerDomainMischiefStrikeOfChaosReactTitle	Uderz
+Reaction/&CounterAttackWithPowerTitle	Atak wroga
+Reaction/&CounterSpellDescription	{0} rzuca czar! Możesz zareagować i go powstrzymać.
+Reaction/&CounterSpellReactDescription	Rzuć Kontrczar i powstrzymaj czar wroga.
+Reaction/&CounterSpellReactTitle	Kontruj
+Reaction/&SpendPowerPowerPatronHiveMagicCounterReactTitle	Kontruj
+Reaction/&CounterSpellTitle	Wróg rzuca czar
+Reaction/&SpendPowerPowerPatronHiveMagicCounterTitle	Wróg rzuca czar
+Reaction/&GiantKillerDescription	{0}, stworzenie rozmiaru {2}, atakuje. {1} może użyć reakcji, by oddać cios
+Reaction/&GiantKillerReactDescription	Kontratakuj. Zużywa reakcję do twojej następnej tury.
+Reaction/&ReactionShotReactDescription	Kontratakuj. Zużywa reakcję do twojej następnej tury.
+Reaction/&GiantKillerReactTitle	Atak
+Reaction/&OpportunityAttackReactTitle	Atak
+Reaction/&ReactionShotReactTitle	Atak
+Reaction/&SwiftRetaliationReactTitle	Atak
+Reaction/&SwirlingDanceReactTitle	Atak
+Reaction/&RetaliationReactTitle	Atak
+Reaction/&SpendPowerPowerKnightParryTitle	Atak
+Reaction/&GiantKillerTitle	Pogromca olbrzymów
+Reaction/&MainTitle	Reakcja na
+Reaction/&OpportunityAttackDescription	{0} opuszcza obszar zagrożony przez co najmniej jedną postać.
+Reaction/&OpportunityAttackReactDescription	Zaatakuj wycofujące się stworzenie. Zużywa reakcję do twojej następnej tury.
+Reaction/&OpportunityAttackTitle	Atak okazyjny
+Reaction/&PassDescription	Nie reagujesz na to wydarzenie i zachowujesz reakcję na później.
+Reaction/&PassTitle	Pomiń
+Reaction/&ReactionShotDescription	{0} atakuje. {1} może użyć reakcji i odpowiedzieć atakiem dystansowym.
+Reaction/&ReactionShotTitle	Strzał w reakcji
+Reaction/&SecondsTitle	s
+Reaction/&SpendPowerPowerDomainBattleDecisiveStrikeDescription	{0} może zadać dodatkowe obrażenia, używając Przywołania Boskości.
+Reaction/&SpendPowerPowerDomainBattleDecisiveStrikeReactDescription	Zwiększ obrażenia, używając Przywołania Boskości: Decydujący cios.
+Reaction/&SpendPowerPowerDomainBattleDecisiveStrikeTitle	Udany atak
+Reaction/&SpendPowerPowerTraditionGreenmageMagicalArrowTitle	Udany atak
+Reaction/&SpendPowerPowerTraditionGreenmageMagicalArrowDescription	{0} może spróbować oplątać cel, zużywając Oplątujący strzał.
+Reaction/&SpendPowerPowerTraditionGreenmageMagicalArrowReactDescription	Spróbuj oplątać cel.
+Reaction/&SpendPowerPowerTraditionGreenmageMagicalArrowReactTitle	Oplącz
+Reaction/&SpendPowerPowerTraditionGreenmageWeakeningEntanglingShotReactTitle	Oplącz
+Reaction/&SpendSpellSlotDivineSmiteDescription	{0} może ugodzić cel dodatkowymi obrażeniami, zużywając komórkę czaru.
+Reaction/&SpendSpellSlotDivineSmiteReactDescription	Zużyj komórkę czaru i zwiększ obrażenia zadane celowi.
+Reaction/&SpendSpellSlotDivineSmiteReactTitle	Ugodź
+Reaction/&SpendSpellSlotDivineSmiteTitle	Boskie ugodzenie
+Reaction/&SubitemSelectCounterspellDescription	Wybierz poziom komórki, którą zużyjesz na Kontrczar
+Reaction/&SubitemSelectCounterspellTitle	Poziom komórki
+Reaction/&SubitemSelectDivineSmiteTitle	Poziom komórki
+Reaction/&SubitemSelectFeatherFallTitle	Poziom komórki
+Reaction/&SubitemSelectShieldTitle	Poziom komórki
+Reaction/&SubitemSelectCounterAttackWithSpellTitle	Poziom komórki
+Reaction/&SubitemSelectDivineSmiteDescription	Wybierz poziom komórki, którą zużyjesz na Boskie ugodzenie
+Reaction/&SubitemSelectFeatherFallDescription	Wybierz poziom komórki, którą zużyjesz na Powolne opadanie
+Reaction/&SubitemSelectShieldDescription	Wybierz poziom komórki, którą zużyjesz na Tarczę
+Reaction/&UncannyDodgeDescription	{0} atakuje. {1} może zareagować i zmniejszyć obrażenia o połowę.
+Reaction/&UncannyDodgeReactDescription	Użyj reakcji, aby zmniejszyć obrażenia o połowę.
+Reaction/&UncannyDodgeReactTitle	Połowa
+Reaction/&UncannyDodgeTitle	Nadnaturalny unik
+Reaction/&UsePowerDomainElementalDiscipleOfTheElementsColdDescription	{0} może tymczasowo zyskać niewrażliwość na zimno i odzyskać część punktów wytrzymałości.
+Reaction/&UsePowerDomainElementalDiscipleOfTheElementsColdReactDescription	Zyskaj niewrażliwość na zimno i odzyskaj punkty wytrzymałości.
+Reaction/&UsePowerDomainElementalDiscipleOfTheElementsColdReactTitle	Przyjmij
+Reaction/&UsePowerDomainElementalDiscipleOfTheElementsFireReactTitle	Przyjmij
+Reaction/&UsePowerDomainElementalDiscipleOfTheElementsLightningReactTitle	Przyjmij
+Reaction/&UsePowerDomainElementalDiscipleOfTheElementsColdTitle	Uczony żywiołów (zimno)
+Reaction/&UsePowerDomainElementalDiscipleOfTheElementsFireDescription	{0} może tymczasowo zyskać niewrażliwość na ogień i odzyskać część punktów wytrzymałości.
+Reaction/&UsePowerDomainElementalDiscipleOfTheElementsFireReactDescription	Zyskaj niewrażliwość na ogień i odzyskaj punkty wytrzymałości.
+Reaction/&UsePowerDomainElementalDiscipleOfTheElementsFireTitle	Uczony żywiołów (ogień)
+Reaction/&UsePowerDomainElementalDiscipleOfTheElementsLightningDescription	{0} może tymczasowo zyskać niewrażliwość na elektryczność i odzyskać część punktów wytrzymałości.
+Reaction/&UsePowerDomainElementalDiscipleOfTheElementsLightningReactDescription	Zyskaj niewrażliwość na elektryczność i odzyskaj punkty wytrzymałości.
+Reaction/&UsePowerDomainElementalDiscipleOfTheElementsLightningTitle	Uczony żywiołów (elektryczność)
+Stage/&AbilityScoreIncreaseRemainingFormat	Pozostałe punkty: {0}/{1}
+Stage/&AbilityScoreIncreaseTitle	Zwiększenie cech
+Stage/&AbilityScoresStageFailSpendAllLevelUpPointsDescription	Musisz wydać wszystkie punkty cech uzyskane dzięki awansowi.
+Stage/&AbilityScoresStageFailSpendAllRacePointsDescription	Musisz wydać wszystkie punkty cech wynikające z wybranego pochodzenia.
+Stage/&AllSpellsFormat	Klasa „{0}” daje dostęp do wszystkich czarów z twojej listy (oprócz sztuczek).\n \n Na innym ekranie wybierzesz czary przygotowane na dany dzień.
+Stage/&AtHigherLevelsDescription	Pokaż zdolności dostępne na wyższych poziomach.
+Stage/&AtHigherLevelsTitle	Na wyższych poziomach
+Stage/&BackgroundPredefinedFlagsTitle	Stałe cechy
+Stage/&BackgroundSelectionStageMissingAlignmentFlagsDescription	Musisz wybrać dwie dodatkowe cechy osobowości związane z charakterem (Prawo/Chaos/Dobro/Zło).
+Stage/&BackgroundSelectionStageMissingBackgroundFlagsDescription	Musisz wybrać cechy osobowości wynikające z wybranej przeszłości.
+Stage/&CantripLearnPluralTitle	Wybierz sztuczki do nauki: {0}.
+Stage/&CantripLearnSingleTitle	Wybierz sztuczkę do nauki.
+Stage/&ChangeEquipementDescription	Wybierz jeden z zestawów wyposażenia.
+Stage/&ChangeEquipementTitle	Zmień wyposażenie
+Stage/&ClassAdvancementStageDescription	Na tym etapie możesz awansować w klasie lub dodać nową.
+Stage/&ClassAdvancementStageTitle	Rozwój \n klasy
+Stage/&DeitySelectionDeityChoiceTitle	Wybierz bóstwo
+Stage/&DeitySelectionDomainChoiceTitle	Wybierz domenę boską
+Stage/&DeitySelectionSelectedDeityDomainsHeader	Domeny boskie
+Stage/&DeitySelectionSelectedDeityHeader	Bóstwo
+Stage/&DeitySelectionStageTitle	Bóstwo
+Stage/&DeitySelectionSelectedDomainFeaturesTitle	Zdolności domeny
+Stage/&DeitySelectionSelectedDomainHeader	Domena
+Stage/&DeitySelectionStageDescription	Na tym etapie wybierasz bóstwo postaci i korzyści płynące z wiary.
+Stage/&DeitySelectionStageNoDeitySelectedDescription	Musisz wybrać bóstwo.
+Stage/&DeitySelectionStageNoDomainSelectedDescription	Musisz wybrać domenę boską.
+Stage/&FightingStyleEffectsHeaderTitle	Efekty stylu
+Stage/&FightingStyleSelectedFightingStyleHeader	Styl walki
+Stage/&FightingStyleSelectionStageDescription	Na tym etapie wybierasz styl walki postaci.
+Stage/&FightingStyleSelectionStageNoFightingStyleSelectedDescription	Musisz wybrać styl walki.
+Stage/&FightingStyleSelectionStageTitle	Styl\n walki
+Stage/&FightingStyleSelectionTitle	Wybierz styl walki
+Stage/&HigherLevelFeaturesTitle	Zdolności wyższych poziomów
+Stage/&HitPointsGainFormatPlural	Zyskane punkty wytrzymałości: {0}\n \n Zyskujesz dodatkową Kość Wytrzymałości
+Stage/&HitPointsGainFormatSingle	Zyskane punkty wytrzymałości: {0}\n \n Zyskujesz dodatkową Kość Wytrzymałości
+Stage/&HitPointsGainTitle	Punkty wytrzymałości
+Stage/&IdentityModifiersHeader	Modyfikatory
+Stage/&LevelGainsCantripSelectionMultiple	Sztuczki do wybrania: {0}
+Stage/&LevelGainsCantripSelectionSingle	Jedna sztuczka do wybrania
+Stage/&LevelGainsSaveDcFormat	ST rzutu obronnego wzrasta do {0}
+Stage/&LevelGainsSpellAttackFormat	Premia do ataku czarem wzrasta do {0}
+Stage/&LevelGainsSpellSelectionMultiple	Czary do wybrania: {0}
+Stage/&LevelGainsSpellSelectionSingle	Jeden czar do wybrania
+Stage/&LevelGainsSpellSlotsTile	Komórki czarów:
+Stage/&LevelGainsStageDescription	Ten etap pokazuje, co zyskujesz na nowym poziomie.
+Stage/&LevelGainsStageTitle	Korzyści z awansu
+Stage/&LevelUpCaptionTitle	{0} osiąga poziom {1}, klasa: {2}
+Stage/&LevelUpHeader	Awans!
+Stage/&NeedADeityDescription	Musisz wybrać bóstwo.
+Stage/&ProficiencyBonusGainFormat	Wzrasta do {0}\n Wpływa na wszystkie ataki, rzuty obronne, testy umiejętności i narzędzi oraz ST czarów.
+Stage/&ProficiencyBonusGainTitle	Premia z biegłości
+Stage/&ProficiencyEditButtonDescription	Wróć do wyboru biegłości i wprowadź zmiany.
+Stage/&ProficiencyEditButtonTitle	Zmień
+Stage/&ProficiencyEffectsDescription	Biegłość w rzucie obronnym, umiejętności, narzędziu lub broni pozwala dodać premię z biegłości do odpowiedniego rzutu. Biegłość w atutach, językach i pancerzach pozwala z nich korzystać. Ekspertyza w umiejętnościach i narzędziach podwaja premię z biegłości.
+Stage/&ProficiencyExpertiseChoicesPluralFormat	Wybierz ekspertyzę (podwójną biegłość), znane umiejętności: {0} lub {1}
+Stage/&ProficiencyExpertiseChoicesSingleFormat	Wybierz ekspertyzę (podwójną biegłość), znane umiejętności: {0} lub {1}
+Stage/&ProficiencyFeatChoicesPluralFormat	Wybierz atuty: {0}
+Stage/&ProficiencyFeatChoicesSingleFormat	Wybierz atut: {0}
+Stage/&ProficiencyIntroductionCreationDescription	Pochodzenie, klasa i przeszłość pozwalają ci wybrać biegłości w umiejętnościach, narzędziach, atutach i językach.
+Stage/&ProficiencyIntroductionLevelUpDescription	Nowy poziom pozwala wybrać nowe biegłości.
+Stage/&ProficiencyLanguageChoicesPluralFormat	Wybierz języki: {0}
+Stage/&ProficiencyLanguageChoicesSingleFormat	Wybierz język: {0}
+Stage/&ProficiencyResetAllButtonDescription	Cofnij przydział wszystkich punktów biegłości.
+Stage/&ProficiencyResetAllButtonTitle	Resetuj wszystko
+Stage/&ProficiencyResetButtonDescription	Cofnij przydział punktów biegłości w tym kroku.
+Stage/&ProficiencyResetButtonTitle	Resetuj
+Stage/&ProficiencySelectionStageFailSpendAllPointsDescription	Aby przejść dalej, musisz wydać wszystkie punkty biegłości.
+Stage/&ProficiencySkillChoicesPluralFormat	Wybierz umiejętności: {0}
+Stage/&ProficiencySkillChoicesPluralListFormat	Wybierz umiejętności ({0}) spośród: {1}
+Stage/&ProficiencySkillChoicesSingleListFormat	Wybierz umiejętności ({0}) spośród: {1}
+Stage/&ProficiencySkillChoicesSingleFormat	Wybierz umiejętność: {0}
+Stage/&ProficiencyToolTypeChoicesPluralFormat	Wybierz narzędzia: {0}
+Stage/&ProficiencyToolTypeChoicesPluralListFormat	Wybierz narzędzia ({0}) spośród: {1}
+Stage/&ProficiencyToolTypeChoicesSingleFormat	Wybierz narzędzie: {0}
+Stage/&ProficiencyToolTypeChoicesSingleListFormat	Wybierz narzędzie ({0}) spośród: {1}
+Stage/&RaceSubraceCountDescription	Rody: {0} z {1}
+Stage/&SexFemaleTitle	Kobieta
+Stage/&SexMaleTitle	Mężczyzna
+Stage/&SpellLearnPluralTitle	Wybierz czary do nauki: {0}.
+Stage/&SpellLearnSingleTitle	Wybierz czar do nauki.
+Stage/&SpellScribePluralTitle	Wybierz czary do zapisania w księdze: {0}.
+Stage/&SpellScribeSingleTitle	Wybierz czar do zapisania w księdze.
+Stage/&SpellSelectionStageDescription	Na tym etapie wybierasz czary postaci.
+Stage/&SpellSelectionStageFailLearnSpellsDescription	Aby przejść dalej, musisz nauczyć się wszystkich czarów.
+Stage/&SpellSelectionStageTitle	Czary
+Stage/&SubclassSelectionStageDomainTitle	Domena\n boska
+Stage/&SubclassSelectionStageMartialDescription	Na tym etapie wybierasz archetyp wojenny postaci.
+Stage/&SubclassSelectionStageMartialFeatures	Zdolności archetypu wojennego
+Stage/&SubclassSelectionStageMartialHeader	Wybierz archetyp wojenny
+Stage/&SubclassSelectionStageMartialNoneDescription	Musisz wybrać archetyp wojenny.
+Stage/&SubclassSelectionStageMartialTitle	Archetyp\n wojenny
+Stage/&SubclassSelectionStageOathDescription	Na tym etapie wybierasz świętą przysięgę postaci.
+Stage/&SubclassSelectionStageOathFeatures	Zdolności świętej przysięgi
+Stage/&SubclassSelectionStageOathHeader	Wybierz świętą przysięgę
+Stage/&SubclassSelectionStageOathNoneDescription	Musisz wybrać świętą przysięgę.
+Stage/&SubclassSelectionStageOathTitle	Święta\n przysięga
+Stage/&SubclassSelectionStageRangerDescription	Na tym etapie wybierasz archetyp łowcy.
+Stage/&SubclassSelectionStageRangerFeatures	Zdolności archetypu łowcy
+Stage/&SubclassSelectionStageRangerHeader	Wybierz archetyp łowcy
+Stage/&SubclassSelectionStageRangerNoneDescription	Musisz wybrać archetyp łowcy.
+Stage/&SubclassSelectionStageRangerTitle	Archetyp\n łowcy
+Stage/&SubclassSelectionStageRoguishDescription	Na tym etapie wybierasz archetyp łotra.
+Stage/&SubclassSelectionStageRoguishFeatures	Zdolności archetypu łotra
+Stage/&SubclassSelectionStageRoguishHeader	Wybierz archetyp łotra
+Stage/&SubclassSelectionStageRoguishNoneDescription	Musisz wybrać archetyp łotra.
+Stage/&SubclassSelectionStageRoguishTitle	Archetyp\n łotra
+Stage/&SubclassSelectionStageSubclassDescription	Na tym etapie wybierasz podklasę postaci.
+Stage/&SubclassSelectionStageSubclassFeatures	Zdolności podklasy
+Stage/&SubclassSelectionStageSubclassHeader	Wybierz podklasę
+Stage/&SubclassSelectionStageSubclassTitle	Podklasa
+Stage/&SubclassSelectionStageTraditionDescription	Na tym etapie wybierasz tradycję magiczną postaci.
+Stage/&SubclassSelectionStageTraditionFeatures	Zdolności tradycji magicznej
+Stage/&SubclassSelectionStageTraditionHeader	Wybierz tradycję magiczną
+Stage/&SubclassSelectionStageTraditionNoneDescription	Musisz wybrać tradycję magiczną.
+Stage/&SubclassSelectionStageTraditionTitle	Tradycja\n magiczna
+Stage/&UnlockedClassFeaturesTitle	Odblokowane zdolności klasowe
+Stage/&UnlockedRaceFeaturesTitle	Odblokowane cechy pochodzenia
+Tip/&LoadingTip01	Rzucanie czarów zużywa komórki czarów. Większość klas odzyskuje je po długim odpoczynku.
+Tip/&LoadingTip02	Przy ataku lub teście cechy z ułatwieniem rzuca się dwiema k20 i wybiera lepszy wynik. Przy utrudnieniu zachowuje się gorszy.
+Tip/&LoadingTip03	Otwórz dziennik ($Shortcut[PartyJournal]), aby sprawdzić postępy, cele i osiągnięcia drużyny.
+Tip/&LoadingTip04	Wygląd kości 3D możesz zmienić w ustawieniach gry.
+Tip/&LoadingTip05	Rzucanie czarów zużywa komórki, a sztuczek można używać bez ograniczeń.
+Tip/&LoadingTip06	Komórki czarów odzyskuje się głównie dzięki długiemu odpoczynkowi. Czarodzieje mogą jednak użyć Odzyskania magii, aby podczas krótkiego odpoczynku odzyskać kilka komórek niższego poziomu.
+Tip/&LoadingTip07	Większość postaci rzucających czary nie może używać wszystkich, które zna. Musi najpierw przygotować część z nich i odbyć długi odpoczynek.
+Tip/&LoadingTip08	Zanim Czarodziej przygotuje i rzuci nowy czar, musi się go nauczyć i zapisać go w księdze czarów.
+Tip/&LoadingTip09	Kapłani i Paladyni znają wszystkie czary dostępne na ich poziomie, ale nadal muszą przygotować te, które chcą rzucać.
+Tip/&LoadingTip10	Zwoje czarów ulegają zniszczeniu po użyciu. Czarodziej może też przepisać czar ze zwoju do swojej księgi, co również niszczy zwój.
+Tip/&LoadingTip13	Niektóre stworzenia boją się światła, a nawet cierpią od niego, więc światło może być bronią.
+Tip/&LoadingTip14	Długi odpoczynek wymaga odpowiedniego miejsca: gospody, takiej jak Beczka Grabarza, albo ogniska podczas eksploracji.
+Tip/&LoadingTip15	W każdej turze walki postać ma akcję główną i dodatkową. Główna służy np. do ruchu lub ataku, a dodatkowe wynikają ze zdolności klasowych, czarów i mocy.
+Tip/&LoadingTip16	Reakcja pozwala przerwać cudzą akcję, np. wykonać atak okazyjny. Każda postać ma jedną reakcję i odzyskuje ją na początku swojej następnej tury.
+Tip/&LoadingTip17	Niektóre postacie i potwory mogą atakować kilka razy w turze i przemieszczać się między atakami.
+Tip/&LoadingTip18	Pchnięcie może odsunąć wroga o jedno pole albo go przewrócić, dopóki nie wstanie. Wrogowie też potrafią pchać.
+Tip/&LoadingTip19	Unik to potężna obrona, choć zużywa akcję główną: wrogowie mają utrudnienie w atakach przeciwko tobie.
+Tip/&LoadingTip20	Podczas eksploracji włącz tryb ostrożny. Spowolni drużynę, ale ułatwi zauważanie pułapek i śladów.
+Tip/&LoadingTip21	W walce możesz się przemieścić, a potem użyć Sprintu jako akcji głównej, by dotrzeć dwa razy dalej.
+Tip/&LoadingTip22	Większość postaci bez trudu przeskakuje dwa pola. Dłuższe skoki wymagają siły, a biegłość w Atletyce bardzo pomaga. Po długim skoku zawsze można się przewrócić przy lądowaniu.
+Tip/&LoadingTip23	Większość postaci bez trudu wspina się na dwa pola. Wyższa wspinaczka wymaga siły, a biegłość w Atletyce bardzo pomaga. Niektóre postacie, jak złodzieje i tkacze mroku, wspinają się wyjątkowo dobrze.
+Tip/&LoadingTip25	Po rozejrzeniu się kamerą możesz wrócić do postaci i za nią podążać. Kliknij dwukrotnie jej portret albo naciśnij TAB, gdy nią sterujesz.
+Tip/&LoadingTip26	Aby łatwiej poruszać się w trzech wymiarach, włącz lub wyłącz tryb płaszczyzny przyciskiem na środku kompasu (prawy dolny róg ekranu).
+Tip/&LoadingTip27	Czary i artefakty pozwalające latać zabiorą cię niemal wszędzie. Utrata koncentracji oznacza jednak upadek, być może śmiertelny.
+Tip/&LoadingTip28	Na początku walki wszystkie stworzenia rzucają na inicjatywę, aby ustalić kolejność. Wysoka Zręczność zwiększa inicjatywę.
+Tip/&LoadingTip29	Czasem na początku walki jedna ze stron jest zaskoczona. Zaskoczone stworzenia nie mogą działać w pierwszej rundzie.
+Tip/&LoadingTip30	Możesz przygotować zestawy broni, by szybko zmienić np. miecz i tarczę na łuk albo wyjąć pochodnię razem z bronią jednoręczną. Twórz dowolne połączenia.
+Tip/&LoadingTip31	Wiele przedmiotów jednorazowych można umieścić w polu podręcznym, aby użyć ich szybciej niż z ekwipunku.
+Tip/&LoadingTip32	Gdy znajdziesz tajemniczy przedmiot, użyj najpierw Wykrycia magii, aby sprawdzić, czy jest magiczny. Jeśli tak, Identyfikacja wyjaśni, jak go używać.
+Tip/&LoadingTip33	Składniki to kwiaty, proszki, magiczne klejnoty i inne przedmioty, z których można wytworzyć wiele rzeczy, od mikstur leczniczych po potężne magiczne miecze.
+Tip/&LoadingTip34	Wytwarzanie wymaga odpowiedniej biegłości. Liczą się też cechy. Aby stworzyć zwój, potrzebujesz np. biegłości w zestawie do zwojów, a bardzo pomoże Wiedza tajemna.
+Tip/&LoadingTip35	Wytwarzać można w wolnych chwilach podczas podróży. Postać z rozpoczętą pracą zajmuje się nią przed snem.
+Tip/&LoadingTip36	Cechy osobowości wpływają na kwestie wypowiadane przez postać. Nie dokonują za ciebie wyborów, a jedynie nadają przygodzie inny ton.
+Tip/&LoadingTip37	W rozmowie z postacią niezależną najbardziej odpowiedni członek drużyny automatycznie używa Intuicji, aby odgadnąć, które podejście ma największe szanse.
+Tip/&LoadingTip38	Drużyna ma określone stosunki z każdą frakcją. Im bardziej cię lubią, tym więcej przedmiotów ci sprzedadzą i tym niższe będą ceny.
+Tip/&LoadingTip39	Gdy wracasz z łupami z Jałowych Ziem, zdecyduj, której frakcji je sprzedać. Wpłynie to na wasze stosunki.
+Tip/&LoadingTip40	Odwrót jako akcja główna pozwala wyjść z zasięgu wrogów bez ryzyka ataków okazyjnych.
+Tip/&LoadingTip41	Gdy wróg stoi na sąsiednim polu, walczysz z nim w zwarciu. Odchodząc, ryzykujesz atak okazyjny.
+Tip/&LoadingTip42	Łotr może użyć ataku z zaskoczenia, aby zadać więcej obrażeń wrogowi stojącemu obok sojusznika, chyba że atakuje z utrudnieniem.
+Tip/&LoadingTip43	Dwie lekkie bronie pozwalają wykonać drugi atak akcją dodatkową. Obie muszą mieć właściwość Lekka.
+Tip/&LoadingTip44	Broń finezyjna pozwala atakować z użyciem Zręczności, jeśli jest wyższa niż Siła. Szukaj właściwości Finezyjna.
+Tip/&LoadingTip45	Broń z właściwością Wszechstronna można trzymać w jednej lub w dwóch rękach. Jeśli drugie pole pozostanie puste, zada więcej obrażeń. Przykład: miecz długi.
+Tip/&LoadingTip47	Aby awansować, postacie muszą odbyć długi odpoczynek. Nowe moce zyskają po przebudzeniu.
+Tooltip/&ActiveQuestsAtLocationPluralFormat	Aktywne zadania ({0}): {1}
+Tooltip/&ActiveQuestsAtLocationSingleFormat	Aktywne zadanie ({0}): {1}
+Tooltip/&AdvancementByAdditionalSlotMultipleFormat	Za każde {1} poziomy komórki powyżej {0}
+Tooltip/&AdvancementByAdditionalSlotSingleFormat	Za każdy poziom komórki powyżej {0}
+Tooltip/&AdvancementByCasterLevelFormat	Na poziomach postaci 5, 11 i 17
+Tooltip/&AdvancementDurationHours_1_8_24	Czas trwania rośnie z 1 do 8, a potem do 24 godzin
+Tooltip/&AdvancementDurationMinutes_1_10_480_144_Infinite	Czas trwania rośnie z 1 minuty do 10, potem do 8 godzin, 24 godzin i bez ograniczeń
+Tooltip/&AdvancementGainAdditionalDiceMultipleFormat	Kości: {0}
+Tooltip/&AdvancementGainAdditionalDiceSingleFormat	Kość: {0}
+Tooltip/&AdvancementGainAdditionalHPFormat	{0} do maksymalnych i obecnych punktów wytrzymałości
+Tooltip/&AdvancementGainAdditionalItemBonusFormat	{0} do premii przedmiotu (maks. {1})
+Tooltip/&AdvancementGainAdditionalSpellLevelMultipleFormat	Poziomy czaru: {0}
+Tooltip/&AdvancementGainAdditionalSpellLevelSingleFormat	Poziom czaru: {0}
+Tooltip/&AdvancementGainAdditionalSummonMultipleFormat	Przywołane stworzenia: {0}
+Tooltip/&AdvancementGainAdditionalSummonSingleFormat	Przywołane stworzenie: {0}
+Tooltip/&AdvancementGainAdditionalTargetMultipleFormat	Cele: {0}
+Tooltip/&AdvancementGainAdditionalTargetSingleFormat	Cel: {0}
+Tooltip/&AdvancementGainAdditionalTempHPFormat	Tymczasowe punkty wytrzymałości: {0}
+Tooltip/&AdvancementTitle	Na wyższych poziomach
+Tooltip/&AdvantageTrendsTitle	Ułatwienie/utrudnienie
+Tooltip/&AmmunitionEffectsTitle	Dodatkowe obrażenia/efekt
+Tooltip/&ArmorEffectsTitle	Efekty pancerza
+Tooltip/&CantripSubtitleFormat	Sztuczka: {0}
+Tooltip/&ChallengeDifficultyTitle	Skala Wyzwania
+Tooltip/&CompatibleProficienciesHeaderTitle	Zgodne biegłości
+Tooltip/&ContainerEmptyDescription	Puste
+Tooltip/&ContainerUnknownContentDescription	Nieznana zawartość
+Tooltip/&CoverHeaderTitle	Osłona
+Tooltip/&TrendCoverFormat	Osłona
+Tooltip/&CraftingDifficultyTitle	ST wytwarzania
+Tooltip/&CraftingDurationTitle	Czas trwania
+Tooltip/&DurationTitle	Czas trwania
+Tooltip/&EffectDurationTitle	Czas trwania
+Tooltip/&CurrentlyEquipedTitle	Obecnie założone
+Tooltip/&DeviceChargesMaxPlural	Ładunki: {0}
+Tooltip/&DeviceChargesMaxSingle	Ładunek: {0}
+Tooltip/&DeviceFunctionRemainingCooldown	odnowienie {0}
+Tooltip/&DeviceFunctionsTitle	Funkcje przedmiotu
+Tooltip/&DeviceFunctionsUnknown	Nieznane
+Tooltip/&DeviceRechargeTitle	Ładowanie
+Tooltip/&PowerRechargeTitle	Ładowanie
+Tooltip/&DeviceUsageTitle	Użycie
+Tooltip/&FeatPrerequisiteAbilityScoreFormat	Min. {0} {1}
+Tooltip/&FeatPrerequisiteCastSpellTitle	Umiejętność rzucania czarów
+Tooltip/&FeatPrerequisiteClassesFormat	Zgodne klasy:\n {0}
+Tooltip/&FeatPrerequisiteFeatsFormat	Wymagane atuty:\n {0}
+Tooltip/&FeatPrerequisiteRacesFormat	Zgodne pochodzenie: {0}
+Tooltip/&FeatPrerequisitesTitle	Wymagania
+Tooltip/&FeatRedundantDescription	Masz już część lub wszystkie korzyści tego atutu, więc jest mniej przydatny.
+Tooltip/&FeatTitle	Atut
+Tooltip/&HoldForMoreInfoTitle	Przytrzymaj <Alt>, by zobaczyć więcej
+Tooltip/&IngredientsHeaderTitle	Wymagane składniki
+Tooltip/&LightingBrightFormat	W jasnym świetle
+Tooltip/&LightingDarknessFormat	W ciemności
+Tooltip/&LightingDimFormat	W słabym świetle
+Tooltip/&LightingTargetBrightFormat	{0}: jasne światło
+Tooltip/&LightingTargetDarknessFormat	{0}: ciemność
+Tooltip/&LightingTargetDimFormat	{0}: słabe światło
+Tooltip/&LightingTargetUnlitFormat	{0}: brak oświetlenia.
+Tooltip/&LightingUnlitFormat	Brak oświetlenia
+Tooltip/&LightSourceEffectsTitle	Efekty oświetlenia
+Tooltip/&NotProficientFormat	{0} nie ma biegłości w używaniu tego przedmiotu i nie może go założyć.
+Tooltip/&PowerActivationTimeTitle	Aktywacja
+Tooltip/&PowerEffectsTitle	Efekty mocy
+Tooltip/&PowerUsesTitle	Użycia
+Tooltip/&PropertiesTitle	Właściwości
+Tooltip/&ProximityLongRangeTitle	Atak z dużej odległości
+Tooltip/&ProximityRangeEnemyNearbyTitle	Atak dystansowy z wrogiem w pobliżu
+Tooltip/&ProxyControlableTitle	Sterowany efekt magiczny
+Tooltip/&ProxyStaticTitle	Nieruchomy efekt magiczny
+Tooltip/&RecipeTitle	Sposób wytwarzania
+Tooltip/&RemainingDurationTitle	Pozostały czas
+Tooltip/&RequiredSpellHeaderTitle	Wymagany czar
+Tooltip/&SavingThrowTitle	Rzut obronny
+Tooltip/&SourceHasFeatFormat	{0} ma atut {1}
+Tooltip/&SourceHasFightingStyleFormat	{0} ma styl walki {1}
+Tooltip/&SourceHasFormat	{0} ma: {1}
+Tooltip/&TrendConditionHasFormat	{0} ma: {1}
+Tooltip/&SourceUsesItemFormat	{0} używa: {1}
+Tooltip/&SpaceCapacityTitle	Pojemność
+Tooltip/&SpaceTitle	Miejsce
+Tooltip/&SpellbookContentTitle	Zawartość księgi czarów
+Tooltip/&SpellCastingTimeTitle	Czas rzucania
+Tooltip/&SpellComponentsTitle	Komponenty
+Tooltip/&SpellEffectsTitle	Efekty czaru
+Tooltip/&SpellRangeTitle	Zasięg
+Tooltip/&TagRangeTitle	Zasięg
+Tooltip/&SpellSubtitleFormat	Poziom {0}, {1}
+Tooltip/&SpellTargetTitle	Cel
+Tooltip/&StackSizeTitle	Wielkość stosu
+Tooltip/&StarterPackContentTitle	Zawartość
+Tooltip/&SubspellsEffectsTitle	Efekty podczarów
+Tooltip/&TagAmmunitionTitle	Amunicja
+Tooltip/&TagAreaOfEffectTitle	Obszar działania
+Tooltip/&TagAttunementTitle	Dostrojenie
+Tooltip/&TagBreakConcentrationTitle	Przerwanie koncentracji
+Tooltip/&TagBuffTitle	Wzmocnienie
+Tooltip/&TagCarryingCapacityTitle	Udźwig
+Tooltip/&TagChannelDivinityTitle	Przywołanie Boskości
+Tooltip/&TagComponentTitle	Komponent
+Tooltip/&TagConcentrationTitle	Koncentracja
+Tooltip/&TagConsumableTitle	Jednorazowy
+Tooltip/&TagControlTitle	Kontrola
+Tooltip/&TagCounterTitle	Kontra
+Tooltip/&TagCurseTitle	Klątwa
+Tooltip/&TagDamageAcidTitle	Obrażenia od kwasu
+Tooltip/&TagDamageBludgeoningTitle	Obrażenia obuchowe
+Tooltip/&TagDamageColdTitle	Obrażenia od zimna
+Tooltip/&TagDamageFireTitle	Obrażenia od ognia
+Tooltip/&TagDamageForceTitle	Obrażenia od mocy
+Tooltip/&TagDamageLightningTitle	Obrażenia od elektryczności
+Tooltip/&TagDamageNecroticTitle	Obrażenia nekrotyczne
+Tooltip/&TagDamagePiercingTitle	Obrażenia kłute
+Tooltip/&TagDamagePoisonTitle	Obrażenia od trucizny
+Tooltip/&TagDamagePsychicTitle	Obrażenia psychiczne
+Tooltip/&TagDamageRadiantTitle	Obrażenia świetliste
+Tooltip/&TagDamageSlashingTitle	Obrażenia cięte
+Tooltip/&TagDamageThunderTitle	Obrażenia od dźwięku
+Tooltip/&TagDamageTitle	Obrażenia
+Tooltip/&TagDisperseCloudTitle	Rozproszenie chmury
+Tooltip/&TagDissipateSpellsTitle	Zakończenie czarów
+Tooltip/&TagDivinationTitle	Wieszczenie
+Tooltip/&TagDocumentTitle	Dokument
+Tooltip/&TagExtinguishFireTitle	Gaszenie
+Tooltip/&TagExtinguishLightTitle	Rozproszenie światła
+Tooltip/&TagFactionRelicTitle	Relikt frakcji
+Tooltip/&TagFinesseTitle	Finezyjna
+Tooltip/&TagFlamableTitle	Łatwopalny
+Tooltip/&TagFlamingTitle	Płonący
+Tooltip/&TagFoodTitle	Żywność
+Tooltip/&TagGlassTitle	Szkło
+Tooltip/&TagGoldTitle	Złoto
+Tooltip/&TagHealingTitle	Leczenie
+Tooltip/&TagHeavyTitle	Ciężka
+Tooltip/&TagIngredientTitle	Składnik
+Tooltip/&TagItemPropertyTitle	Wzmocnienie przedmiotu
+Tooltip/&TagLeatherTitle	Skóra
+Tooltip/&TagLightSourceTitle	Źródło światła
+Tooltip/&TagLightTitle	Lekka
+Tooltip/&TagLoadingTitle	Ładowanie
+Tooltip/&TagMagicalTitle	Magiczny
+Tooltip/&TagMeleeTitle	Broń biała
+Tooltip/&TagMetalArmorTitle	Metalowy pancerz
+Tooltip/&TagMetalTitle	Metal
+Tooltip/&TagMotionTitle	Wymuszony ruch
+Tooltip/&TagPaperTitle	Papier
+Tooltip/&TagPotionTitle	Mikstura
+Tooltip/&TagPowerTitle	Moc
+Tooltip/&TagProtectionTitle	Ochrona
+Tooltip/&TagQuestTitle	Zadanie
+Tooltip/&TagReachTitle	Długa
+Tooltip/&TagReactionTitle	Reakcja
+Tooltip/&TagRemoveDarknessTitle	Usunięcie ciemności
+Tooltip/&TagRevealTrapsTitle	Wykrywanie pułapek
+Tooltip/&TagReviveTitle	Wskrzeszenie
+Tooltip/&TagRitualTitle	Rytuał
+Tooltip/&TagScrollTitle	Zwój
+Tooltip/&TagShapechangerTitle	Zmiennokształtny
+Tooltip/&TagSightBlockerTitle	Ogranicza widoczność
+Tooltip/&TagSilverTitle	Srebro
+Tooltip/&TagSpellFocusTitle	Fokus magiczny
+Tooltip/&TagSpellSlotsTitle	Komórki czarów
+Tooltip/&TagSpellTitle	Czar
+Tooltip/&TagStandardTitle	Standardowy
+Tooltip/&TagStealthAdvantageTitle	Ułatwienie skradania
+Tooltip/&TagStealthAutofailTitle	Skradanie niemożliwe
+Tooltip/&TagStealthDisadvantageTitle	Utrudnienie skradania
+Tooltip/&TagSummonTitle	Przywołanie
+Tooltip/&TagTeleportTitle	Teleportacja
+Tooltip/&TagTemporaryHitPointsTitle	Tymczasowe punkty wytrzymałości
+Tooltip/&TagThrownTitle	Miotana
+Tooltip/&TagTorchTitle	Pochodnia
+Tooltip/&TagTwoHandedTitle	Dwuręczna
+Tooltip/&TagUnlockTitle	Otwieranie
+Tooltip/&TagVersatileTitle	Wszechstronna
+Tooltip/&TagVerticalityTitle	Ruch w pionie
+Tooltip/&TagWarListTitle	Lista wojenna
+Tooltip/&TagWoodTitle	Drewno
+Tooltip/&TargetTagMetalArmorTitle	Cel nosi metalowy pancerz
+Tooltip/&ToolTypeTitle	Narzędzie do wytwarzania
+Tooltip/&ValueNoneTitle	Brak
+Tooltip/&ValueTitle	Wartość
+Tooltip/&WeaponEffectsTitle	Efekty po trafieniu
+Tooltip/&WeightCapacityMultiplierTitle	Mnożnik udźwigu
+Tooltip/&WeightTitle	Waga
+Message/&WaitForLongRestDescription	Dzisiejszy długi odpoczynek został już wykorzystany. Czy chcesz poczekać do początku nowego dnia?
+Message/&WaitForLongRestTitle	Oczekiwanie na długi odpoczynek
+Stage/&SpellIntroductionCreationDescription	Wybierz nowe czary lub sztuczki do nauki.
+Stage/&SpellSelectionHeaderTitle	Wybierz czary
+Stage/&AbilityScoresStageFailMinimalStrengthDescription	Aby wyruszyć na przygodę, postać musi mieć co najmniej {0} Siły.
+Message/&EndEarlyAccessDescription	To koniec zawartości dostępnej we wczesnym dostępie. Teraz wrócisz do menu głównego.
+Message/&EndEarlyAccessTitle	Koniec wczesnego dostępu
+Message/&EndEarlyAccessMainMenuTitle	Menu główne
+Message/&EndEarlyAccessContinuePlayingTitle	Graj dalej
+Feedback/&CharmedEnemyRemovedFromArea	{0} opuszcza obszar
+Message/&MessageKeyAlreadyBoundTitle	Klawisz jest już zajęty
+Message/&MessageKeyAlreadyBoundDescription	Klawisz {0} jest już przypisany do polecenia {1}
+Message/&MessageOverrideTitle	Zmień
+Message/&SettingDefaultSettingsDescription	Czy na pewno chcesz przywrócić domyślne wartości w tej kategorii ustawień?
+Message/&SettingDefaultSettingsTitle	Przywracanie ustawień domyślnych
+Caption/&TargetStabilizeDescription	Spróbuj ustabilizować stan umierającej postaci testem MDR (Medycyna).
+Feedback/&UnlitCaption	Brak światła
+Feedback/&UnlitDescription	Stworzenie jest nieoświetlone. Ataki przeciwko niemu mają utrudnienie.
+Action/&ActionTeleportDescription	Teleportacja
+Feedback/&CraftingAttemptedLine	{0} próbuje wytworzyć: {1}
+Message/&RestartRequiredDescription	Aby zastosować tę zmianę, uruchom grę ponownie
+Message/&RestartRequiredTitle	Wymagane ponowne uruchomienie
+Tooltip/&TrendConditionIsFormat	{0}, stan: {1}
+Caption/&CannotBePlacedOnCharacterCaption	Tego czaru nie można rzucić bezpośrednio na postać.
+Tooltip/&TagDiseasedTitle	Choroba
+Tooltip/&TagPoisonedTitle	Zatrucie
+Message/&ScrollScribeAlreadyInSpellbookDescription	Czar {0} znajduje się już w tej księdze czarów
+Message/&ScrollScribeAlreadyInSpellbookTitle	Czar jest już w księdze
+Tooltip/&ItemPropertiesTitle	Właściwości przedmiotu
+Feedback/&StealthBrokenByForce	{0}: ujawniono kryjówkę.
+Feedback/&StealthBrokenByEnemy	{0}: koniec ukrycia, wykrywa {1}.
+Feedback/&StealthNotBroken	{0} pozostaje w ukryciu.
+Tooltip/&TagDebuffTitle	Osłabienie
+Feedback/&PartyMoneyGainedLine	Drużyna zdobywa {0}.
+Feedback/&FreeBrokFirst	Przed długim odpoczynkiem musicie uwolnić Broka.
+Tooltip/&WeaponNotLightWarningDescription	Ta broń nie jest Lekka, dlatego postać nie może wykonać dodatkowego ataku bronią w drugiej ręce.
+Tooltip/&AmmunitionSelectorPrimaryDescription	Twoja broń dystansowa szuka amunicji najpierw w tym polu ekwipunku.
+Tooltip/&AmmunitionSelectorSecondaryDescription	Twoja broń dystansowa szuka amunicji w tym polu, gdy główne jest puste. Wybierz je, aby stało się głównym.
+Tooltip/&StealthBreakerCharacterDescription	Może wykryć ukrytą postać. Na końcu tury tej postaci wykonany zostanie test Zręczności (Skradanie).
+Action/&UnhideTitle	Wyjdź z ukrycia
+Action/&UnhideDescription	Wyjście z ukrycia to darmowa akcja.
+Action/&ActionStatusCannotPerformDetectedDescription	Tę akcję może wykonać tylko niewykryta postać. Zejdź wrogom z oczu, aby jej użyć.
+Feedback/&AdditionalDamagePoisonFormat	Trucizna!
+Feedback/&AdditionalDamagePoisonLine	{0} zadaje dodatkowe obrażenia od trucizny, cel: {1} (+{2}).
+Tooltip/&ItemDynamicPropertyRemainingUseAttackSingleFormat	Pozostałe użycia: {0} atak
+Tooltip/&ItemDynamicPropertyRemainingUseAttackPluralFormat	Pozostałe użycia (ataki): {0}
+Tooltip/&ItemDynamicPropertyRemainingUseHitSingleFormat	Pozostałe użycia: {0} trafienie
+Tooltip/&ItemDynamicPropertyRemainingUseHitPluralFormat	Pozostałe użycia (trafienia): {0}
+Tooltip/&ItemPropertyFormUsesAttackSingleFormat	({0} atak)
+Tooltip/&ItemPropertyFormUsesAttackPluralFormat	(ataki: {0})
+Tooltip/&ItemPropertyFormUsesHitSingleFormat	({0} trafienie)
+Tooltip/&ItemPropertyFormUsesHitPluralFormat	(trafienia: {0})
+Feedback/&RegenerationSuccessCaption	Regeneracja
+Feedback/&RegenerationSuccessLine	{0} regeneruje punkty wytrzymałości.
+Feedback/&RegenerationFailureLine	{0} nie może się regenerować po otrzymaniu obrażeń: {1}.
+Tooltip/&ItemRarityCommonTitle	Pospolity
+Tooltip/&ItemRarityUncommonTitle	Niepospolity
+Tooltip/&ItemRarityRareTitle	Rzadki
+Tooltip/&ItemRarityVeryRareTitle	Bardzo rzadki
+Tooltip/&ItemRarityLegendaryTitle	Legendarny
+Tooltip/&OutOfDarkvisionRangeFormat	(Poza zasięgiem widzenia w ciemności)
+Tooltip/&TagPerishableTitle	Psujący się
+Tip/&LoadingTip12	Na skraju zasięgu źródeł światła panuje słabe światło. Aby w nim widzieć, nie potrzebujesz widzenia w ciemności.
+Feedback/&DimLightDescription	Stworzenie znajduje się w słabym świetle.
+Tip/&LoadingTip11	Oświetlenie jest w grze bardzo ważne. Postacie bez widzenia w ciemności atakują nieoświetlonych wrogów z utrudnieniem. Rozświetlaj otoczenie pochodniami i czarami światła.
+Feedback/&MajorGateDestinationUnlocked_Title	Odblokowano nowy cel teleportacji w sieci Wielkich Bram.
+Tooltip/&TagAbilityScoreIncreaseTitle	Zwiększenie cechy
+Feedback/&AbilityScoreIncreasedValueAndMaxLine	{0}: {1} wzrasta o {2}, a maksimum tej cechy o {3}.
+Feedback/&AbilityScoreIncreasedValueLine	{0}: {1} wzrasta o {2}.
+Feedback/&AbilityScoreIncreasedMaxLine	{0}: maksimum cechy {1} wzrasta o {2}.
+Feedback/&ResistantToDamageLine	{0} ma odporność na obrażenia: {1} i otrzymuje tylko połowę.
+Feedback/&ResistantToDamageFormat	Odporność: {0}
+Tooltip/&TrendMonsterAttackFormat	Atak: {0}
+Tooltip/&DamageBonusTrendTitle	Premia do obrażeń: {0}
+Tooltip/&TrendBaseTitle	Podstawa
+Reaction/&DeflectMissileDescription	{0} atakuje. {1} może zareagować i zmniejszyć obrażenia o 1K10 + modyfikator ZRĘ.
+Reaction/&DeflectMissileReactDescription	Użyj reakcji, aby zmniejszyć obrażenia.
+Reaction/&DeflectMissileReactTitle	Odbij
+Reaction/&DeflectMissileMonkReactTitle	Odbij
+Reaction/&DeflectMissileTitle	Atak pociskiem
+Reaction/&DeflectMissileMonkTitle	Atak pociskiem
+Feedback/&DamageHalvedLine	{0}: {1} otrzymuje tylko połowę obrażeń.
+Feedback/&DamageReducedLine	{0}: obrażenia zmniejszone, postać: {1}, o {2} punktów.
+Tip/&LoadingTip46	Aby podzielić stos przedmiotów, przeciągnij go na puste pole, trzymając klawisz CTRL. Oddzieli to jedną sztukę.
+Caption/&TargetsMustPerceiveCasterCaption	Cele muszą widzieć źródło efektu.
+Tooltip/&AttackRollAdditiveTrendsFormat	Modyfikator rzutu na atak: {0}
+Tooltip/&SavingThrowAdditiveTrendsFormat	Modyfikator rzutu obronnego: {0}
+Tooltip/&AbilityCheckAdditiveTrendsFormat	Modyfikator testu cechy: {0}
+Feedback/&DamageValueLine	Bazowe obrażenia: {0}
+Feedback/&VulnerableToDamageLine	{0} ma podatność na obrażenia: {1} i otrzymuje dwa razy więcej
+Feedback/&VulnerableToDamageFormat	Podatność: {0}
+Tooltip/&SaveVersionWarningDescription	Ten zapis pochodzi z wcześniejszej wersji gry i może powodować problemy ze zgodnością.
+Feedback/&RechargePowerLine	{0} odnawia moc {1}
+Feedback/&SpellCastUnknownLine	{0} rzuca czar
+Feedback/&SpellIdentifiedLine	{0} rozpoznaje czar: {1}
+Feedback/&SpellCounteredSuccessUnknownLine	{0} powstrzymuje nieznany czar, który rzuca {1}.
+Tooltip/&TrendKnownSpellFormat	{0} to znany czar.
+Feedback/&NoRoomToConjureCreatureDescription	Brak miejsca na wyczarowanie stworzenia.
+Message/&MandatoryDestinationFormat	Musicie udać się tutaj: „{0}”
+Caption/&PositionMustBePerceivedCaption	To miejsce jest niewidoczne.
+Feedback/&AdditionalDamageBracersOfArcheryFormat	Karwasze łucznictwa
+Feedback/&AdditionalDamageBracersOfArcheryLine	{0} zadaje dodatkowe obrażenia dzięki Karwaszom łucznictwa.
+Tooltip/&InvalidComponentRequirementTitle	Brak komponentów czaru
+Tooltip/&TagIvoryTitle	Kość słoniowa
+Tooltip/&TagPearlTitle	Perła
+Tooltip/&TagGemTitle	Klejnot
+Tooltip/&TagDiamondTitle	Diament
+Tooltip/&SpecificComponentConsumedFormat	{0}, co najmniej {1} (zużywany)
+Tooltip/&SpecificComponentNotConsumedFormat	{0}, co najmniej {1} (niezużywany)
+Feedback/&AdditionalDamageFinisherFormat	Dobicie
+Feedback/&AdditionalDamageFinisherLine	{0} zadaje dodatkowe 1K6 obrażeń rannym stworzeniom.
+Feedback/&SpellComponentConsumedLine	Rzucenie czaru {0} zużywa przedmiot {1}.
+Tooltip/&TagPoisonTitle	Trucizna
+Message/&CharacterCannotMove	{0} nie może się w ogóle poruszać.
+Feedback/&ReceivedHealingHalfFullLine	{0} ma już połowę zdrowia.
+Feedback/&AdditionalDamageDivineStrikeFormat	Boskie uderzenie!
+Feedback/&AdditionalDamageDivineStrikeLine	{0} zadaje więcej obrażeń Boskim uderzeniem, cel: {1} (+{2}).
+Tooltip/&PowerUsesAbilityScoreFormat	premia: {0}
+Tooltip/&PowerUsesAbilityScorePlusFixedFormat	premia: {0} +{1}
+Tooltip/&PowerUsesProficiencyBonusTitle	Premia z biegł.
+Caption/&TargetRequiredSizeCaption	Wymagany rozmiar celu: {0}
+Feedback/&DamageMultiplierLine	Mnożnik trudności: {0}
+Tooltip/&TrendDifficultyFormat	Modyfikator trudności
+Tooltip/&TagInDimLightOrDarknessTitle	Słabe światło
+Tip/&LoadingTip24	Dzięki czarom i artefaktom lewitacji możesz unosić się w górę i w dół zamiast się wspinać. Możesz też unieść w powietrze wroga średniego lub mniejszego rozmiaru, aby nie mógł do ciebie podbiec.
+Message/&OverrideCustomDifficultyTitle	Zastąp własne ustawienia
+Message/&OverrideCustomDifficultyDescription	Cofnie to wszystkie własne ustawienia zmienione w menu ustawień gry. Czy chcesz kontynuować?
+Action/&BreakFreeTitle	Uwolnij się
+Action/&BreakFreeDescription	Użyj akcji, aby uwolnić się siłą lub zręcznością.
+Feedback/&BreakFreeSuccessLine	{0} się uwalnia.
+Feedback/&BreakFreeFailureLine	{0} próbuje się uwolnić, ale bez skutku.
+Tooltip/&RecurrentEffectTitle	Powtarzający się efekt:
+Feedback/&DamageRetaliateLine	{0} odpowiada na atak, cel: {1}, efekt: {2}.
+Feedback/&DamageRetaliateCaption	Odwet!
+Feedback/&KnockOutPreventedLine	{0} zachowuje więcej niż 0 punktów wytrzymałości dzięki efektowi {1}.
+Feedback/&InstantDeathPreventedLine	{0} unika natychmiastowej śmierci dzięki efektowi {1}.
+Feedback/&RandomBehaviourRolledLine	{0}: rzut {1} na zachowanie, wynik {2}:
+Caption/&InviteOptionalAllyCaption	Dotknij sojusznika, którego chcesz zabrać ze sobą.
+Tooltip/&FeatPrerequisiteArmorProficiencyFormat	Wymagana biegłość: {0}
+Reaction/&AlterAttackPowerDescription	{0} atakuje, cel: {1}! Możesz użyć {2}, aby zwiększyć klasę pancerza obrońcy do końca tury atakującego.
+Reaction/&AlterAttackPowerReactDescription	Użyj {0} i zablokuj atak.
+Feedback/&LegendaryResistanceUsedLine	{0} używa Legendarnej odporności i zmienia wynik: {1}
+Feedback/&LegendaryResistanceUsedCaption	Legendarna odporność!
+Feedback/&LegendaryActionUsedLine	{0} używa akcji legendarnej {1}.
+Message/&SteamInitFailedDescription	Nie udało się połączyć z klientem Steam. Uruchom grę przez Steam. Może być konieczne ponowne uruchomienie Steam. Gra zostanie teraz zamknięta.
+Message/&SteamInitFailedTitle	Nie udało się uruchomić Steam
+Message/&NativeCrashDetectedTitle	Gra nie została poprawnie zamknięta
+Message/&NativeCrashDetectedDescription	Gra nie została poprawnie zamknięta. Jeśli widzisz ten komunikat po raz pierwszy, obniż ustawienia grafiki i zgłoś problem na naszym forum.
+Action/&BreakEnchantmentTitle	Zdejmij zaklęcie
+Action/&BreakEnchantmentDescription	Dotknij stworzenia, aby usunąć szkodliwy stan (zauroczenie, przerażenie, opętanie).
+Action/&DismissalTitle	Odprawienie
+Action/&DismissalDescription	Wykonaj magiczny atak wręcz, aby odesłać istotę spoza planu (niebianina, żywiołaka, baśniową istotę, czarta lub nieumarłego) na jej plan istnienia.
+Action/&AttackToss_Title	Rzut
+Feedback/&PartyMoneySpentLine	Drużyna traci {0}.
+Message/&EndEarlyAccessDescription2	To koniec wczesnego dostępu. Głównej fabuły nie da się kontynuować, ale możesz podróżować, zbierać przedmioty i wykonywać zadania opcjonalne.
+Caption/&TelekinesisSelectDirection	Wybierz kierunek, w którym przesuniesz to stworzenie.
+Reaction/&IndomitableResistanceReactTitle	Rzuć ponownie
+Reaction/&BorrowLuckReactTitle	Rzuć ponownie
+Reaction/&DiamondSoulReactTitle	Rzuć ponownie
+Reaction/&IndomitableResistanceReactDescription	Rzuć ponownie, aby spróbować zdać rzut obronny.
+Reaction/&BorrowLuckReactDescription	Rzuć ponownie, aby spróbować zdać rzut obronny.
+Reaction/&IndomitableResistanceTitle	Nieugiętość
+Reaction/&IndomitableResistanceDescription	{0}: nieudany rzut obronny przeciw {1}, można go powtórzyć.
+Feedback/&IndomitableResistanceUsedLine	{0} używa Nieugiętości i powtarza nieudany rzut obronny.
+Feedback/&IndomitableResistanceUsedCaption	Nieugiętość!
+Feedback/&PowerFailureCheckedLine	{0} ma {1}% szans na użycie {2}, rzut {3}: {4}
+Feedback/&PowerFailureCheckedFailureFormat	Porażka!
+Feedback/&PowerFailureCheckedSuccessCaption	Bóstwo odpowiada!
+Feedback/&PowerFailureCheckedFailureCaption	Bóstwo milczy
+Tooltip/&TagKillTitle	Natychmiastowa śmierć
+Reaction/&ShadowRetributionReactTitle	Rzuć sztuczkę
+Reaction/&ShadowRetributionReactDescription	Rzuć sztuczkę na wrogą postać rzucającą czary.
+Reaction/&ShadowRetributionDescription	{0} jest celem wrogiego czaru, rzuca go {1}. Możesz odpowiedzieć czarem {2}.
+Feedback/&SpellCounterAttackLine	{0} używa {1} i kontratakuje.
+Feedback/&AdditionalDamagePoisonousFormat	Trujący
+Feedback/&AdditionalDamagePoisonousLine	{0} próbuje otruć cel: {1} (+{2}).
+Stage/&PronounMaleTitle	On
+Stage/&PronounFemaleTitle	Ona
+Stage/&PronounNonBinaryTitle	Oni/one
+Tooltip/&TagLightUpTitle	Rozświetlenie
+Feedback/&SpellMissingComponentLine	{0} nie ma jednego z komponentów (werbalnego, somatycznego lub materialnego) potrzebnych do rzucenia {1}.
+Tip/&LoadingTip48	Poziom trudności możesz zmienić w dowolnej chwili.
+Stage/&AlignementPersonalityFlagsTitle	Dodatkowe cechy osobowości (wybierz dwie)
+Stage/&AlignementLawAxisTitle	Prawo
+Stage/&AlignementChaosAxisTitle	Chaos
+Stage/&AlignementGoodAxisTitle	Dobro
+Stage/&AlignementEvilAxisTitle	Zło
+Tooltip/&CampaignNodePortalDescription	Wielka Brama pozwala teleportować się do tej lokacji i z niej.
+Tooltip/&UnusedInSolastaDescription	Ten element należy do zasad i nadaje się do odgrywania postaci, ale nie jest używany w głównej kampanii Crown of the Magister.
+Tooltip/&TagOrcTitle	Ork
+Message/&CharactersNotUpdatedTitle	Aktualizacja plików postaci
+Message/&CharactersNotUpdatedDescription	Niektóre pliki postaci nie zostały zaktualizowane. Czy na pewno chcesz kontynuować?
+Stage/&SpellSelectionStageFailNotEnoughPagesDescription	W żadnej z twoich ksiąg nie ma dość miejsca na te czary. Aby ukończyć awans, musisz zdobyć nową księgę czarów.
+Feedback/&GenericGadgetTitle	Obiekt
+Tooltip/&PowerUsesAbilityScorePlusFixed	1 + premia CHA
+Tooltip/&WeaponNoAmmunitionWarningDescription	Brak odpowiedniej amunicji.
+Message/&GdkSignedOutTitle	Wylogowanie
+Message/&GdkSignedOutDescription	Wylogowano cię z Xbox Live. Gra zostanie teraz zamknięta. [Połącz się ponownie z Xbox Live i uruchom grę jeszcze raz.]
+Message/&GdkCloudDataSavedFailedTitle	Zapis w chmurze nie powiódł się
+Message/&GdkCloudDataSavedFailedDescription	Podczas zapisywania zawartości na serwerach wystąpił błąd. [Spróbuj ponownie później.]
+Message/&GdkCloudDataDeletedTitle	Usuwanie z chmury nie powiodło się
+Message/&GdkCloudDataDeletedDescription	Podczas usuwania zawartości z serwerów wystąpił błąd. [Spróbuj ponownie później.]
+MainMenu/&UserLocationsBrowseModIOTitle	Przeglądaj Mod.IO
+MainMenu/&UserLocationsRefreshDescription	Odśwież subskrybowane lokacje. Po zmianie subskrypcji odczekaj kilka sekund przed odświeżeniem.
+MainMenu/&UserLocationsLogoutTitle	Wyloguj się
+MainMenu/&UserLocationsLogoutDescription	Wyloguj się z Mod.IO
+MainMenu/&UserLocationsLoggedInAsTitle	Zalogowane konto:
+MainMenu/&UserLocationsBrowserTitle	Lokacje użytkownika
+MainMenu/&UserLocationsSortTitleTitle	Tytuł
+MainMenu/&UserLocationsSortLevelTitle	Poziom
+MainMenu/&UserLocationsSortSizeTitle	Rozmiar
+MainMenu/&UserLocationsSortEnvironmentTitle	Otoczenie
+MainMenu/&UserLocationsSortOperationalTitle	Gotowa
+MainMenu/&RemotePlayerStatusReadyTitle	Gotowa
+MainMenu/&ReadyGameTitle	Gotowa
+MainMenu/&UserLocationsSortOperationalYesTitle	Tak
+MainMenu/&UserLocationsSortOperationalNoTitle	Nie
+MainMenu/&UserLocationsNewTitle	Nowa lokacja
+MainMenu/&UserLocationsNewDescription	Tworzy nową lokację użytkownika
+MainMenu/&UserLocationsEditTitle	Edytuj
+MainMenu/&UserCampaignsEditTitle	Edytuj
+MainMenu/&UserLocationsEditDescription	Edytuje wybraną lokację
+MainMenu/&UserLocationsDeleteTitle	Usuń
+MainMenu/&UserLocationsDeleteDescription	Usuwa wybraną lokację
+MainMenu/&UserLocationHeaderTitle	Lokacja użytkownika
+MainMenu/&UserLocationChangeButtonTitle	Zmień
+Message/&UserLocationDeleteConfirmationTitle	Usuwanie lokacji
+Message/&UserLocationDeleteConfirmationDescription	Czy na pewno chcesz usunąć tę lokację?
+Message/&UserLocationOverwriteConfirmationTitle	Nadpisywanie lokacji
+Message/&UserLocationOverwriteConfirmationDescription	Zapisanie lokacji pod tą nazwą nadpisze inną o tej samej nazwie. Czy na pewno chcesz kontynuować?
+Message/&EditorLeaveConfirmationTitle	Wyjście z edytora
+Message/&EditorLeaveConfirmationDescription	Czy na pewno chcesz wyjść bez zapisania lokacji?
+Caption/&EditorNewPropPlacementCaption	Wybierz miejsce na nową dekorację\n  Przytrzymaj „Shift”, aby umieścić kilka takich dekoracji
+Caption/&EditorExistingPropPlacementCaption	Wybierz nowe miejsce dla tej dekoracji
+Caption/&EditorNewGadgetPlacementCaption	Wybierz miejsce na nowy mechanizm\n  Przytrzymaj „Shift”, aby umieścić kilka takich mechanizmów
+Caption/&EditorExistingGadgetPlacementCaption	Wybierz nowe miejsce dla tego mechanizmu
+Caption/&EditorSelectedRoomCaption	Wybrane pomieszczenie: {0}
+Caption/&EditorSelectedPropCaption	Wybrana dekoracja: {0}
+Caption/&EditorSelectedGadgetCaption	Wybrany mechanizm: {0}
+Caption/&GadgetParametersHeaderTitle	Parametry mechanizmu:
+Caption/&GadgetParametersSelectorTitle	Wybierz
+Caption/&GadgetParametersSelectorDescription	Kliknij, aby wybrać z bazy odpowiedni element (potwora, przedmiot, zestaw łupów)
+Caption/&GadgetParametersAddTitle	Dodaj element
+Caption/&GadgetParametersAddDescription	Dodaj do listy odpowiedni element (potwora, przedmiot, zestaw łupów)
+Caption/&GadgetParametersRemoveDescription	Usuń wybrany element
+Caption/&EditorNewRoomPlacementCaption	Wybierz miejsce na nowe pomieszczenie\n  Przytrzymaj „Shift”, aby umieścić kilka takich pomieszczeń
+Caption/&EditorExistingRoomPlacementCaption	Wybierz nowe miejsce dla tego pomieszczenia
+Tooltip/&LootPackContentTitle	Zawartość zestawu łupów:
+Message/&HiddenDoorTitle	Ukryte drzwi!
+Message/&UnknownUserLocationDescription	Nieznana lokacja użytkownika: {0}
+Message/&InvalidUserLocationEntranceIndexDescription	Nieprawidłowy indeks wejścia docelowego: {0}
+Message/&UserLocationSizeReductionTitle	Zmniejszenie rozmiaru
+Message/&UserLocationSizeReductionDescription	Zmniejszenie lokacji może usunąć część pomieszczeń i dekoracji, począwszy od prawego górnego rogu. Czy na pewno chcesz kontynuować?
+Message/&UserLocationOutdatedTitle	Nieaktualna lokacja
+Message/&UserLocationOutdatedDescription	Co najmniej jedna lokacja miała nieaktualną zawartość (pomieszczenie, mechanizm, dekorację), która została usunięta
+Message/&UserLocationEnvironmentChangeTitle	Zmiana otoczenia
+Message/&UserLocationEnvironmentChangeDescription	Zmiana otoczenia usunie niektóre niezgodne pomieszczenia, dekoracje i mechanizmy. Czy na pewno chcesz kontynuować?
+Message/&UserLocationEmptyTitleTitle	Nieprawidłowy tytuł
+Message/&UserLocationEmptyTitleDescription	Podaj prawidłowy tytuł lokacji
+MainMenu/&DungeonMakerBetaTitle	Beta
+MainMenu/&UserLocationsSortAuthorTitle	Autor
+MainMenu/&UserLocationsBrowseFilesTitle	Przeglądaj pliki
+MainMenu/&UserContentBrowseFilesTitle	Przeglądaj pliki
+MainMenu/&UserLocationsBrowseFilesDescription	Otwiera folder systemowy z plikami JSON lokacji
+MainMenu/&UserLocationsPublishTitle	Opublikuj
+MainMenu/&UserLocationsPlaytestTitle	Testuj
+MainMenu/&UserLocationsPlaytestDescription	Szybko uruchom wybraną lokację z gotową drużyną
+MainMenu/&UserLocationsPlayLocationTitle	Graj
+MainMenu/&UserCampaignsPlayTitle	Graj
+MainMenu/&UserLocationsPlayLocationDescription	Przygotuj grę w tej lokacji i wybierz drużynę
+Message/&EditorLocationSwitchConfirmationTitle	Zmiana lokacji
+Message/&EditorLocationSwitchConfirmationDescription	Lokacja „{0}” ma niezapisane zmiany. Czy na pewno chcesz otworzyć lokację „{1}” i je utracić?
+Caption/&GadgetParametersLocationSelectorDescription	Kliknij, aby wybrać lokację docelową z listy
+Tooltip/&TrapEffectsTitle	Efekty pułapki
+Tooltip/&EnvironmentEffectsTitle	Efekty otoczenia
+Tooltip/&RandomItemSingleTitle	Losowy przedmiot -
+Tooltip/&RandomItemPluralTitle	Losowe przedmioty -
+MainMenu/&UserLocationsBrowseWorkshopTitle	Przeglądaj Warsztat
+MainMenu/&UserLocationsBrowseWorkshopDescription	Otwiera Warsztat z lokacjami innych graczy
+Caption/&GadgetListAddTitle	Dodaj mechanizm
+Caption/&GadgetListAddDescription	Pozwala kliknąć i wybrać mechanizm docelowy
+Caption/&EditorSelectTargetGadgetDescription	Wybierz mechanizm docelowy
+Tooltip/&EditorFilterLightsDescription	Pokaż lub ukryj źródła światła
+Tooltip/&EditorFilterActivatorLinksDescription	Pokaż lub ukryj połączenia aktywatorów
+Tooltip/&EditorFilterShortcutsDescription	Pokaż lub ukryj skróty klawiszowe
+Message/&UserLocationDuplicateTitleTitle	Powtórzony tytuł
+Message/&UserLocationDuplicateTitleDescription	Lokacja o tej nazwie już istnieje
+Tooltip/&UserGadgetCanBeActivated	Ten mechanizm może zostać zdalnie uruchomiony przez aktywator
+Message/&UserCampaignDeleteConfirmationTitle	Usuwanie kampanii
+Message/&UserCampaignDeleteConfirmationDescription	Czy na pewno chcesz usunąć tę kampanię?
+Message/&UserCampaignOverwriteConfirmationTitle	Nadpisywanie kampanii
+Message/&UserCampaignOverwriteConfirmationDescription	Zapisanie kampanii pod tą nazwą nadpisze inną o tej samej nazwie. Czy na pewno chcesz kontynuować?
+MainMenu/&UserContentSortLocationsCountTitle	Lokacje
+MainMenu/&UserCampaignsNewTitle	Nowa kampania
+MainMenu/&UserCampaignsNewDescription	Tworzy nową kampanię użytkownika
+MainMenu/&UserCampaignsEditDescription	Edytuje wybraną kampanię
+MainMenu/&UserCampaignsDeleteDescription	Usuwa wybraną kampanię
+MainMenu/&UserCampaignsPlayDescription	Rozpoczyna grę w wybranej kampanii
+MainMenu/&UserContentBrowseFilesDescription	Otwiera folder systemowy z plikami JSON użytkownika
+Message/&UserCampaignLosingChangesTitle	Utrata zmian
+Message/&UserCampaignLosingChangesDescription	Za chwilę utracisz zmiany w tej kampanii. Czy na pewno chcesz kontynuować?
+Message/&UnknownUserCampaignDescription	Nieznana kampania użytkownika: {0}
+MainMenu/&UserItemsNewTitle	Nowy przedmiot
+MainMenu/&UserItemsNewDescription	Tworzy nowy własny przedmiot
+MainMenu/&UserItemsEditDescription	Edytuje wybrany własny przedmiot
+MainMenu/&UserItemsDeleteDescription	Usuwa wybrany własny przedmiot
+Message/&UserItemDeleteConfirmationTitle	Usuwanie własnego przedmiotu
+Message/&UserItemDeleteConfirmationDescription	Czy na pewno chcesz usunąć ten przedmiot?
+MainMenu/&UserMonstersNewTitle	Nowy potwór
+MainMenu/&UserMonstersNewDescription	Tworzy nowego własnego potwora
+MainMenu/&UserMonstersEditDescription	Edytuje wybranego własnego potwora
+MainMenu/&UserMonstersDeleteDescription	Usuwa wybranego własnego potwora
+Message/&UserMonsterDeleteConfirmationTitle	Usuwanie własnego potwora
+Message/&UserMonsterDeleteConfirmationDescription	Czy na pewno chcesz usunąć tego potwora?
+MainMenu/&UserNpcsNewTitle	Nowy BN
+MainMenu/&UserNpcsNewDescription	Tworzy nową własną postać niezależną
+MainMenu/&UserNpcsEditDescription	Edytuje wybraną postać niezależną
+MainMenu/&UserNpcsDeleteDescription	Usuwa wybraną postać niezależną
+Message/&UserNpcDeleteConfirmationTitle	Usuwanie postaci niezależnej
+Message/&UserNpcDeleteConfirmationDescription	Czy na pewno chcesz usunąć tę postać niezależną?
+MainMenu/&UserMerchantInventoryNewTitle	Nowy asortyment
+MainMenu/&UserMerchantInventoryNewDescription	Tworzy nowy własny asortyment kupca
+MainMenu/&UserMerchantInventoryEditDescription	Edytuje wybrany asortyment kupca
+MainMenu/&UserMerchantInventoryDeleteDescription	Usuwa wybrany asortyment kupca
+Message/&UserMerchantInventoryDeleteConfirmationTitle	Usuwanie asortymentu
+Message/&UserMerchantInventoryDeleteConfirmationDescription	Czy na pewno chcesz usunąć ten asortyment kupca?
+Message/&UserContentStockUnitDeleteConfirmationTitle	Usuwanie towaru
+Message/&UserContentStockUnitDeleteConfirmationDescription	Czy na pewno chcesz usunąć ten towar z asortymentu kupca?
+MainMenu/&UserContentRefreshTitle	Odśwież
+MainMenu/&UserContentRefreshDescription	Odśwież listę zawartości użytkowników pobranej z tego Warsztatu
+MainMenu/&UserContentSubscribedSteamDescription	Ta zawartość jest subskrybowana i pobrana z Warsztatu Steam
+MainMenu/&UserContentSubscribedModIODescription	Ta zawartość jest subskrybowana i pobrana z Mod.IO
+Caption/&GadgetParametersOccurenceClickDescription	Lewy przycisk: zwiększ ilość. Prawy: zmniejsz ilość. Środkowy: usuń przedmiot
+Message/&OutdatedLocationLoadingTitle	Niezgodność wersji zawartości
+Message/&OutdatedLocationLoadingDescriptionFormat	Zapis powstał w wersji zawartości {0}, a na dysku jest wersja {1}. Którą wczytać?\n  Wczytanie wersji z dysku może uniemożliwić wczytanie zapisu.
+Message/&OutdatedLocationLoadSaveDescription	Z zapisu
+Message/&OutdatedLocationLoadDiskDescription	Z dysku
+MainMenu/&UserLocationsPublishDescription	Otwiera ekran publikowania zawartości w internecie
+Tooltip/&CampaignContentShortcutTooltip	Rozwiń tę kategorię i zwiń wszystkie pozostałe.
+Message/&LocationExportedDescription	Wyeksportowano lokację
+Message/&UserQuestDeleteConfirmationTitle	Usuwanie zadania
+Message/&UserQuestDeleteConfirmationDescription	Czy na pewno chcesz usunąć to zadanie?
+Message/&QuestEditorLeaveConfirmationDescription	Czy na pewno chcesz wyjść bez zapisania zadania?
+Message/&VariableEditorLeaveConfirmationDescription	Czy na pewno chcesz wyjść bez zapisania zadania?
+Message/&UserQuestEmptyInternalNameTitle	Nieprawidłowa nazwa wewnętrzna zadania
+Message/&UserQuestEmptyInternalNameDescription	Podaj prawidłową nazwę wewnętrzną zadania
+Message/&UserQuestDuplicateInternalNameTitle	Powtórzona nazwa wewnętrzna zadania
+Message/&UserQuestDuplicateInternalNameDescription	Zadanie o tej nazwie wewnętrznej już istnieje w kampanii. Nazwa musi być niepowtarzalna.
+Message/&UserQuestEmptyTitleTitle	Nieprawidłowy tytuł zadania
+Message/&UserQuestEmptyTitleDescription	Podaj prawidłowy tytuł zadania
+Caption/&EditableGraphNewStatePlacementQuestCaption	Wybierz miejsce dla nowego etapu zadania
+Caption/&QuestEditorLinkingCaption	Wybierz złącze „WEJ.” (u góry pola) istniejącego etapu
+Message/&UserGraphStateDuplicateLinkDescription	Takie połączenie między tymi złączami już istnieje
+Message/&UserQuestSingleLinkDescription	Początek zadania może prowadzić tylko do jednego etapu
+Message/&UserVariableDeleteConfirmationTitle	Usuwanie zmiennej
+Message/&UserVariableDeleteConfirmationDescription	Czy na pewno chcesz usunąć tę zmienną?
+Message/&UserVariableEmptyInternalNameTitle	Nieprawidłowa nazwa zmiennej
+Message/&UserVariableEmptyInternalNameDescription	Podaj prawidłową nazwę zmiennej
+Message/&UserVariableDuplicateInternalNameTitle	Powtórzona nazwa zmiennej
+Message/&UserVariableDuplicateInternalNameDescription	Zmienna o tej nazwie już istnieje w kampanii. Nazwa musi być niepowtarzalna.
+Message/&UserVariableEmptyTitleTitle	Nieprawidłowy tytuł zmiennej
+Message/&UserVariableEmptyTitleDescription	Podaj prawidłowy tytuł zmiennej
+Tooltip/&CampaignOnly	Dostępne tylko przy edycji lokacji należącej do kampanii.
+Message/&DungeonMakerInvalidnventoryOperationDescription	Nie można teraz użyć ekwipunku, gra nie jest gotowa
+Message/&UserDialogDeleteConfirmationTitle	Usuwanie dialogu
+Message/&UserDialogDeleteConfirmationDescription	Czy na pewno chcesz usunąć ten dialog?
+Message/&DialogEditorLeaveConfirmationDescription	Czy na pewno chcesz wyjść bez zapisania dialogu?
+Message/&UserDialogSingleLinkDescription	Początek dialogu może prowadzić tylko do jednego stanu
+Caption/&EditableGraphNewStatePlacementDialogCaption	Wybierz miejsce dla nowego stanu dialogu
+Message/&UserDialogEmptyInternalNameTitle	Nieprawidłowa nazwa wewnętrzna dialogu
+Message/&UserDialogEmptyInternalNameDescription	Podaj prawidłową nazwę wewnętrzną dialogu
+Message/&UserDialogDuplicateInternalNameTitle	Powtórzona nazwa wewnętrzna dialogu
+Message/&UserDialogDuplicateInternalNameDescription	Dialog o tej nazwie wewnętrznej już istnieje w kampanii. Nazwa musi być niepowtarzalna.
+Message/&UserDialogEmptyTitleTitle	Nieprawidłowy tytuł dialogu
+Message/&UserDialogEmptyTitleDescription	Podaj prawidłowy tytuł dialogu
+Message/&CannotExecuteCommandDescription	Nie można teraz wykonać polecenia.
+Message/&UserCampaignContentExportedFormat	Wybraną zawartość wyeksportowano do kampanii „{0}”.
+Message/&UserCampaignContentImportedFormat	Wybraną zawartość zaimportowano z kampanii „{0}”.
+Message/&UserCampaignDuplicatedContentIgnoredFormat	Pominięte duplikaty: {0}.
+Message/&UserCampaignDuplicatedContentOverwrittenFormat	Nadpisane duplikaty: {0}.
+Message/&DialogNotConnectedToAnyStateDescription	Ten dialog nie jest połączony z żadnym stanem i nie rozpocznie się.
+Message/&NoValidDestinationDescription	Na razie brak dostępnego celu…
+Message/&EmptyUserCampaignTitleDescription	Kampania musi mieć tytuł.
+Message/&NetworkErrorDuringLoadTitle	Błąd wczytywania
+Message/&NetworkErrorDuringLoadDescription	Nie udało się uzyskać potrzebnych informacji od innych graczy. Spróbuj ponownie później.
+MainMenu/&SessionTypeHeaderDescription	Sesja gry może być nową lub zapisaną grą.
+Message/&MultiplayerVoteClientRejectedDescription	{0} odrzuca prośbę.
+Message/&MultiplayerVoteHostCancelledDescription	{0} anuluje głosowanie.
+Message/&MultiplayerVoteClientAllClientsAcceptedDescription	Wszyscy gracze się zgodzili.
+Message/&MultiplayerWaitNofityDescription	{0} czeka, aż zakończysz swoje działania.
+Message/&MultiplayerWaitQuitGameConfirmTitle	Wyjście z gry
+Message/&QuitGameTitle	Wyjście z gry
+Message/&MultiplayerWaitQuitGameConfirmDescription	Czy na pewno chcesz wyjść z tej gry wieloosobowej?
+Message/&NetworkPlayerKickedSelfTitle	Wyrzucenie z gry
+Message/&NetworkPlayerKickedSelfDescription	Wyrzucono cię z gry. Możesz dalej grać samodzielnie albo wyjść z gry przez menu.
+Message/&NetworkPlayerKickedOtherTitle	Wyrzucono gracza
+Message/&NetworkPlayerKickedOtherDescriptionFormat	{1} wyrzuca z gry: {0}.
+Message/&GamingPlatformCloudStorageFullTitle	Za mało miejsca
+Message/&GamingPlatformCloudStorageFullDescrytpion	Za mało miejsca na zapisy w chmurze. Usuń stare zapisy w menu gry.
+MainMenu/&RequestCharacterSlotTitle	POPROŚ
+MainMenu/&RequestCharacterSlotDescription	Poproś o możliwość gry tą postacią
+Message/&NetworkPlayerRequestCharacterFormat	{0} chce grać jako {1}.
+Message/&NetworkEveryPlayerMustBeAssignedTitle	Przed kontynuacją trzeba przydzielić postacie wszystkim graczom.
+MainMenu/&SessionPlayersTitle	Gracze w pokoju:
+Tooltip/&NetworkPlayerMustBeAssignedTitle	Ten gracz nie ma przydzielonej postaci.
+Message/&NetworkRegion_asia_Title	Azja
+Message/&NetworkRegion_au_Title	Australia
+Message/&NetworkRegion_cae_Title	Kanada, wschód
+Message/&NetworkRegion_eu_Title	Europa
+Message/&NetworkRegion_in_Title	Indie
+Message/&NetworkRegion_jp_Title	Japonia
+Message/&NetworkRegion_ru_Title	Rosja
+Message/&NetworkRegion_rue_Title	Rosja, wschód
+Message/&NetworkRegion_za_Title	Republika Południowej Afryki
+Message/&NetworkRegion_sa_Title	Ameryka Południowa
+Message/&NetworkRegion_kr_Title	Korea Południowa
+Message/&NetworkRegion_tr_Title	Turcja
+Message/&NetworkRegion_us_Title	USA, wschód
+Message/&NetworkRegion_usw_Title	USA, zachód
+Message/&NetworkRegionTitle	Region serwera
+Message/&NetworkErrorDuringLoadUnauthorizedDescription	Tryb wieloosobowy Solasty jest obecnie niedostępny z powodu nieoczekiwanych problemów. Sprawdź aktualności w naszych oficjalnych kanałach.
+Feedback/&FactionRelationChangeSameStatusLine	Relacje z frakcją {0} zmieniły się z {1} na {2}.
+Feedback/&FactionRelationChangeNewStatusLine	Relacje z frakcją {0} zmieniły się z {1} na {2}. Twój nowy status w tej frakcji to {3}.
+Message/&FastTravelErrorInvalidCharacterDescription	Nie można szybko podróżować z tą postacią w drużynie.
+Feedback/&PowerAppliesNoAdditionalConditionLine	Moc {0} nie daje dodatkowego efektu ani stanu.
+Feedback/&AttackConsoleLineAutomaticCritical	{0}, stan: paraliż. Automatyczne trafienie krytyczne
+Message/&PasswordCopiedTitle	Skopiowano hasło do schowka
+Feedback/&PlayerLeftTheGameLine	{0} opuszcza sesję wieloosobową.
+Message/&AllCharactersMustHaveDistinctNamesTitle	Każda postać musi mieć inne imię.
+Tooltip/&MultiplayerSessionNewDescription	Ta gra wieloosobowa rozpoczyna nową przygodę.
+Feedback/&GameLoadClickTitle	Wczytaj
+Feedback/&InvalidSaveFileDescription	Nieprawidłowy plik zapisu
+MainMenu/&AutoNetworkRegionTitle	Auto
+Feedback/&AdditionalDamageDivineFormat	Boska broń
+Tooltip/&ActiveQuestsNearEntrancePluralFormat	Aktywne zadania blisko wejścia ({0}): {1}
+Tooltip/&ActiveQuestsNearEntranceSingleFormat	{0} aktywne zadanie blisko wejścia: {1}
+MainMenu/&RequestedByDescription	O postać prosi:
+Tooltip/&UnusedInCOTMButValleyYesDescription	Ten element należy do zasad i nadaje się do odgrywania postaci, ale nie jest używany w głównej kampanii Crown of the Magister. Jest za to używany w dodatku Lost Valley.
+Message/&NetworkPlayerKickedSelfSessionDescription	Gospodarz wyrzucił cię z sesji.
+Message/&FailedQuestDueToFactionStatusTitle	Nieaktualne zadania
+Message/&FailedQuestDueToFactionStatusDescription	Z powodu zmiany relacji z frakcją {0} część zadań została automatycznie anulowana.
+Message/&FailedQuestCriricalCharacterDeathTitle	Śmierć kluczowej postaci
+Message/&FailedQuestCriricalCharacterDeathDescription	{0} nie żyje, dlatego zadanie {1} nie jest już dostępne.
+Tip/&LoadingTip49	Jeśli w trybie wieloosobowym występują opóźnienia, obniż jakość grafiki na najwolniejszych komputerach.
+Tooltip/&TagDamageAncestryTitle	Obrażenia z pochodzenia
+Tooltip/&HalfClassTitle	pół klasy x
+Message/&FastTravelErrorInvalidContextDescription	Nie można teraz szybko podróżować, bo jedna z postaci jest zajęta.
+Tooltip/&OfficialCampaignDescription	To oficjalna kampania stworzona przez Tactical Adventures, w pełni przetłumaczona na wszystkie obsługiwane języki.
+Message/&InvalidCharactersFromDisconnectionTitle	Uszkodzona sesja
+Message/&InvalidCharactersFromDisconnectionDescription	Gracz rozłączył się w kluczowym momencie i nie można przywrócić gry. Uruchom sesję ponownie z prawidłowego zapisu. Przepraszamy za kłopot.
+Tooltip/&TrendMissingProficiencyTitle	Brak biegłości
+Tooltip/&SpellEffectsRandomTitle	Efekty czaru (losowane)
+Message/&ModioWebRequestErrorTitle	Błąd połączenia
+Message/&ModioLoginWebRequestErrorDescription	Wystąpił błąd: {0}
+Message/&ModioLoginEmailRefusedDescription	Serwer mod.io odrzucił ten adres e-mail. Popraw błędy lub użyj innego adresu.
+Message/&CorruptedCharacterErrorTitle	Uszkodzony plik postaci
+Message/&CorruptedCharacterErrorDescription	Ten plik postaci wygląda na uszkodzony. Może się tak zdarzyć zwłaszcza wtedy, gdy postać utworzono z użyciem moda. Uruchom grę ponownie i nie używaj tej postaci.
+Message/&NetworkModdedSessionTitle	Wykryto mody
+Message/&NetworkModdedSessionDescription	Uwaga! Właśnie dołączył gracz z zainstalowanymi modami. Mody mogą powodować awarie i poważne błędy synchronizacji w grze wieloosobowej. Zalecamy, aby przed rozpoczęciem gry wszyscy usunęli mody.
+Message/&NetworkModdedSessionSelfDescription	Uwaga! Solasta wykryła zainstalowane mody. Mogą one powodować awarie i poważne błędy synchronizacji w grze wieloosobowej. Zalecamy odinstalowanie modów przed grą wieloosobową.
+Message/&AutoJoinGameFailureRoomNotFoundDescription	Wybrany pokój jest pełny lub już niedostępny.
+Tooltip/&MissingDLCMultiplayer	W sesji wieloosobowej dostępne są tylko dodatki gospodarza.
+Tooltip/&MissingDLCMultiplayerOwned	Choć masz ten dodatek, w sesji wieloosobowej dostępne są tylko dodatki gospodarza.
+Class/&SorcererDescription	Zaklinacze mają wrodzoną zdolność do władania magią tajemną, zwykle dzięki nadprzyrodzonemu rodowodowi. Potrafią też zmieniać osnowę magii za pomocą punktów zaklinania.
+Stage/&SubclassSelectionStageSorcerousDescription	Na tym etapie wybierasz źródło magii postaci.
+Stage/&SubclassSelectionStageSorcerousFeatures	Zdolności źródła magii
+Stage/&SubclassSelectionStageSorcerousHeader	Wybierz źródło magii
+Stage/&SubclassSelectionStageSorcerousTitle	Źródło magii
+Attribute/&SorceryPointsDescription	Zasób wewnętrznej mocy, którym można zmieniać czary: 1 punkt na poziom zaklinacza. Odnawia się po długim odpoczynku.
+Attribute/&SorceryPointsTitle	Punkty zaklinania
+Tooltip/&SorceryPointsDescription	Punktów zaklinania używa się do akcji metamagicznych i zmieniania efektów czarów
+Stage/&ProficiencyIgnoreButtonTitle	Pomiń
+Stage/&ProficiencyIgnoreButtonDescription	Pomiń ten krok
+Attribute/&TagUnlearnSpellTitle	Zapomnij czar
+Stage/&SpellUnlearnPluralTitle	Czary do zapomnienia: {0}
+Stage/&SpellUnlearnSingleTitle	Wybierz czar do zapomnienia
+Stage/&ProficiencyMetamagicChoicesSingleFormat	Wybierz opcje metamagii: {0}
+Stage/&ProficiencyMetamagicChoicesPluralFormat	Wybierz opcje metamagii: {0}
+Attribute/&TagRaceMetamagicTitle	Metamagia z pochodzenia
+Attribute/&TagClassMetamagicTitle	Metamagia z klasy
+Attribute/&TagSubclassMetamagicTitle	Metamagia z podklasy
+Attribute/&TagBackgroundMetamagicTitle	Metamagia z przeszłości
+Feedback/&MetamagicActivatedLine	{0} używa metamagii {1}, czar: {2}
+Tooltip/&TrendMetamagicFormat	Metamagia: {0}
+Feedback/&AdditionalDamageElementalAffinityFormat	Więź z żywiołem!
+Feedback/&AdditionalDamageElementalAffinityLine	{0} zadaje więcej obrażeń dzięki Więzi z żywiołem, cel: {1} (+{2})
+Feedback/&ReplacedAbilityScoreForSaveLine	{0} używa cechy {1} w rzucie obronnym przeciw {3} zamiast cechy {2}
+Feedback/&SpellSlotPreservedFormat	Komórka zachowana!
+Feedback/&SpellSlotPreservedLine	{0} wyrzuca {1} dzięki {2} i nie zużywa komórki czaru
+Tooltip/&IronManModeDescription	W trybie Iron Man można wczytać tylko ostatni zapis, a po klęsce drużyny wszystkie zapisy są usuwane.\n Tej opcji nie można zmienić w trakcie gry.
+Reaction/&SwiftRetaliationReactDescription	Kliknij, aby odpowiedzieć atakiem wręcz
+Reaction/&SwiftRetaliationTitle	Szybki odwet
+Reaction/&SwiftRetaliationDescription	{0} atakuje, cel: {1}. Cel może użyć reakcji i odpowiedzieć atakiem wręcz.
+Reaction/&RetaliationDescription	{0} atakuje, cel: {1}. Cel może użyć reakcji i odpowiedzieć atakiem wręcz.
+Feedback/&AdditionalDamageImprovedDivineSmiteFormat	Ulepszone ugodzenie!
+Feedback/&AdditionalDamageImprovedDivineSmiteLine	{0} zadaje więcej obrażeń Ulepszonym boskim ugodzeniem, cel: {1} (+{2})
+Message/&QuitWithoutSavingIronManTitle	Nie można zapisać gry
+Message/&QuitWithoutSavingIronManDescription	W tej chwili nie można zapisać gry i część postępów może przepaść. Czy mimo to wyjść?
+Feedback/&ImmuneToSpellLevelLine	{0} ma niewrażliwość na czary poziomu {1} i niższych. {2} nie działa
+Feedback/&ImmuneToSpellLevelFormat	Niewrażliwość na czary, poziom {0}
+Action/&SunbeamTitle	Promień słońca
+Action/&SunbeamDescription	W każdej turze możesz użyć akcji, aby trafić stworzenie promieniem słońca za 6K8 obrażeń świetlistych. Nieumarli i szlamy mają utrudnienie w rzucie obronnym
+Tooltip/&AdvancementGainAdditionalSubtargetMultipleFormat	dodatkowe cele: {0}
+Tooltip/&AdvancementGainAdditionalSubtargetSingleFormat	dodatkowy cel: {0}
+Caption/&TargetArcSubtargetSingleCaption	<#B0B0B0>Efekt przeskoczy na dodatkowe cele ({0}) w zasięgu {1} pól.</color>
+Caption/&TargetArcSubtargetMultipleCaption	<#B0B0B0>Efekt przeskoczy na dodatkowe cele ({0}) w zasięgu {1} pól.</color>
+Stage/&SubclassSelectionStageSorcerousNoneDescription	Musisz wybrać źródło magii.
+Feedback/&NewContenderConsoleLine	{0} dołącza do walki.
+Class/&BarbarianDescription	Barbarzyńcy to zaciekli wojownicy z krańców cywilizacji. Bitewny szał czyni z nich groźnych przeciwników.
+Stage/&SubclassSelectionStagePathDescription	Na tym etapie wybierasz pierwotną ścieżkę postaci.
+Stage/&SubclassSelectionStagePathFeatures	Zdolności pierwotnej ścieżki
+Stage/&SubclassSelectionStagePathHeader	Wybierz pierwotną ścieżkę
+Stage/&SubclassSelectionStagePathTitle	Pierwotna ścieżka
+Stage/&SubclassSelectionStagePathNoneDescription	Wybierz pierwotną ścieżkę.
+Attribute/&RagePointsDescription	Określa, ile razy możesz wpaść w szał.
+Attribute/&RagePointsTitle	Punkty szału
+Attribute/&RageDamageDescription	Dodatkowe obrażenia zadawane atakami wręcz.
+Attribute/&RageDamageTitle	Obrażenia w szale
+Action/&RageStartDescription	Daje na 1 minutę ułatwienie w rzutach obronnych i testach Siły, premię do obrażeń od ataków wręcz oraz odporność na obrażenia cięte, obuchowe i kłute. Korzyści działają tylko bez ciężkiego pancerza. W każdej rundzie musisz zaatakować lub otrzymać obrażenia, inaczej szał skończy się wcześniej.
+Action/&RageStartTitle	Szał
+Action/&RageStopDescription	Natychmiast przerywa szał, ale punkt szału i tak zostaje zużyty
+Action/&RageStopTitle	Przerwij szał
+Feedback/&AdditionalDamageRageFormat	Obrażenia w szale!
+Feedback/&AdditionalDamageRageLine	{0} walczy w szale i zadaje więcej obrażeń, cel: {1} (+{2})
+Action/&RecklessAttackDescription	Przed pierwszym atakiem w swojej turze możesz zdecydować się na brawurę. Daje to w tej turze ułatwienie w atakach wręcz opartych na Sile, ale do twojej następnej tury ataki przeciwko tobie również mają ułatwienie.
+Action/&RecklessAttackTitle	Brawurowy atak
+Reaction/&RageVersusSurpriseDescription	{0} daje się zaskoczyć i nie może działać w tej rundzie, chyba że wpadnie w szał.
+Reaction/&RageVersusSurpriseReactDescription	Kliknij, aby użyć szału (pozostało: {0}).
+Reaction/&RageVersusSurpriseReactTitle	Szał ({0})
+Feedback/&AdditionalDamageBrutalCriticalFormat	Brutalne trafienie krytyczne!
+Feedback/&AdditionalDamageBrutalCriticalLine	{0} zadaje więcej obrażeń Brutalnym trafieniem krytycznym, cel: {1} (+{2})
+Reaction/&SpendPowerPowerBerserkerFrenzyDescription	Wpadając w szał, możesz ulec furii. Daje ona podczas szału dodatkowy atak bronią białą, ale po jego zakończeniu zyskujesz poziom wyczerpania.
+Reaction/&SpendPowerPowerBerserkerFrenzyTitle	Furia
+Reaction/&SpendPowerPowerBerserkerFrenzyReactTitle	Furia
+Reaction/&SpendPowerPowerBerserkerFrenzyReactDescription	Dodaj furię do szału.
+Reaction/&WarCryDescription	{0} otrzymuje w szale obrażenia od czaru lub magicznego efektu i może zranić wszystkich wrogów w promieniu 6 pól.
+Reaction/&WarCryReactDescription	Zadaj obrażenia pobliskim wrogom
+Reaction/&WarCryReactTitle	Okrzyk wojenny
+Reaction/&WarCryTitle	Reakcja na magiczne obrażenia
+Reaction/&ReactiveCarapaceTitle	Reakcja na magiczne obrażenia
+Feedback/&AdditionalDamageEnemyOfMagicFormat	Wróg magii!
+Feedback/&AdditionalDamageEnemyOfMagicLine	{0} to Wróg magii i zadaje więcej obrażeń, cel: {1} (+{2})
+Class/&DruidDescription	Druidzi należą do pradawnego zakonu oddanego naturze. Ich moce i czary są związane ze zwierzętami, roślinami i siłami żywiołów.
+Action/&RevertShapeTitle	Przywróć postać
+Action/&RevertShapeDescription	Wróć do swojej naturalnej postaci.
+Tooltip/&ShapeChangeFormSingleChoiceFormat	Zmienia postać w:
+Tooltip/&ShapeChangeFormRandomFromListFormat	Losowo wybiera jedną z postaci:
+Tooltip/&ShapeChangeFormFreeListSelectionFormat	Wybierz jedną z postaci:
+Tooltip/&ShapeChangeFormClassLevelListSelectionFormat	Wybierz jedną z postaci, jeśli poziom klasy jest wystarczający:
+Tooltip/&ShapeChangeFormCreatureLevelFormat	Poziom {0}: {1}
+Tooltip/&TagShapeChangeTitle	Zmiana postaci
+Stage/&SubclassSelectionStageCircleDescription	Na tym etapie wybierasz krąg druidów postaci.
+Stage/&SubclassSelectionStageCircleFeatures	Zdolności kręgu druidów
+Stage/&SubclassSelectionStageCircleHeader	Wybierz krąg druidów
+Stage/&SubclassSelectionStageCircleTitle	Krąg druidów
+Stage/&SubclassSelectionStageCircleNoneDescription	Musisz wybrać krąg druidów.
+Tooltip/&TagArcaneFocusTitle	Fokus tajemny
+Tooltip/&TagDivineFocusTitle	Fokus boski
+Tooltip/&TagDruidicFocusTitle	Fokus druidyczny
+Action/&SpiritRallyTitle	Wezwanie ducha
+Action/&SpiritRallyDescription	Poza walką możesz przywołać swojego bratniego ducha. Podróżuje on przez swój plan, omijając przeszkody, i teleportuje się obok ciebie.
+Reaction/&SharedPainDescription	{0} otrzymuje obrażenia, które może podzielić po równo {1}
+Reaction/&SharedPainReactDescription	Podziel obrażenia po równo między druida i bratniego ducha.
+Reaction/&SharedPainReactTitle	Podziel
+Reaction/&SharedPainTitle	Wspólny ból
+Message/&NotFreeSlotToConjureItemFormat	Brak wolnego miejsca w: {0}
+Tooltip/&TagConjuredTitle	Przywołany
+Action/&CastSpellHigherSlotAddWeaponDieTile	Liczba kości obrażeń broni wzrasta o {0}.
+Tooltip/&AdvancementGainAdditionalWeaponDieMultipleFormat	kości obrażeń broni: {0}
+Tooltip/&AdvancementGainAdditionalWeaponDieSingleFormat	kość obrażeń broni: {0}
+Action/&RecallItemTitle	Przywołaj przedmiot
+Action/&RecallItemDescription	Przywołaj z powrotem przedmiot stworzony przez {0}.
+Action/&ReapplyEffectTitle	Ponów efekt
+Action/&ReapplyEffectDescription	Ponownie zastosuj efekt {0}
+Action/&ActionStatusMissingFreeHandDescription	Do tej akcji potrzebna jest wolna ręka.
+Feedback/&AdditionalDamageSavageAttacksFormat	Dzikie ataki!
+Feedback/&AdditionalDamageSavageAttacksLine	{0} zadaje więcej obrażeń dzięki Dzikim atakom, cel: {1} (+{2})
+Feedback/&AdditionalAttackDieRolledLine	{0}: {1} dodaje {2} do ataku, rzut: {3}
+Feedback/&SubstractedAttackDieRolledLine	{0}: {1} odejmuje {2} od ataku, rzut: {3}
+Feedback/&AdditionalSaveDieRolledLine	{0}: {1} dodaje {2} do rzutu obronnego, rzut: {3}
+Feedback/&SubstractedSaveDieRolledLine	{0}: {1} odejmuje {2} od rzutu obronnego, rzut: {3}
+Feedback/&AdditionalAbilityCheckDieRolledLine	{0}: {1} dodaje {2} do testu cechy, rzut: {3}
+Feedback/&SubstractedAbilityCheckDieRolledLine	{0}: {1} odejmuje {2} od testu cechy, rzut: {3}
+Feedback/&MonsterIdentificationUnknownSuccessLine	{0} rozpoznaje nieznane stworzenie: {1}
+Feedback/&MonsterIdentificationUnknownFailureLine	{0} nie potrafi rozpoznać nieznanego stworzenia
+Feedback/&MonsterIdentificationIncreaseSuccessLine	{0} poszerza wiedzę w bestiariuszu, stworzenie: {1}, poziom: {2}
+Feedback/&MonsterIdentificationIncreaseFailureLine	{0} nie poszerza wiedzy w bestiariuszu, stworzenie: {1}
+Message/&SpellSlotRecoveryUnspentCapitalTitle	Niewykorzystany zasób odzyskiwania
+Message/&SpellSlotRecoveryUnspentCapitalDescription	Nie cały zasób odzyskiwania został wykorzystany. Czy mimo to kontynuować?
+Caption/&ShapeWallLineInvalidCaption	Początek i koniec ściany muszą być na tej samej wysokości.
+Caption/&PositionMustBeOnSolidSurfaceCaption	Ten czar można rzucić tylko na twardą powierzchnię.
+Feedback/&KeyLockedDoor	Do otwarcia tych drzwi potrzebny jest klucz.
+Caption/&TargetRequiredMetalArmorCaption	Cel musi nosić metalowy pancerz
+Feedback/&GateNotActivated	Wyłączona
+Feedback/&UsedKeyToOpenDoor	Otwarto kluczem
+Message/&MerchantLockedTitle	Ktoś inny już rozmawia z tym kupcem
+Message/&UserCampaignLoadErrorTitle	Błąd wczytywania
+Message/&UserCampaignLoadErrorDescription	Nie udało się wczytać kampanii, w której powstał ten zapis. Powrót do menu głównego.
+Message/&ModErrorWarningTitle	Ostrzeżenie o modach!
+Message/&ModErrorWarningDescription	Solasta wykryła niestabilność, której przyczyną może być mod. Jeśli wystąpią problemy, rozważ odinstalowanie modów. Zapisy z kampanii z modami mogą nie wczytać się poprawnie, gdy mody są usunięte lub nieaktualne.
+Feedback/&SharedDamageLine	Obrażenia ({0}) dzielą się między: {1} ({2} obrażeń) i {3} ({4} obrażeń).
+Tooltip/&LockedContentDescription	Ten element jest zablokowany, bo nie masz odpowiedniej zawartości. Po zatwierdzeniu tego panelu zostanie użyta wartość zastępcza.
+Tooltip/&MetamagicVariableCostSpellLevelDescription	Koszt zależy od poziomu czaru.
+Message/&NetworkWaitingForPlayerTitle	Oczekiwanie na graczy
+Message/&NetworkPlayerLeftRoomFormat	{0} opuszcza pokój.
+Message/&NetworkPlayerJoinedRoomFormat	{0} dołącza do pokoju.
+Message/&NetworkWaitingForHostTitle	Oczekiwanie na gospodarza
+Message/&NetworkFeatureUnavailableShortTitle	Niedostępne w trybie wieloosobowym
+Message/&NetworkFeatureTemporarilyUnavailableTitle	Funkcja tymczasowo niedostępna w trybie wieloosobowym
+MainMenu/&MultiplayerAlphaTitle	Alfa
+MainMenu/&SessionParameterNameTitle	Nazwa sesji
+MainMenu/&SessionParameterNameDescription	Nazwa, która oznacza tę sesję i pozwala do niej dołączyć.
+MainMenu/&SessionParameterPasswordTitle	Hasło
+MainMenu/&SessionParameterPasswordDescription	Hasło wymagane do dołączenia do sesji. Puste pole oznacza brak hasła
+MainMenu/&SessionParameterVisibilityTitle	Widoczność
+MainMenu/&SessionParameterVisibilityDescription	Określa, czy sesja jest widoczna dla innych graczy, czy ukryta.
+MainMenu/&SessionParameterVisibilityPublicTitle	Publiczna
+MainMenu/&SessionParameterVisibilityPrivateTitle	Prywatna
+MainMenu/&SessionParameterMaxPlayersTitle	Maks. graczy
+MainMenu/&SessionParameterMaxPlayersDescription	Największa liczba graczy w sesji, razem z gospodarzem.
+MainMenu/&CreateGameButtonDescription	Potwierdź utworzenie sesji i przejdź do panelu Nowa przygoda.
+MainMenu/&JoinGameButtonDescription	Dołącz do wybranej sesji.
+MainMenu/&JoinGameSessionNameDescription	Nazwa sesji, do której chcesz dołączyć. Możesz wpisać nazwę gry prywatnej, jeśli ją znasz, bo lista powyżej pokazuje tylko gry publiczne.
+MainMenu/&RefreshListButtonTitle	Odśwież listę
+MainMenu/&RefreshListButtonDescription	Odśwież listę sesji.
+MainMenu/&RefreshingRoomsTitle	Odświeżanie…
+MainMenu/&LockedHeaderTitle	Zablokowane
+MainMenu/&LockedHeaderDescription	Niektóre sesje są zablokowane i wymagają hasła.
+MainMenu/&PlayersHeaderTitle	Gracze
+MainMenu/&PlayersHeaderDescription	Liczba graczy (obecnie/maks.) w tej sesji
+MainMenu/&CampaignHeaderTitle	Kampania
+MainMenu/&CampaignHeaderDescription	Nazwa kampanii lub lokacji używanej w tej sesji.
+Message/&NetworkWaitingForPlayerTitleFormat	Oczekiwanie: {0}
+MainMenu/&InvitePlayerButtonTitle	Zaproś
+MainMenu/&InvitePlayerButtonDescription	Zaproś gracza do gry.
+MainMenu/&RemotePlayerStatusMissingPlayerTitle	Brak gracza
+MainMenu/&RemotePlayerStatusSelectingCharacterTitle	Wybiera postać
+MainMenu/&ReadyGameDescription	Powiadom innych o swojej gotowości do rozpoczęcia gry.
+MainMenu/&StopReadyGameTitle	Stop
+MainMenu/&StopReadyGameDescription	Anuluj swoją gotowość.
+Message/&NetworkRoomLeftTitle	Opuszczono pokój
+Message/&NetworkRoomLeftDescription	Utracono połączenie z pokojem. Przed ponowną próbą sprawdź połączenie z internetem.
+Message/&CannotQuickLoadInMultiplayer	Szybkie wczytywanie nie działa w trybie wieloosobowym
+MainMenu/&LoadMultiplayerGameButtonTitle	Wczytaj grę
+MainMenu/&LoadMultiplayerGameButtonDescription	Otwórz panel wczytywania, aby wybrać grę wieloosobową.
+MainMenu/&SessionTypeHeaderTitle	Typ
+MainMenu/&SessionTypeNewDescription	To nowa sesja, która dopiero się zaczyna.
+MainMenu/&SessionTypeSavedDescription	Ta sesja opiera się na zapisanej grze z ustalonym zestawem postaci.
+Message/&NetworkKickPlayerTitle	Wyrzucenie gracza z pokoju
+Message/&NetworkKickPlayerDescription	Czy na pewno chcesz wyrzucić gracza?
+MainMenu/&SessionParameterAllowCrossplayTitle	Gra między platformami
+MainMenu/&SessionParameterAllowCrossplayDescription	Określa, czy do gry mogą dołączać gracze z innych platform.
+MainMenu/&CrossplayHeaderTitle	Między platformami
+MainMenu/&CrossplayHeaderDescription	Niektóre gry dopuszczają graczy z innych platform.
+Message/&MissingCrossplayPrivilegeTitle	Brak dostępu do gry między platformami
+Message/&MissingCrossplayPrivilegeDescription	Niestety nie możesz obecnie grać online z graczami z innych platform.
+Message/&MissingMultiplayerPrivilegeTitle	Brak dostępu do trybu wieloosobowego
+Message/&MissingMultiplayerPrivilegeDescription	Niestety nie możesz obecnie grać w sieciowe gry wieloosobowe.
+Message/&MissingUserContentPrivilegeTitle	Brak dostępu do Kreatora lochów
+Message/&MissingUserContentPrivilegeDescription	Niestety nie możesz obecnie oglądać zawartości innych osób.
+Reaction/&SpendPowerPowerDomainMischiefStrikeOfChaosTitle	Uderzenie chaosu
+Reaction/&SpendPowerPowerDomainMischiefStrikeOfChaosDescription	{0} może użyć Przywołania Boskości i zadać Uderzenie chaosu.
+Message/&NetworkSkippedByHostTitle	{0} pomija
+Tooltip/&MissingDLCFormat	- Brak dodatku: „{0}”
+Reaction/&BorrowLuckTitle	Pożyczone szczęście
+Reaction/&BorrowLuckDescription	{0}: nieudany rzut obronny przeciw {1}. Można go powtórzyć kosztem utrudnienia w następnym rzucie obronnym.
+Feedback/&BorrowedLuckLine	{0} pożycza szczęście i powtarza nieudany rzut obronny. Sukces oznacza utrudnienie w następnym rzucie.
+Feedback/&BorrowedLuckCaption	Pożyczone szczęście!
+Reaction/&SpendPowerPowerDomainMischiefStrikeOfChaosReactDescription	Użyj Przywołania Boskości, aby dodać obrażenia psychiczne i nałożyć na cel losowy stan.
+Reaction/&SpendPowerPowerDomainMischiefElusiveTargetTitle	Nieuchwytny cel
+Reaction/&SpendPowerPowerDomainMischiefElusiveTargetDescription	{0} otrzymuje cios wręcz i może użyć reakcji, aby do końca swojej następnej tury korzystać z Uniku i Odwrotu.
+Reaction/&SpendPowerPowerDomainMischiefElusiveTargetReactTitle	Wymknij się
+Reaction/&SpendPowerPowerDomainMischiefElusiveTargetReactDescription	Zyskaj Unik i Odwrót
+Feedback/&AdditionalDamageBattleFocusFormat	Bitewne skupienie!
+Feedback/&AdditionalDamageBattleFocusLine	{0} walczy w skupieniu i zadaje więcej obrażeń, cel: {1} (+{2})
+Feedback/&AdditionalDamageAuraOfRighteousnessFormat	Aura prawości!
+Feedback/&AdditionalDamageAuraOfRighteousnessLine	{0} jest pod wpływem Aury prawości i zadaje więcej obrażeń, cel: {1} (+{2})
+Feedback/&AdditionalDamageDragonsBlessingFormat	Błogosławieństwo smoka!
+Feedback/&AdditionalDamageDragonsBlessingLine	{0} ma błogosławieństwo smoka i zadaje więcej obrażeń, cel: {1} (+{2})
+Feedback/&AdditionalDamageColdEmbraceFormat	Zimny uścisk!
+Feedback/&AdditionalDamageColdEmbraceLine	{0} używa Zimnego uścisku i uniemożliwia leczenie, cel: {1}.
+Message/&AutoJoinGameTitle	Dołącz do gry
+Message/&AutoJoinGameDescription	Niezapisane postępy przepadną. Czy chcesz kontynuować?
+Message/&AutoJoinGameFailureTitle	Nie udało się dołączyć
+Message/&AutoJoinGameFailureRoomFullDescription	Pokój, do którego próbujesz dołączyć, jest pełny.
+Message/&NetworkNoSkipIntroTitle	Pomiń wstęp
+Message/&NetworkNoSkipIntroDescription	Wstęp przygotowano dla jednego gracza. Nie zalecamy go w trybie wieloosobowym. Czy go pominąć?
+Feedback/&DLC_Plaque_Orenetis_Lab	Lady Finaliel Sharpmind - pracownia magiczna
+Feedback/&DLC_Plaque_Orenetis_Guestroom	Pokój gościnny
+Message/&GamepadTooltipActivated	Tryb podpowiedzi włączony
+Message/&GamepadTooltipDeactivated	Tryb podpowiedzi wyłączony
+Tooltip/&HoldForMoreInfoTitleGamepad	Przytrzymaj, aby dowiedzieć się więcej
+Stage/&AbilityScoresAssignmentGamepadNormalTitle	Wybierz wyrzuconą wartość lub cechę
+Stage/&AbilityScoresAssignmentGamepadMovingTitle	Wybierz docelową cechę
+Message/&PlanarModeActivatedDescription	Tryb płaszczyzny włączony
+Message/&PlanarModeDeactivatedDescription	Tryb płaszczyzny wyłączony
+Action/&AttackExecuteAdvantageGamepadDescription	Naciśnij <sprite index={0}>, aby zaatakować cel z ułatwieniem!
+Action/&AttackExecuteGamepadDescription	Naciśnij <sprite index={0}>, aby zaatakować cel!
+Action/&AttackExecuteDisadvantageGamepadDescription	Naciśnij <sprite index={0}>, aby zaatakować cel z utrudnieniem.
+Action/&SpellExecuteGamepadDescription	Naciśnij <sprite index={0}>, aby wybrać ten cel dla czaru.
+Message/&GamepadInvitationsSent	Zaproszenia wysłane!
+Tip/&LoadingTip25Gamepad	Przytrzymaj <sprite index={10}> i wybierz tę samą postać dwa razy albo naciśnij <sprite index={3}>, aby wyśrodkować kamerę na pierwszej postaci drużyny.
+Tip/&LoadingTip46Gamepad	Aby podzielić stos przedmiotów, naciśnij dwa razy <sprite index={0}> albo otwórz menu przedmiotu przyciskiem <sprite index={7}>
+Message/&SettingsAppliedDescription	Zastosowano nowe ustawienia.
+MainMenu/&JoiningGameLockedTitle	Trwa wczytywanie, proszę czekać.
+Class/&WarlockTitle	Czarownik
+Class/&WarlockDescription	Czarodzieje czerpią magię z nauki, a zaklinacze z magicznych rodów. Czarownicy zdobywają moc dzięki paktowi z potężnym patronem: czartem lub inną potężną istotą. Natura ich mocy zależy od patrona i szczegółów paktu.
+Stage/&SubclassSelectionStagePatronHeader	Wybierz pozaziemskiego patrona
+Stage/&SubclassSelectionStagePatronDescription	Wybierz pozaziemskiego patrona
+Stage/&SubclassSelectionStagePatronTitle	Pozaziemski \n  patron
+Tooltip/&TrendInvocationFormat	Inwokacja: {0}
+Feedback/&AdditionalDamageAgonizingBlastFormat	Dręczący podmuch!
+Feedback/&AdditionalDamageAgonizingBlastLine	{0} zadaje więcej obrażeń Nadnaturalnym podmuchem dzięki Dręczącemu podmuchowi, cel: {1} (+{2})
+Feedback/&RitualLearnedLine	{0} poznaje rytuał {1}.
+Message/&RitualLearnedDescription	Poznano rytuał {0}.
+Feedback/&AdditionalDamageLifedrinkerFormat	Pijący życie!
+Feedback/&AdditionalDamageLifedrinkerLine	{0} zadaje więcej obrażeń dzięki inwokacji Pijący życie, cel: {1} (+{2}).
+Reaction/&SpendPowerPowerInvocationRepellingBlastTitle	Odpychający podmuch
+Reaction/&SpendPowerPowerInvocationRepellingBlastDescription	Trafione stworzenie możesz odepchnąć o 2 pola.
+Reaction/&SpendPowerPowerInvocationRepellingBlastReactTitle	Odepchnij
+Reaction/&SpendPowerPowerInvocationRepellingBlastReactDescription	Odepchnij stworzenie o 2 pola.
+Tooltip/&InvocationPrerequisiteLevelFormat	Wymaga poziomu {0}
+Tooltip/&InvocationPrerequisiteKnownSpellFormat	Wymaga znajomości czaru {0}
+Tooltip/&InvocationPrerequisitePactTitle	Wymaga: {0}
+Stage/&ProficiencyInvocationChoicesSingleFormat	Inwokacje do wybrania: {0}
+Stage/&ProficiencyInvocationChoicesPluralFormat	Inwokacje do wybrania: {0}
+Stage/&ProficiencyInvocationUnlearnChoicesSingleFormat	Znane inwokacje do wybrania: {0}
+Stage/&ProficiencyInvocationUnlearnChoicesPluralFormat	Znane inwokacje do wybrania: {0}
+Tooltip/&InvocationUsagePermanentDescription	Efekt tej inwokacji jest stały, dopóki jej nie wyłączysz. \n  Kliknij, aby wyłączyć tę inwokację.
+Tooltip/&InvocationUsageAtWillDescription	Tej inwokacji można używać do woli.
+Tooltip/&InvocationUsageRestAvailableDescription	Po użyciu tej inwokacji ponowne użycie będzie wymagać długiego odpoczynku.
+Tooltip/&InvocationUsageRestUsedDescription	Ponowne użycie tej inwokacji wymaga długiego odpoczynku.
+Tooltip/&InvocationUsageSlotAvailableDescription	Użycie tej inwokacji zużywa komórkę czaru.
+Tooltip/&InvocationUsageSlotNoneAvailableDescription	Brak komórki czaru do użycia tej inwokacji.
+Attribute/&TagRaceInvocationTitle	Inwokacje z pochodzenia
+Attribute/&TagClassInvocationTitle	Inwokacje z klasy
+Attribute/&TagSubclassInvocationTitle	Inwokacje z podklasy
+Attribute/&TagBackgroundInvocationTitle	Inwokacje z przeszłości
+Attribute/&TagInvocationCantripTitle	Sztuczki z inwokacji
+Attribute/&TagInvocationSpellTitle	Czary z inwokacji
+Attribute/&TagInvocationUnlearnTitle	Zapomnij inwokację
+Tooltip/&InvocationTitle	Mistyczna inwokacja
+Action/&CastInvocationTitle	Inwokacja
+Action/&CastInvocationDescription	Wybierz inwokację, która uruchamia efekt podobny do czaru. Pozostałe inwokacje działają stale i nie wymagają uruchamiania.
+Reaction/&HellishRebukeReactTitle	Rzuć
+Reaction/&HellishRebukeReactDescription	Rzuć na atakującego czar Piekielna nagana.
+Reaction/&SubitemSelectCounterAttackWithSpellDescription	Wybierz poziom komórki do kontrataku.
+Feedback/&AdditionalDamageMaledictionFormat	Klątwa!
+Feedback/&AdditionalDamageMaledictionLine	{0} zadaje więcej obrażeń przeklętemu celowi: {1} (+{2}).
+Stage/&SubclassSelectionStagePatronFeatures	Zdolności patrona
+Feedback/&AdditionalDamageWeakeningPheromonesFormat	Osłabiające feromony!
+Feedback/&AdditionalDamageWeakeningPheromonesLine	{0} używa Osłabiających feromonów, cel: {1} (utrudnienie w następnym rzucie obronnym).
+Reaction/&SpendPowerPowerPatronHiveMagicCounterDescription	{0} może użyć mocy Magiczna kontra, aby powstrzymać wrogi czar.
+Reaction/&SpendPowerPowerPatronHiveMagicCounterReactDescription	Użyj mocy, aby powstrzymać czar.
+Reaction/&ReactiveCarapaceDescription	{0} otrzymuje obrażenia od czaru lub magicznego efektu i może wytworzyć pancerz z tymczasowych punktów wytrzymałości.
+Reaction/&ReactiveCarapaceReactTitle	Pancerz
+Reaction/&ReactiveCarapaceReactDescription	Zyskaj tymczasowe punkty wytrzymałości do początku swojej następnej tury.
+Feedback/&AdditionalDamageCurseOfTimeFormat	Klątwa czasu!
+Feedback/&AdditionalDamageCurseOfTimeLine	{0} nakłada Klątwę czasu, cel: {1} (co turę obrażenia od mocy równe połowie premii z biegłości źródła).
+Reaction/&UsePowerPatronTimekeeperTimeShiftTitle	Przesunięcie w czasie
+Reaction/&UsePowerPatronTimekeeperTimeShiftDescription	{0} otrzymuje obrażenia i może użyć reakcji, aby cofnąć się na chwilę w czasie, anulować obrażenia i zniknąć do początku następnej tury.
+Reaction/&UsePowerPatronTimekeeperTimeShiftReactTitle	Przesuń
+Reaction/&UsePowerPatronTimekeeperTimeShiftReactDescription	Anuluj obrażenia i zniknij.
+Class/&BardTitle	Bard
+Class/&BardDescription	Bardowie potrafią walczyć, ale ich prawdziwa siła tkwi w słowach i muzyce. Inspirują słuchaczy, podnoszą ich na duchu i wpływają na ich umysły na wiele sposobów. Są też biegli w dawnej wiedzy i magii.
+Stage/&SubclassSelectionStageCollegeHeader	Wybierz kolegium bardów
+Stage/&SubclassSelectionStageCollegeTitle	Kolegium\n  bardów
+Stage/&SubclassSelectionStageCollegeFeatures	Zdolności kolegium
+Class/&MonkTitle	Mnich
+Class/&MonkDescription	Wbrew nazwie nie wszyscy mnisi wiodą życie pełne kontemplacji i modlitwy. Wszyscy jednak poświęcili się ćwiczeniu ciała i umysłu niemal do doskonałości, dzięki czemu dokonują wyczynów zapierających dech w piersiach.
+Attribute/&KiPointsTitle	Punkty ki
+Attribute/&KiPointsDescription	Od 2. poziomu trening pozwala ci korzystać z mistycznej energii ki. Dostęp do niej określa liczba punktów ki, zależna od poziomu mnicha (2 na 2. poziomie, 3 na 3. poziomie itd.)
+Tooltip/&KiPointsDescription	Od 2. poziomu trening pozwala ci korzystać z energii ki. Określają ją punkty ki, które zasilają wiele zdolności. Odzyskujesz je po krótkim lub długim odpoczynku. Niektóre zdolności wymagają od celu rzutu obronnego przeciw twojemu ki, równemu 8 + premia z biegłości + modyfikator Mądrości.
+Action/&FlurryOfBlowsTitle	Nawałnica ciosów
+Action/&FlurryOfBlowsDescription	Po użyciu akcji Atak w swojej turze możesz wydać 1 punkt ki i wykonać dwa ciosy bez broni jako akcję dodatkową.
+Message/&AdditionalHitDieRolled	{0} rzuca dodatkową Kością Wytrzymałości {1}. Zapewnia ją {2} dzięki {3}.
+Tooltip/&TagMonkTitle	Broń mnicha
+Attribute/&TagRaceAnyCantripOrSpellTitle	Dowolna sztuczka lub czar
+Attribute/&TagClassAnyCantripOrSpellTitle	Dowolna sztuczka lub czar
+Attribute/&TagSubclassAnyCantripOrSpellTitle	Dowolna sztuczka lub czar
+Attribute/&TagBackgroundAnyCantripOrSpellTitle	Dowolna sztuczka lub czar
+Tooltip/&KiPointCostTitle	Koszt w punktach ki
+Reaction/&SlowFallReactTitle	Spowolnienie upadku
+Reaction/&SlowFallTitle	Spowolnienie upadku
+Reaction/&SlowFallReactDescription	Użyj reakcji, aby zmniejszyć obrażenia od upadku i nie zostać powalonym.
+Reaction/&SlowFallDescription	Od 4. poziomu możesz podczas upadku użyć reakcji i zmniejszyć otrzymane obrażenia o pięciokrotność poziomu mnicha. Ponadto po lądowaniu nie kończysz powalony.
+Reaction/&DeflectMissileMonkDescription	{0} atakuje. {1} może zareagować i zmniejszyć obrażenia o 1K10 + modyfikator ZRĘ + poziom mnicha.
+Action/&MartialArtsTitle	Sztuki walki - dodatkowy cios bez broni
+Action/&MartialArtsDescription	Gdy w swojej turze użyjesz akcji Atak z ciosem bez broni lub bronią mnicha, możesz wykonać jeden cios bez broni jako akcję dodatkową. Na przykład po ataku kosturem możesz jeszcze uderzyć pięścią, o ile akcja dodatkowa nie została już wykorzystana w tej turze.
+Reaction/&ReturnMissileReactTitle	Odeślij
+Reaction/&ReturnMissileReactDescription	Wydaj 1 punkt ki, aby odesłać pocisk.
+Reaction/&ReturnMissileTitle	Pocisk odbity
+Reaction/&ReturnMissileDescription	{1} całkowicie odbija pocisk! Strzela {0}. Możesz wydać 1 punkt ki, aby go odesłać.
+Feedback/&ReturnProjectileAttackConsoleLine	{0} odsyła pocisk, cel: {1}, rzut {3} = {4}.
+Feedback/&ReturnProjectileAttackConsoleLineAnyAdvantage	{0} odsyła pocisk, cel: {1}, rzut {3} {4} = {5}
+Feedback/&ReturnProjectileAttackConsoleLineAnyAdvantageNoModifier	{0} odsyła pocisk, cel: {1}, rzut {3} {4}
+Feedback/&ReturnProjectileAttackConsoleLineNoModifier	{0} odsyła pocisk, cel: {1}, rzut {3}.
+Reaction/&BardicInspirationReactTitle	Użyj kości
+Reaction/&BardicInspirationReactDescription	Zużyj kość inspiracji, aby spróbować zamienić rzut w udany.
+Reaction/&BardicInspirationTitle	Inspiracja Barda
+Reaction/&BardicInspirationAttackRollDescription	{0}: nieudany rzut na atak. Można rzucić {1}, aby zamienić go w udany.
+Reaction/&BardicInspirationSavingThrowDescription	{0}: nieudany rzut obronny. Można rzucić {1}, aby zamienić go w udany.
+Reaction/&BardicInspirationAbilityCheckDescription	{0}: nieudany test cechy. Można rzucić {1}, aby zamienić go w udany.
+Feedback/&BardicInspirationUsedSuccessLine	{0} zużywa kość inspiracji {1}, wyrzuca na niej {2} i zmienia rzut w udany!
+Feedback/&BardicInspirationUsedFailureLine	{0} zużywa kość inspiracji {1}, wyrzuca na niej {2}, ale rzut pozostaje nieudany.
+Feedback/&BardicInspirationNegativeDieRolledLine	{0} wyrzuca {1} na kości Inspiracji Barda {2}, co wpływa na rzuty tej postaci.
+Feedback/&BardicInspirationSustainedAttackRollLine	{0} odejmuje {1} od rzutu na atak dzięki kości Inspiracji Barda.
+Feedback/&BardicInspirationSustainedMagicDamageValueRollLine	{0} odejmuje {1} od rzutu na obrażenia dzięki kości Inspiracji Barda.
+Feedback/&BardicInspirationSustainedAttackDamageValueRollLine	{0} odejmuje {1} od rzutu na obrażenia dzięki kości Inspiracji Barda.
+Feedback/&BardicInspirationSustainedAbilityCheckLine	{0} odejmuje {1} od rzutu w teście cechy dzięki kości Inspiracji Barda.
+Feedback/&BardicInspirationUsedCaption	Inspiracja Barda!
+Action/&FlurryOfBlowsSwiftStepsTitle	Nawałnica ciosów - ulepszona
+Action/&FlurryOfBlowsSwiftStepsDescription	Po użyciu akcji Atak w swojej turze możesz wydać 1 punkt ki i wykonać dwa ciosy bez broni jako akcję dodatkową. Ponadto zyskujesz ułatwienie w następnym ataku i do końca tury korzystasz z akcji Sprint.
+Action/&FlurryOfBlowsUnendingStrikesTitle	Nawałnica ciosów - ulepszona II
+Action/&FlurryOfBlowsUnendingStrikesDescription	Po użyciu akcji Atak w swojej turze możesz wydać 1 punkt ki i wykonać trzy ciosy bez broni jako akcję dodatkową.
+Reaction/&SwirlingDanceReactDescription	Odpowiedz atakiem wręcz.
+Reaction/&SwirlingDanceTitle	Wirujący taniec
+Reaction/&SwirlingDanceDescription	{0} atakuje i chybia, cel: {1}. Cel może użyć reakcji i odpowiedzieć atakiem wręcz.
+Reaction/&DiamondSoulReactDescription	Powtórz nieudany rzut obronny.
+Reaction/&DiamondSoulTitle	Diamentowa dusza
+Reaction/&DiamondSoulDescription	{0}: nieudany rzut obronny przeciw {1}. Można go powtórzyć kosztem 1 punktu ki.
+Feedback/&DiamondSoulLine	{0} używa Diamentowej duszy i powtarza nieudany rzut obronny.
+Feedback/&DiamondSoulCaption	Diamentowa dusza!
+Action/&OpenHandTechniqueTitle	Technika otwartej dłoni
+Action/&OpenHandTechniqueDescription	Wybierz efekt, który nałożysz na cel następnym atakiem Nawałnicy ciosów.
+Stage/&CantripOrSpellLearnPluralTitle	Sztuczki lub czary do nauki: {0}.
+Stage/&CantripOrSpellLearnSingleTitle	Wybierz sztuczkę lub czar do nauki.
+Reaction/&SpendPowerPowerPatronFiendHurlThroughHellTitle	Ciśnięcie przez piekło
+Reaction/&SpendPowerPowerPatronFiendHurlThroughHellDescription	{0} trafia i może cisnąć cel przez piekło na 1 rundę.
+Reaction/&SpendPowerPowerPatronFiendHurlThroughHellReactTitle	Ciśnij
+Reaction/&SpendPowerPowerPatronFiendHurlThroughHellReactDescription	Wyślij stworzenie do piekła.
+Stage/&IdentityMorphotypeTailHeader	Ogon
+Stage/&IdentityMorphotypeHornsHeader	Rogi
+Tooltip/&BackgroundWarningNoQuest	Ta dodatkowa przeszłość nie jest związana z żadnym wątkiem zadań w głównej kampanii Crown of the Magister.
+Feedback/&AdditionalDamageBurningTouchLine	{0} ma Płonący dotyk i zadaje więcej obrażeń od ognia, cel: {1} (+{2}).
+Feedback/&AdditionalDamageBurningTouchFormat	Płonący dotyk!
+Feedback/&AdditionalDamageElectrifyingTouchLine	{0} ma Elektryzujący dotyk i zadaje więcej obrażeń od elektryczności, cel: {1} (+{2}).
+Feedback/&AdditionalDamageElectrifyingTouchFormat	Elektryzujący dotyk!
+Feedback/&AdditionalDamageIcyTouchLine	{0} ma Lodowy dotyk i zadaje więcej obrażeń od zimna, cel: {1} (+{2}).
+Feedback/&AdditionalDamageIcyTouchFormat	Lodowy dotyk!
+Feedback/&AdditionalDamageMeltingTouchLine	{0} ma Żrący dotyk i zadaje więcej obrażeń od kwasu, cel: {1} (+{2})
+Feedback/&AdditionalDamageMeltingTouchFormat	Żrący dotyk!
+Feedback/&AdditionalDamageToxicTouchLine	{0} ma Toksyczny dotyk i zadaje więcej obrażeń od trucizny, cel: {1} (+{2}).
+Feedback/&AdditionalDamageToxicTouchFormat	Toksyczny dotyk!
+Feedback/&AdditionalDamageMightyBlowFormat	Potężny cios!
+Feedback/&AdditionalDamageMightyBlowLine	{0} trafia bronią dwuręczną, cel: {1}, i dodaje do obrażeń połowę modyfikatora SIŁ (zaokrągloną w górę) (+{2}).
+Reaction/&UsePowerPowerFeatBlessingOfTheElementsDescription	{0} otrzymuje obrażenia od ognia, zimna lub elektryczności i może użyć reakcji, aby do początku swojej następnej tury zyskać na nie odporność.
+Reaction/&UsePowerPowerFeatBlessingOfTheElementsReactTitle	Uodpornij się
+Reaction/&UsePowerPowerFeatBlessingOfTheElementsReactDescription	Włącz odporność na te rodzaje obrażeń na 1 rundę.
+Reaction/&SpendPowerPowerMonkStunningStrikeTitle	Ogłuszający cios
+Reaction/&SpendPowerPowerMonkStunningStrikeDescription	{0} trafia i może wydać 1 punkt ki na próbę ogłuszenia.
+Reaction/&SpendPowerPowerMonkStunningStrikeReactTitle	Ogłusz
+Reaction/&SpendPowerPowerMonkStunningStrikeReactDescription	Spróbuj ogłuszyć stworzenie.
+Reaction/&UsePowerBardTraditionVerbalOnslaughtTitle	Słowna napaść
+Reaction/&UsePowerBardTraditionVerbalOnslaughtDescription	Zużyj kość Inspiracji Barda, aby zadać wrogowi obrażenia psychiczne i ogłuszyć go do końca jego następnej tury, jeśli nie zda rzutu obronnego.
+Reaction/&UsePowerBardTraditionVerbalOnslaughtReactTitle	Napaść
+Reaction/&UsePowerBardTraditionVerbalOnslaughtReactDescription	Zadaj wrogowi obrażenia psychiczne i ogłusz go do końca jego następnej tury, jeśli nie zda rzutu obronnego.
+Reaction/&DeflectMissileMonkReactDescription	Użyj reakcji, aby zmniejszyć obrażenia od ataku.
+Feedback/&AdditionalDamageRadiantStrikesLine	{0} zadaje więcej obrażeń Świetlistymi ciosami, cel: {1} (+{2}).
+Feedback/&AdditionalDamageRadiantStrikesFormat	Świetliste ciosy!
+Feedback/&BardicInspirationUsedWithAdvantageSuccessLine	{0} zużywa kość inspiracji {1}, wyrzuca na niej {2} (z ułatwieniem) i zmienia rzut w udany!
+Feedback/&BardicInspirationUsedWithAdvantageFailureLine	{0} zużywa kość inspiracji {1}, wyrzuca na niej {2} (z ułatwieniem), ale rzut pozostaje nieudany.
+Reaction/&UsePowerBardHeroismAtRoadsEndTitle	U kresu drogi
+Reaction/&UsePowerBardHeroismAtRoadsEndDescription	Sojusznik ma 0 punktów wytrzymałości. Możesz użyć reakcji, aby przywrócić mu 4K12 + mod. CHA PW.
+Reaction/&UsePowerBardHeroismAtRoadsEndReactTitle	Ocal
+Reaction/&UsePowerBardHeroismAtRoadsEndReactDescription	Ulecz poległego sojusznika.
+Stage/&SubclassSelectionStageMonasticTraditionDescription	Na tym etapie wybierasz tradycję klasztorną postaci.
+Stage/&SubclassSelectionStageMonasticTraditionFeatures	Zdolności tradycji klasztornej
+Stage/&SubclassSelectionStageMonasticTraditionHeader	Wybierz tradycję klasztorną
+Stage/&SubclassSelectionStageMonasticTraditionTitle	Tradycja klasztorna
+Stage/&SubclassSelectionStageMonasticTraditionNoneDescription	Musisz wybrać tradycję klasztorną.
+Tooltip/&WeaponNotMonkOrShieldWarningDescription	To nie jest broń mnicha albo jest to tarcza, dlatego postać nie może korzystać z premii Sztuk walki.
+Feedback/&EffectOnItemReturnedToBackpackLine	{0} wraca do plecaka, właściciel: {1}, przyczyna: {2}.
+Feedback/&EffectOnItemDestroyedLine	{0} ulega zniszczeniu w rękach postaci {1}, przyczyna: {2}.
+Tooltip/&UniqueLevelSlotsUsedDescription	Zużyte komórki czarów: {0} z {1}, wszystkie poziomu {2}.
+Tooltip/&UniqueLevelSlotsFullDescription	Wszystkie komórki czarów poziomu {0} są dostępne.
+Feedback/&CharacterActionReactionRefunded	{0} odzyskuje reakcję.
+Attribute/&StrengthDescription	Siła określa moc ciała, wytrenowanie i zdolność używania czystej siły fizycznej.\n  Ważna dla klas: Wojownik, Paladyn, Barbarzyńca.
+Attribute/&CharismaDescription	Charyzma określa zdolność skutecznego wpływania na innych. Obejmuje pewność siebie i elokwencję, może oznaczać osobowość czarującą lub władczą.\n  Ważna dla klas: Paladyn, Zaklinacz, Bard, Czarownik.
+Attribute/&ConstitutionDescription	Kondycja określa zdrowie, wytrzymałość i siły życiowe.\n Ważna dla wszystkich.
+Attribute/&DexterityDescription	Zręczność określa zwinność, refleks i równowagę.\n  Ważna dla klas: Łowca, Łotr, Mnich
+Attribute/&IntelligenceDescription	Inteligencja określa bystrość umysłu, pamięć i zdolność rozumowania.\n Ważna dla klasy: Czarodziej.
+Attribute/&WisdomDescription	Mądrość określa zestrojenie z otaczającym światem, spostrzegawczość i intuicję.\n  Ważna dla klas: Kapłan, Łowca, Druid, Mnich.
+Feedback/&Impossible_Title	Nie można zabrać tego przedmiotu.
+Tooltip/&DeityMarkFormat	Ten przedmiot nosi symbol bóstwa: {0}.
+Feedback/&Unlock_Door_With_Key	Drzwi otwarto właściwym kluczem.
+Tooltip/&TagBleedingTitle	Krwawienie
+Tooltip/&InvocationUsagePermanentInactiveDescription	Efekt tej inwokacji jest obecnie wyłączony.\n  Kliknij, aby ponownie ją włączyć.
+Stage/&IdentityMorphotypeTailLengthHeader	Długość ogona
+Feedback/&ImmuneToConditionLine	{0} ma niewrażliwość na stan: {1}
+Tooltip/&TagMusicalInstrumentTitle	Instrument muzyczny
+Message/&UserContentDuplicateInternalNameTitle	Powtórzona nazwa wewnętrzna
+Message/&UserContentDuplicateInternalNameDescription	Nazwa wewnętrzna tej zawartości jest już używana przez inną zawartość użytkownika lub gry. Wybierz inną.
+Feedback/&ItemLostLine	{0} traci przedmiot: {1}
+Tooltip/&FeatSameFamilyUnavailableWarningDescription	Uwaga: możesz poznać tylko jeden atut tego rodzaju
+Feedback/&ConditionRefreshedLine	Odświeżono stan {1}, postać: {0}
+Reaction/&SpendPowerPowerDomainLawHolyRetributionTitle	Święta odpłata
+Reaction/&SpendPowerPowerDomainLawHolyRetributionDescription	Przywołanie Boskości: odpowiedz atakiem bronią białą
+Reaction/&SpendPowerPowerDomainLawHolyRetributionReactTitle	Odpłać
+Message/&GamepadDisconnectedWarningTitle	Uwaga
+Message/&GamepadDisconnectedWarningDescription	Kontroler został odłączony. Podłącz go ponownie lub użyj klawiatury i myszy.
+Message/&WantedDestinationUnreachableFormat	Nie można teraz podróżować do: „{0}”
+Message/&ControlSchemeChangedToKeyboard	Przełączono na klawiaturę i mysz
+Message/&ControlSchemeChangedToGamepad	Przełączono na kontroler
+Feedback/&ItemStackLostFormat	Utracono: {0} x{1}
+Message/&CraftingAbortDescription	Czy na pewno chcesz anulować wytwarzanie? Cały postęp i zużyte składniki przepadną.
+Message/&CraftingAbortTitle	Anulowanie wytwarzania
+Message/&TravelAbortedDescription	Podróż anulowana. Drużyna zatrzyma się w następnej lokacji.
+Feedback/&AdditionalAttackD1Line	{0}: {1} dodaje {2} do ataku
+Feedback/&SubstractedAttackD1Line	{0}: {1} odejmuje {2} od ataku
+Feedback/&AdditionalSaveD1Line	{0}: {1} dodaje {2} do rzutu obronnego
+Feedback/&SubstractedSaveD1Line	{0}: {1} odejmuje {2} od rzutu obronnego
+Feedback/&AdditionalAbilityCheckD1Line	{0}: {1} dodaje {2} do testu cechy
+Feedback/&SubstractedAbilityCheckD1Line	{0}: {1} odejmuje {2} od testu cechy
+Feedback/&ItemLostFormat	Utracono: {0}
+Feedback/&ProxyCounteredLine	{1} powstrzymuje: {0}.
+Feedback/&ProxyCounteredSimpleLine	{0}: powstrzymano.
+Feedback/&ReductionToDamageLine	{0} zmniejsza obrażenia ({1}) o {2}
+Feedback/&NoDetrimentalSpellLine	{0} opiera się szkodliwemu czarowi
+Tooltip/&FeatPrerequisiteFeatFamilyFormat	Już znane: {0}
+Feedback/&HeatedBody_Feedback	Rozgrzane ciało
+Feedback/&NecroticAura_Feedback	Nekrotyczna aura
+Feedback/&AdditionalDamageSmiteTheHiddenLine	Plaga ukrytych!
+Feedback/&AdditionalDamageSmiteTheHiddenFormat	Plaga ukrytych!
+Action/&DelayedBlastFireballDetonateTitle	Zdetonuj opóźnioną kulę ognia
+Action/&DelayedBlastFireballDetonateDescription	Zdetonuj opóźnioną kulę ognia.
+Feedback/&DLC3_Telema_CustomGate01	Wybrano laboratorium
+Feedback/&DLC3_Telema_CustomGate02	Wybrano cel eksperymentalny
+Feedback/&DLC3_Telema_CustomGate03	Wybrano skarbiec
+Feedback/&DLC3_Telema_CustomGate04	Wybrano tryb dalekiego zasięgu
+Feedback/&MajorGatePasswordUnknown	Do użycia funkcji dalekiego zasięgu potrzebna jest Władczyni.
+Feedback/&DLC3_Telema_Triangle_Needed	Potrzebny jest trójkątny klucz.
+Feedback/&DLC3_Telema_Square_Needed	Potrzebny jest kwadratowy klucz.
+Feedback/&DLC3_Telema_Activation	Klucz aktywowany.
+Feedback/&DLC3_Telema_ReadManual	Najpierw trzeba przeczytać instrukcję.
+Feedback/&DLC3_Telema_SquareKey_Missing	Brak kwadratowego klucza.
+Feedback/&Observe_Draconic_Pillar	Ten dziwny filar pulsuje magicznym światłem i budzi niepokój.
+Action/&PersistentRageStartDescription	Masz ułatwienie w rzutach obronnych i testach Siły, premię do obrażeń od ataków wręcz oraz odporność na obrażenia cięte, obuchowe i kłute. Twój szał jest tak zaciekły, że kończy się tylko po utracie przytomności, na twoje życzenie lub po 1 minucie. Korzyści działają tylko bez ciężkiego pancerza.
+Feedback/&DLC3_CustomMinorGateDestination0	Cel: Laboratorium
+Feedback/&DLC3_CustomMinorGateDestination1	Cel: Laboratorium międzyplanarne
+Feedback/&DLC3_CustomMinorGateDestination2	Cel: Skarbiec
+Feedback/&DLC3_CustomMinorGateDestination3	Włączono funkcję Wielkiej Bramy
+Feedback/&DLC3_CustomMinorGateDestination4	Wybrano nowy cel
+Reaction/&RetaliationReactDescription	Kliknij, aby odpowiedzieć atakującemu atakiem wręcz.
+Reaction/&RetaliationTitle	Odwet
+Reaction/&StandAgainstTheTideReactTitle	Przekieruj
+Reaction/&StandAgainstTheTideReactDescription	Zmuś stworzenie do powtórzenia tego ataku na innym wrogim stworzeniu.
+Reaction/&StandAgainstTheTideTitle	Chybiony atak wręcz
+Reaction/&StandAgainstTheTideDescription	{0} chybia atakiem wręcz, cel: {1}! Możesz użyć reakcji, aby zmusić napastnika do powtórzenia tego ataku na innym wrogim stworzeniu.
+Feedback/&StandAgainstTheTideLine	{0} przekierowuje atak. Atakuje {1}, nowy cel: {2}.
+Reaction/&UsePowerRangerSwiftBladeUncatchableTitle	Otrzymane obrażenia
+Reaction/&UsePowerRangerSwiftBladeUncatchableDescription	{0} otrzymuje obrażenia i może użyć reakcji, aby do końca swojej następnej tury zyskać niewidzialność.
+Reaction/&UsePowerRangerSwiftBladeUncatchableReactTitle	Zniknij
+Reaction/&UsePowerRangerSwiftBladeUncatchableReactDescription	Niewidzialność do końca następnej tury.
+Reaction/&SpendPowerPowerTraditionGreenmageWeakeningEntanglingShotTitle	Osłabiający oplątujący strzał
+Reaction/&SpendPowerPowerTraditionGreenmageWeakeningEntanglingShotDescription	{0} może zużyć użycie Oplątującego strzału i spróbować unieruchomić cel oraz nałożyć na niego utrudnienie we wszystkich rzutach obronnych.
+Reaction/&SpendPowerPowerTraditionGreenmageWeakeningEntanglingShotReactDescription	Kliknij, aby spróbować oplątać cel.
+Action/&DragonWingsDismissTitle	Odwołaj
+Action/&DragonWingsDismissDescription	Odwołuje Smocze skrzydła i zdolność latania.
+Action/&SongOfHopeTitle	Pieśń nadziei
+Action/&SongOfHopeDescription	Zaśpiewaj pieśń nadziei, aby pomóc sojusznikom w promieniu 6 pól. Do początku twojej następnej tury mają oni odporność na wszystkie obrażenia i ułatwienie we wszystkich rzutach obronnych.
+Reaction/&UsePowerOathOfJugementRetributionTitle	Otrzymane obrażenia
+Reaction/&UsePowerOathOfJugementRetributionDescription	{0} zadaje obrażenia, cel: {1}. Możesz użyć reakcji, aby ukarać napastnika.
+Reaction/&UsePowerOathOfJugementRetributionReactTitle	Ukarz
+Reaction/&UsePowerOathOfJugementRetributionReactDescription	Użyj reakcji, aby ukarać stworzenie.
+Feedback/&AdditionalDamageLastStandFormat	Ostatni bastion!
+Feedback/&AdditionalDamageLastStandLine	{0} zadaje więcej obrażeń dzięki Ostatniemu bastionowi, cel: {1} (+{2}).
+Action/&SpiritRageTitle	Szał ducha
+Action/&SpiritRageDescription	Wzmocnij na 1 minutę KP i obrażenia swojego bratniego ducha oraz daj mu dodatkowy atak.
+Feedback/&DLC3_Interrogating1	Porozmawiajmy sobie.
+Feedback/&DLC3_Interrogating2	Mamy do ciebie kilka pytań.
+Feedback/&DLC3_Interrogating3	Musimy porozmawiać.
+MainMenu/&ImportCharactersTitle	Importuj zapis
+Action/&ActionStatusCannotPerformDetectedOrInBrightLightDescription	Tę akcję można wykonać tylko w słabym świetle lub ciemności, poza polem widzenia wroga.
+MainMenu/&ImportCharactersDescription	Pozwala przenieść postacie i ważne informacje z istniejącego zapisu do innej kampanii.
+MainMenu/&NotRecommendedSaveToImportDescription	Niezalecane - kampania z tego zapisu nie jest w pełni zgodna. Przeniesione zostaną tylko postacie, bez decyzji podjętych w tej kampanii.
+MainMenu/&RecommendedSaveToImportDescription	Zalecane - nie jest to jednak najnowszy zapis z tej kampanii.
+MainMenu/&TopRecommendedSaveToImportDescription	Najbardziej zalecane
+MainMenu/&ImportedCharacterFromSaveDescription	Ta postać pochodzi z zaimportowanego zapisu.
+Feedback/&DLC3_White_City_Warning	Uwaga: wszystkie cele podróży są zablokowane do czasu ukończenia zadania frakcji północnej.
+Tooltip/&InvestigationSuspicionSuspect	Podejrzenia
+Tooltip/&InvestigationSuspicionInnocent	Niewinność
+Tooltip/&InvestigationSuspicionTraitor	Zdrada
+Feedback/&InvestigationClueFoundLine	Nowa poszlaka, osoba: {0}.
+Feedback/&InvestigationClueFoundNotificationFormat	Nowa poszlaka, osoba: {0}.
+Feedback/&AdditionalDamageGuardianFormat	Obrażenia strażnika!
+Feedback/&AdditionalDamageGuardianLine	Obrażenia strażnika!
+Caption/&CampaignMapNewNodePlacementCaption	Wybierz miejsce dla nowego punktu mapy kampanii.
+Message/&CampaignMapEditorLeaveConfirmationDescription	Czy na pewno chcesz wyjść z edytora bez zapisania zmian na mapie kampanii?
+Caption/&CampaignMapStartSegmentCaption	Wybierz punkt początkowy nowego odcinka.
+Caption/&CampaignMapEndSegmentCaption	Wybierz punkt końcowy odcinka. Musi być inny niż początkowy.
+Tooltip/&IngredientsListDescription	Dostępne składniki: {0}
+Tooltip/&EncountersListDescription	Spotkania o SW od {0} do {1}: {2}.
+Feedback/&AdditionalDamageDivineLine	{0} zadaje więcej obrażeń Boską bronią, cel: {1} (+{2}).
+Tooltip/&TagNonDetectionTitle	Ujawnia stworzenia chronione przed wykryciem, ale nie zdradza ich prawdziwej natury.
+Tooltip/&TagMagicalWeaponTitle	Magiczna broń
+Tooltip/&TagMagicalEffectTitle	Magiczny efekt
+Feedback/&DLC3_Infernal_Pillars_Damage_Too_Low	Zadane obrażenia są zbyt małe.
+Feedback/&AdditionalDamageSovereignLine	Obrażenia Władczyni!
+Feedback/&AdditionalDamageSovereignFormat	Obrażenia Władczyni!
+Feedback/&ChoiceConsequenceMessage	Ten wybór będzie miał później konsekwencje.
+Feedback/&Choice_Other	Inne
+Feedback/&Choice_Back	Wstecz
+Message/&UserBiomeDeleteConfirmationTitle	Usuwanie biomu
+Message/&UserBiomeDeleteConfirmationDescription	Czy na pewno chcesz usunąć ten biom?
+Message/&UserEncounterTableDeleteConfirmationTitle	Usuwanie tabeli spotkań
+Message/&UserEncounterTableDeleteConfirmationDescription	Czy na pewno chcesz usunąć tę tabelę spotkań?
+Message/&UserEncounterDeleteConfirmationTitle	Usuwanie spotkania
+Message/&UserEncounterDeleteConfirmationDescription	Czy na pewno chcesz usunąć to spotkanie?
+Message/&ReservedUserStepName	Nazwa <{0}> jest zastrzeżona lub już używana w tym zadaniu i nie można jej nadać temu etapowi.
+Feedback/&MajorGateHectorDiaryNotDecypheredUnknown	Najpierw odszyfruj dziennik Hectora.
+Message/&UserLootPackDeleteConfirmationTitle	Usuwanie zestawu łupów
+Message/&UserLootPackDeleteConfirmationDescription	Czy na pewno chcesz usunąć ten zestaw łupów?
+Message/&QuitGameDescription	Czy na pewno chcesz wyjść z bieżącej gry?
+Action/&PersistentRageStartTitle	Nieustający szał
+Feedback/&DLC3_NoValidDestination	Nieprawidłowa kombinacja
+Tooltip/&InvalidStringVariable	Nieprawidłowy parametr tekstowy: dozwolone tylko {0}
+Tooltip/&CampaignMapPartyStartDescription	Określa domyślne położenie drużyny na mapie kampanii, gdy „Lokacja początkowa” nie jest połączona z prawidłowym punktem mapy (na przykład gdy jest obszarem przygotowań).
+Message/&InvalidCharacterServiceLookupDescription	Na tym etapie uruchamiania gry nie można wyszukiwać postaci.
+Feedback/&MaximalDamageLine	{0} jest stworzeniem typu „{1}” i otrzymuje maksymalne obrażenia, źródło: {2}.
+Feedback/&MaximumDamageFormat	{0} jest stworzeniem typu „{1}” i otrzymuje maksymalne obrażenia, źródło: {2}.
+Message/&MessageLoadingTitle	Wczytywanie
+Message/&MessageImportTitle	Import
+Tooltip/&NpcEfficientCompagnonDescription	Ten BN może dołączyć do drużyny (przez funkcję zmiany frakcji w zadaniu lub dialogu) jako sprawny towarzysz walki z atakami i czarami
+MainMenu/&CharactersImportedTitle	Zapis zaimportowano pomyślnie.
+MainMenu/&CharactersImportedMultiplayerTitle	Zapis zaimportowano pomyślnie. Postacie dodano do menu wyboru.
+MainMenu/&CharactersImportFailedTitle	Nie udało się zaimportować zapisu.
+MainMenu/&ReservedCharacterSlotTitle	Zarezerwowane
+MainMenu/&ReservedCharacterSlotDescription	To miejsce jest zarezerwowane dla innych graczy dołączających do sesji.
+Feedback/&MultiAttackAffinityLine	{0} ma {1} i zmniejsza rzut na atak o {2}.
+Caption/&ShapeAreaOfEffectCenteredCaption	Potwierdź obszar działania.
+MainMenu/&BuiltInCharacterDescription	To gotowa (domyślna) postać z Solasty.
+Feedback/&AdditionalDamageSmiteTheHiddenSuperiorDarkvisionFormat	Plaga ukrytych (lepsze widzenie w ciemności)!
+Feedback/&AdditionalDamageSmiteTheHiddenSuperiorDarkvisionLine	{0} zadaje więcej obrażeń dzięki Pladze ukrytych, cel z lepszym widzeniem w ciemności: {1} (+{2}).
+Feedback/&AdditionalDamageSmiteTheHiddenShapeChangerFormat	Plaga ukrytych (zmiennokształtny)!
+Feedback/&AdditionalDamageSmiteTheHiddenShapeChangerLine	{0} zadaje więcej obrażeń dzięki Pladze ukrytych, cel zmiennokształtny: {1} (+{2}).
+Feedback/&ShoveAutomaticIncapacitatedLine	{0}: automatyczny sukces, bo {1} nie może działać.
+Tooltip/&UniqueCreatureDescription	To stworzenie jest niepowtarzalne i może istnieć w lokacji tylko raz. Gdy przywołasz je kilka razy, zostanie tylko ostatnie, a pozostałe znikną.
+Reaction/&SpendPowerPowerMarilithParryTitle	Parowanie
+Reaction/&SpendPowerPowerKnightParryReactTitle	Parowanie
+Reaction/&SpendPowerPowerMarilithParryDescription	Dodaje 5 do KP przeciw jednemu atakowi wręcz.
+Reaction/&SpendPowerPowerKnightParryDescription	Dodaje 2 do KP przeciw jednemu atakowi wręcz.
