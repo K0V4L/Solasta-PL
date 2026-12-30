@@ -12,6 +12,7 @@ import base64
 import hashlib
 import json
 import os
+import re
 import shutil
 import struct
 import sys
@@ -195,6 +196,87 @@ def popraw_czcionki(b):
     return None
 
 
+# ---------- kampanie z Kreatora Lochów (Caer Falcarn, Dun Cuin) ----------
+
+ZAPISY_GRY = "~/Library/Application Support"
+POLE_JSON = re.compile(r'"(stringValue|description)":("(?:[^"\\]|\\.)*")')
+
+
+def skrot(b):
+    return hashlib.sha256(b).hexdigest()
+
+
+def pliki_kampanii(d):
+    """Pliki wzorcowe w grze oraz ich kopie, które gra tworzy w folderze użytkownika i z których czyta."""
+    foldery = [d / "StreamingAssets/UserCampaigns", d / "StreamingAssets/UserLocations"]
+    baza = Path(ZAPISY_GRY).expanduser()
+    for wzor in ("*actical*", "*actical*/*"):
+        for f in sorted(baza.glob(wzor + "/UserContent")):
+            foldery += [f / "Campaigns", f / "Locations"]
+    return [p for f in foldery for p in sorted(f.glob("*.json"))]
+
+
+def przetlumacz_kampanie(b, tlum):
+    """Podmienia tylko teksty identyczne z oryginałem. Zwraca nowe dane i liczbę zmian."""
+    ile = 0
+
+    def zamien(m):
+        nonlocal ile
+        nowy = tlum.get(skrot(json.loads(m[2], strict=False).encode())[:16])
+        if nowy is None:
+            return m[0]
+        ile += 1
+        return f'"{m[1]}":{json.dumps(nowy, ensure_ascii=False)}'
+
+    t = POLE_JSON.sub(zamien, b.decode("utf-8"))
+    if ile and '"userLocations":' in t:
+        # Inna wersja sprawia, że przy starym zapisie gra pyta, czy użyć wersji z dysku.
+        t = re.sub(r'"authorVersion":"([^"\\]*)"', r'"authorVersion":"\1 PL"', t, count=1)
+    return t.encode(), ile
+
+
+def pomocnicze(plik):
+    return plik.with_name(plik.name + KOPIA), plik.with_name(plik.name + ".spolszczenie")
+
+
+def nasz_plik(plik, b):
+    """Czy plik jest dokładnie taki, jaki zapisał instalator (użytkownik go nie zmieniał)."""
+    kopia, znak = pomocnicze(plik)
+    return kopia.is_file() and znak.is_file() and znak.read_text() == skrot(b)
+
+
+def zainstaluj_kampanie(d, bez_ogonkow):
+    tlum = {}
+    for linia in (TU / "kampanie/loch.tsv").read_text("utf-8").splitlines():
+        klucz, _, tekst = linia.partition("\t")
+        tekst = tekst.replace("\\n", "\n")
+        tlum[klucz] = tekst.translate(OGONKI) if bez_ogonkow else tekst
+    razem = 0
+    for plik in pliki_kampanii(d):
+        b = plik.read_bytes()
+        kopia, znak = pomocnicze(plik)
+        if nasz_plik(plik, b):
+            b = kopia.read_bytes()
+        try:
+            nowe, ile = przetlumacz_kampanie(b, tlum)
+        except ValueError:
+            continue  # nieczytelny plik użytkownika zostawiamy w spokoju
+        if ile:
+            kopia.write_bytes(b)
+            zapisz(plik, nowe)
+            znak.write_text(skrot(nowe))
+            razem += 1
+    print(f"Przetłumaczone pliki kampanii Kreatora Lochów: {razem}.")
+
+
+def odinstaluj_kampanie(d):
+    for plik in pliki_kampanii(d):
+        kopia, znak = pomocnicze(plik)
+        if nasz_plik(plik, plik.read_bytes()):
+            os.replace(kopia, plik)
+            znak.unlink()
+
+
 # ---------- instalacja ----------
 
 def folder_danych(sciezka):
@@ -253,6 +335,7 @@ def zainstaluj(sciezka):
     if nowe_czcionki is not None:
         zapisz(czcionki, nowe_czcionki)
     zapisz(teksty, nowe_teksty)
+    zainstaluj_kampanie(d, bez_ogonkow=nowe_czcionki is None)
     print("Gotowe. W grze wybierz: Settings > Game > Texts Language > Polski.")
 
 
@@ -267,6 +350,7 @@ def odinstaluj(sciezka):
             os.replace(kopia, plik)
         else:
             kopia.unlink()  # gra została zaktualizowana, stara kopia jest zbędna
+    odinstaluj_kampanie(d)
     print("Przywrócono oryginalne pliki gry.")
 
 

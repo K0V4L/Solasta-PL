@@ -13,6 +13,7 @@ Instalator sam robi kopię oryginalnych plików. `Odinstaluj.command` ją przywr
 ## Jak to działa
 
 - `tlumaczenie/*.tsv`: polskie teksty, po jednym w wierszu, w układzie `klucz<TAB>tekst`. `\n` oznacza nowy wiersz.
+- `kampanie/loch.tsv`: teksty kampanii Kreatora Lochów (Caer Falcarn, Dun Cuin), w układzie `skrót oryginału<TAB>tekst`. Instalator zmienia też ich kopie w folderze zapisów gry, bo z nich gra czyta. Stary zapis takiej kampanii pyta o wersję: wybierz *Z dysku*.
 - `dane/czcionki-macos.json`: brakujące litery ą ć ń ź ż dorysowane do czcionki Assistant (licencja OFL).
 - `spolszczenie.py`: wstawia teksty i litery do plików gry.
 
